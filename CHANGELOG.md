@@ -14,6 +14,12 @@ Country-neutral engine and the export desk's second half (Plan 4B), then sourcin
   `CARAVAN_DENYLIST`) and the banner's wordmark. The clean-data scan still reads the old `KERVAN_DENYLIST` when
   `CARAVAN_DENYLIST` is not set.
 
+### Fixed
+
+- Python 3.9 (2026-12-18): the first public CI run failed on Python 3.9 with 24 errors from calls that need 3.10
+  (`Path.write_text(newline=...)` and one-argument `traceback.format_exception` in the tests; the downloader closed
+  an HTTP error reply that had no body). All fixed; `tests/test_py39_compat.py` now catches those calls.
+
 ### Added (Plan 4B)
 
 - Six skills, `pack-builder`, `correspondence`, `getting-paid`, `deal-desk`, `rules-check` and `state-refunds`

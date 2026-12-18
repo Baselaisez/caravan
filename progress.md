@@ -1,5 +1,23 @@
 # Progress
 
+## Published (2026-12-18)
+
+- **Python 3.9 fix (branch `fix/py39`):** the first public CI run (#1) failed on both 3.9 jobs with 24 errors;
+  3.12 passed. Cause: 3.10-only calls (`Path.write_text(newline=)` in `test_evals_parse`/`test_golden_demo`,
+  one-argument `traceback.format_exception` in `test_fetch`) and `fetch.download` calling `close()` on an
+  `HTTPError` with no body, which raises `KeyError` on 3.9. Fixed with `tests.helpers.write_lf`, the three-argument
+  call and a `fp is not None` guard. New `tests/test_py39_compat.py` scans for those calls (fails on the old code).
+  Reproduced and checked locally on Python 3.9.25 (installed with `uv python install 3.9`).
+- Public repo **https://github.com/Baselaisez/caravan**, owner's OK in chat ("Yes, publish"). Pushed from a separate
+  clean copy (`%USERPROFILE%\caravan-publish`, `git archive` of `main` 49d7e88): one commit 16995e0, 588 files,
+  author and committer `63426284+Baselaisez@users.noreply.github.com`; this repo's own history was not pushed.
+  Before the push: full suite 1920 OK on that copy, validate / clean_scan / check_evals / check_release pass, no
+  PC path or private email in it. GitHub shows the one commit and the full tree; CI run #1 (`tests`) was queued.
+- Done with the owner's OK: private vulnerability reporting on, social preview uploaded (both 2026-12-18).
+- Still open for the owner (`docs/publishing.md`, "When the repo goes public"): the first CI result, the CHANGELOG date before tagging 0.1.0; the trademark search
+  for "Caravan"; marketplace (step 7) and Anthropic directory (step 8), each with its own OK.
+- Later changes: make them here, then carry them to the public repo as normal commits (each push needs the owner's OK).
+
 ## Renamed from Kervan to Caravan (2026-12-18)
 
 - **Work-context scrub (2026-12-18, same branch):** the owner decided his work context may ship as method only,

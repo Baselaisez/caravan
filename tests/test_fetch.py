@@ -316,7 +316,7 @@ class SecretTest(unittest.TestCase):
                 exc = cm.exception
                 self.assertIsNone(exc.__cause__)
                 self.assertIsNone(exc.__context__)
-                self.assertNotIn(self.TOKEN, "".join(traceback.format_exception(exc)))
+                self.assertNotIn(self.TOKEN, "".join(traceback.format_exception(type(exc), exc, exc.__traceback__)))
 
     def test_refusal_of_plain_http_hides_token(self):
         with temp_dir() as tmp:

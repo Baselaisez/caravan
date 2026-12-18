@@ -16,6 +16,12 @@ def temp_dir():
         yield Path(name)
 
 
+def write_lf(path, text):
+    """Write UTF-8 text with LF line ends on every OS (Path.write_text's newline= needs Python 3.10)."""
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
+
+
 def bank(**overrides):
     """A fictional USD bank account (Turkish exporters hold USD accounts with TR IBANs) with a valid IBAN."""
     from caravan.profile import BankAccount

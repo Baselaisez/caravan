@@ -179,7 +179,8 @@ def download(url: str, dest: Path, timeout: int = 20, opener: Optional[Callable]
                             raise FetchError("the server answered status %s" % status)
                 except urllib.error.HTTPError as exc:
                     status, location = exc.code, (exc.headers or {}).get("Location") or None
-                    exc.close()
+                    if exc.fp is not None:  # Python 3.9: close() on an HTTPError without a body raises KeyError
+                        exc.close()
                     if status not in _REDIRECTS:
                         failure = FetchError("the server answered status %s" % status)
                 except (urllib.error.URLError, http.client.HTTPException, OSError, ValueError, TypeError) as exc:

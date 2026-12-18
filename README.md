@@ -166,7 +166,7 @@ Planned, not promised, and with no dates:
 
 ## Quality
 
-- 1920 tests of the engine, the packs and the repo tools, standard library only, offline. Run them from the
+- 1922 tests of the engine, the packs and the repo tools, standard library only, offline. Run them from the
   repo root: `python -m unittest discover -s tests -t . -v`.
 - Golden tests pin the demo company's documents to totals worked out by hand before the engine existed, to the
   cent, in English, Turkish and Russian. Every document is read back by the engine and compared with its input

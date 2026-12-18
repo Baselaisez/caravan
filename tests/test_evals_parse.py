@@ -1,7 +1,7 @@
 import shutil
 import unittest
 
-from tests.helpers import ROOT, temp_dir
+from tests.helpers import ROOT, temp_dir, write_lf
 from tools.check_evals import check, parse_front
 
 EVALS_ROOT = ROOT / "plugins" / "caravan" / "evals"
@@ -24,7 +24,7 @@ class EvalsParseTest(unittest.TestCase):
             grader = next(copy.glob("*/graders/*.md"))
             text = grader.read_text(encoding="utf-8")
             kept = [ln for ln in text.splitlines() if not ln.startswith("type:")]
-            grader.write_text("\n".join(kept) + "\n", encoding="utf-8", newline="\n")
+            write_lf(grader, "\n".join(kept) + "\n")
             errors = check(copy)
         self.assertEqual(len(errors), 1, errors)
         self.assertIn("type", errors[0])
@@ -33,9 +33,9 @@ class EvalsParseTest(unittest.TestCase):
         with temp_dir() as tmp:
             case = tmp / "c1"
             (case / "graders").mkdir(parents=True)
-            (case / "case.yaml").write_text('schema_version: "1.1"\nname: c1\n', encoding="utf-8", newline="\n")
-            (case / "prompt.md").write_text("hello\n", encoding="utf-8", newline="\n")
-            (case / "graders" / "g.md").write_text("---\ntype: tool_used\n---\n", encoding="utf-8", newline="\n")
+            write_lf(case / "case.yaml", 'schema_version: "1.1"\nname: c1\n')
+            write_lf(case / "prompt.md", "hello\n")
+            write_lf(case / "graders" / "g.md", "---\ntype: tool_used\n---\n")
             errors = check(tmp)
         self.assertEqual(len(errors), 2, errors)
 
@@ -43,8 +43,8 @@ class EvalsParseTest(unittest.TestCase):
         with temp_dir() as tmp:
             case = tmp / "c1"
             (case / "graders").mkdir(parents=True)
-            (case / "case.yaml").write_text('schema_version: "1.0"\nname: other\n', encoding="utf-8", newline="\n")
-            (case / "prompt.md").write_text("  \n", encoding="utf-8", newline="\n")
+            write_lf(case / "case.yaml", 'schema_version: "1.0"\nname: other\n')
+            write_lf(case / "prompt.md", "  \n")
             errors = check(tmp)
         self.assertEqual(len(errors), 4, errors)
 

@@ -11,7 +11,7 @@ done, with the date.
 | 3 | Copyright reading for the Türkiye pack: may the GTİP list ship (FSEK Art. 31)? Our reading is no, so the pack builds it on the user's computer | open, see `[TO CONFIRM]` item 1 below |
 | 4 | GitHub handle and commit email chosen; every commit's author rewritten before the first push | handle `Baselaisez`, email `63426284+Baselaisez@users.noreply.github.com` (2026-12-18); the public repo starts from one fresh commit of the current files, so no old commit, author or path is published |
 | 5 | Review `docs/` before the repo goes public | done 2026-12-18: every tracked file scrubbed of the owner's work context, methods kept (see "`docs/` review") |
-| 6 | Public GitHub repo `caravan` under the owner's account | open, see "When the repo goes public" |
+| 6 | Public GitHub repo `caravan` under the owner's account | done 2026-12-18: https://github.com/Baselaisez/caravan, one fresh commit 16995e0 from `main` 49d7e88; settings below still open |
 | 7 | Listed in the owner's `mete-plugins` marketplace | open |
 | 8 | Submitted to Anthropic's plugin directory | open |
 
@@ -144,8 +144,7 @@ To drop a folder from the whole history, add a `--path <folder>` line to the sin
 
 ## When the repo goes public (step 6)
 
-- Replace `<your-github-handle>` with your handle in `README.md`, `README.tr.md`, `plugins/caravan/README.md`,
-  `docs/brand/caravan-brand-preview.html` and `CLAUDE.md`.
+- Handle in the install lines: done 2026-12-18 (`Baselaisez`).
 - Samples' note: settled 2026-12-12: the note "Fictional company: a sample made by Caravan from its demo data. Not
   a real offer or invoice." stays on the samples in `docs/samples/`; it stops a sample being mistaken for a real
   document.
@@ -154,9 +153,8 @@ To drop a folder from the whole history, add a `--path <folder>` line to the sin
 - Name spelling: settled 2026-12-12 (owner): "Mehmet Beyazit Mete" everywhere. The READMEs' author lines now
   match `LICENSE`, `plugins/caravan/LICENSE`, `.claude-plugin/marketplace.json` and
   `plugins/caravan/.claude-plugin/plugin.json`.
-- Turn on private vulnerability reporting (Settings → Code security), which `SECURITY.md` relies on, and
-  confirm the answer time `SECURITY.md` gives (the maintainer aims to answer within 14 days), or change it.
-- Upload `docs/images/social-preview.png` as the social preview (Settings → General).
+- Private vulnerability reporting: turned on 2026-12-18. Still to do: confirm the answer time `SECURITY.md` gives (the maintainer aims to answer within 14 days), or change it.
+- Social preview: `docs/images/social-preview.png` uploaded 2026-12-18.
 - After the first public run of `.github/workflows/tests.yml` (Python 3.9 and 3.12 on Windows and Ubuntu 24.04): if it
   passes, a tests badge may be added to both READMEs and the "Quality" lines may name what CI ran; if it fails,
   fix that first.

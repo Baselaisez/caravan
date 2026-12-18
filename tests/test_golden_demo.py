@@ -9,7 +9,7 @@ import unittest
 from decimal import Decimal as D
 from pathlib import Path
 
-from tests.helpers import ROOT, demo_doc, demo_profile, run_cli, temp_dir
+from tests.helpers import ROOT, demo_doc, demo_profile, run_cli, temp_dir, write_lf
 
 from caravan import fx, labels, money, xlsx
 from caravan.docmodel import compute_totals, load_doc_input
@@ -55,7 +55,7 @@ def build_in(tmp, input_name, langs=None, final=False, kind=None, edit=None):
         data["kind"] = kind
     if edit is not None:
         edit(data)
-    (tmp / "input.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8", newline="\n")
+    write_lf(tmp / "input.json", json.dumps(data, ensure_ascii=False))
     args = ["doc", "build", "input.json"] + (["--final"] if final else [])
     r = run_cli(*args, cwd=tmp)
     r.html = None

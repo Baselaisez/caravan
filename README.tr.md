@@ -169,7 +169,7 @@ Planlanıyor ama söz verilmiyor; tarih yok:
 
 ## Kalite
 
-- Motor, paketler ve depo araçları için 1920 test; yalnızca standart kütüphane, internetsiz çalışır. Depo
+- Motor, paketler ve depo araçları için 1922 test; yalnızca standart kütüphane, internetsiz çalışır. Depo
   kökünden çalıştırmak için:
   `python -m unittest discover -s tests -t . -v`.
 - Altın testler demo firmasının belgelerini, motor yazılmadan önce elle hesaplanmış toplamlara kuruşu kuruşuna

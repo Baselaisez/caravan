@@ -16,6 +16,9 @@ Country-neutral engine and the export desk's second half (Plan 4B), then sourcin
 
 ### Fixed
 
+- Plugin directory (2026-12-18): the eval cases moved from `plugins/caravan/evals/` to `evals/` and the demo
+  `products.csv` to `docs/samples/`, since the directory's first validation refused both inside the plugin folder
+  (an eval grader key and a CSV file). `tests/test_directory_ready.py` keeps them out.
 - Python 3.9 (2026-12-18): the first public CI run failed on Python 3.9 with 24 errors from calls that need 3.10
   (`Path.write_text(newline=...)` and one-argument `traceback.format_exception` in the tests; the downloader closed
   an HTTP error reply that had no body). All fixed; `tests/test_py39_compat.py` now catches those calls.

@@ -15,7 +15,7 @@ sys.path.insert(0, str(ROOT / "plugins" / "caravan" / "scripts"))
 
 from caravan import xlsx  # noqa: E402
 
-CSV = ROOT / "plugins" / "caravan" / "examples" / "demo-company" / "products.csv"
+CSV = ROOT / "docs" / "samples" / "products.csv"
 NUMBER_COLUMNS = {"Pcs per box", "Net kg per unit", "Gross kg per box", "Unit price"}
 
 

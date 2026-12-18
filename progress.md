@@ -2,12 +2,24 @@
 
 ## Published (2026-12-18)
 
+- **Plugin directory, first validation (branch `fix/directory`):** at claude.ai/directory/manage the submission
+  (repo Baselaisez/caravan, path `plugins/caravan`, main @ 1192966) showed 2 blocking issues: the demo
+  `examples/demo-company/products.csv` (non-Verified submitters may ship only Markdown, text, JSON, YAML and
+  images) and the eval graders' `input_match` frontmatter key. Fixed by moving `plugins/caravan/evals` to `evals/`
+  and the CSV to `docs/samples/products.csv`; `tests/test_directory_ready.py` keeps them out (failed before).
+  Also shown: "will be refused, may use a credential from the user's machine" (2: the optional
+  `COMTRADE_API_KEY` and `CARAVAN_EU_TOKEN` read from the environment; a `userConfig` sensitive value cannot
+  reach a skill's Bash command, so the owner chooses: appeal or change), and 3 "download-and-run" warnings
+  (files not shown; the list is folded on the page). The reviewer notes a re-validation may still flag
+  `packs/uz/rates.csv`, `requirements.csv`, the demo `.xml` and the `.py` engine, which were not flagged this time.
 - **Python 3.9 fix (branch `fix/py39`):** the first public CI run (#1) failed on both 3.9 jobs with 24 errors;
   3.12 passed. Cause: 3.10-only calls (`Path.write_text(newline=)` in `test_evals_parse`/`test_golden_demo`,
   one-argument `traceback.format_exception` in `test_fetch`) and `fetch.download` calling `close()` on an
   `HTTPError` with no body, which raises `KeyError` on 3.9. Fixed with `tests.helpers.write_lf`, the three-argument
   call and a `fp is not None` guard. New `tests/test_py39_compat.py` scans for those calls (fails on the old code).
   Reproduced and checked locally on Python 3.9.25 (installed with `uv python install 3.9`).
+  Pushed to the public repo with the owner's OK as 1192966 (with the publishing notes); CI run #2 passed on all
+  four jobs (Python 3.9 and 3.12, Windows and Ubuntu), 2026-12-18.
 - Public repo **https://github.com/Baselaisez/caravan**, owner's OK in chat ("Yes, publish"). Pushed from a separate
   clean copy (`%USERPROFILE%\caravan-publish`, `git archive` of `main` 49d7e88): one commit 16995e0, 588 files,
   author and committer `63426284+Baselaisez@users.noreply.github.com`; this repo's own history was not pushed.
@@ -16,6 +28,8 @@
 - Done with the owner's OK: private vulnerability reporting on, social preview uploaded (both 2026-12-18).
 - Still open for the owner (`docs/publishing.md`, "When the repo goes public"): the first CI result, the CHANGELOG date before tagging 0.1.0; the trademark search
   for "Caravan"; marketplace (step 7) and Anthropic directory (step 8), each with its own OK.
+- Marketplace: listed in the owner's `mete-plugins` marketplace (`docs/publishing.md` row 7); install tested in a
+  throwaway config. Anthropic directory: submission started by the owner at claude.ai/directory/manage (row 8).
 - Later changes: make them here, then carry them to the public repo as normal commits (each push needs the owner's OK).
 
 ## Renamed from Kervan to Caravan (2026-12-18)

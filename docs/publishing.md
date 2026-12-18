@@ -12,8 +12,8 @@ done, with the date.
 | 4 | GitHub handle and commit email chosen; every commit's author rewritten before the first push | handle `Baselaisez`, email `63426284+Baselaisez@users.noreply.github.com` (2026-12-18); the public repo starts from one fresh commit of the current files, so no old commit, author or path is published |
 | 5 | Review `docs/` before the repo goes public | done 2026-12-18: every tracked file scrubbed of the owner's work context, methods kept (see "`docs/` review") |
 | 6 | Public GitHub repo `caravan` under the owner's account | done 2026-12-18: https://github.com/Baselaisez/caravan, one fresh commit 16995e0 from `main` 49d7e88; settings below still open |
-| 7 | Listed in the owner's `mete-plugins` marketplace | open |
-| 8 | Submitted to Anthropic's plugin directory | open |
+| 7 | Listed in the owner's `mete-plugins` marketplace | done 2026-12-18: `claude-plugins` commit a642fe0, `git-subdir` entry (Baselaisez/caravan, `plugins/caravan`); install from it tested in a throwaway config |
+| 8 | Submitted to Anthropic's plugin directory | in progress 2026-12-18: owner submits at claude.ai/directory/manage (Plugin package, repo Baselaisez/caravan, path `plugins/caravan`) |
 
 Before step 6 also: the walk-throughs, the `[TO CONFIRM]` items and the name check below. The outside testers
 come after publishing (owner's decision, 2026-12-18).
@@ -155,6 +155,7 @@ To drop a folder from the whole history, add a `--path <folder>` line to the sin
   `plugins/caravan/.claude-plugin/plugin.json`.
 - Private vulnerability reporting: turned on 2026-12-18. Still to do: confirm the answer time `SECURITY.md` gives (the maintainer aims to answer within 14 days), or change it.
 - Social preview: `docs/images/social-preview.png` uploaded 2026-12-18.
+- CI: run #1 failed on Python 3.9 (24 errors, fixed in 1192966); run #2 passed on all four jobs (2026-12-18).
 - After the first public run of `.github/workflows/tests.yml` (Python 3.9 and 3.12 on Windows and Ubuntu 24.04): if it
   passes, a tests badge may be added to both READMEs and the "Quality" lines may name what CI ran; if it fails,
   fix that first.

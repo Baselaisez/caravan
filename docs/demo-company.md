@@ -10,7 +10,8 @@ The fictional exporter used by the README samples, the setup skill and the tests
 | Goods | bed linen 630221, tablecloth 630251, towel set 630260; freight 1,050.00, insurance 120.00 |
 | Hand-checked totals | goods 26,670.00 · total 27,840.00 USD · 210 boxes · net 3,480.00 kg · gross 3,688.00 kg |
 
-Files are in `plugins/caravan/examples/demo-company/`. The Excel version of the product list is generated, never
+Files are in `plugins/caravan/examples/demo-company/`, except the product list, `docs/samples/products.csv` (kept out
+of the plugin folder, whose files the plugin directory limits to text, Markdown, JSON, YAML and images). The Excel version of the product list is generated, never
 committed: `python tools/make_demo_xlsx.py OUT.xlsx`. The golden tests are in `tests/test_golden_demo.py`.
 
 ## Name check

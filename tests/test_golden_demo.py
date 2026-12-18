@@ -133,7 +133,7 @@ class GoldenDemoTest(unittest.TestCase):
 
     def test_import_demo_products(self):
         expected = ["630221", "630251", "630260"]
-        res = import_products(str(DEMO / "products.csv"))
+        res = import_products(str(ROOT / "docs" / "samples" / "products.csv"))
         self.assertEqual(res.issues, [])
         self.assertEqual([p.hs_code for p in res.products], expected)
         self.assertEqual(len(res.products), 3)
@@ -150,7 +150,7 @@ class GoldenDemoTest(unittest.TestCase):
             self.assertEqual(res.issues, [])
             self.assertEqual(res.header_row, 2)
             self.assertEqual([p.hs_code for p in res.products], expected)
-            self.assertEqual([p.sku for p in res.products], [p.sku for p in import_products(str(DEMO / "products.csv")).products])
+            self.assertEqual([p.sku for p in res.products], [p.sku for p in import_products(str(ROOT / "docs" / "samples" / "products.csv")).products])
 
     def test_golden_conversion(self):
         # 27,840.00 USD at the table's 34.1234 TRY: 949,995.456 -> 949,995.46

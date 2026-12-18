@@ -1,6 +1,6 @@
 """Parse check for the eval cases (never runs them).
 
-Usage: python tools/check_evals.py [EVALS_DIR]   (default plugins/caravan/evals)
+Usage: python tools/check_evals.py [EVALS_DIR]   (default evals)
 Prints one error per line and exits 1 if there are any, 0 otherwise.
 Rules: each case folder has case.yaml with schema_version "1.1" and name equal to the folder name; prompt.md is
 not empty; graders/*.md have front matter type llm or tool_used, and a tool_used grader has tool and input_match.
@@ -9,7 +9,7 @@ Stdlib only: a small `key: value` line parser, quoted or bare; other keys are ig
 import sys
 from pathlib import Path
 
-DEFAULT_ROOT = Path(__file__).resolve().parent.parent / "plugins" / "caravan" / "evals"
+DEFAULT_ROOT = Path(__file__).resolve().parent.parent / "evals"
 GRADER_TYPES = ("llm", "tool_used")
 
 

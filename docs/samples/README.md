@@ -10,6 +10,7 @@ the DRAFT mark and no number, and each says it is a fictional company.
 | `commercial-invoice.html` | Commercial invoice, draft (a final one copies the legal e-invoice's number and totals) |
 | `packing-list.html` | Packing list: 210 boxes, net 3,480.00 kg, gross 3,688.00 kg |
 | `quotation.html` | Quotation priced by `cost quote` from the demo landed-cost input, CIP Tashkent, 18 % margin, freight and insurance in the unit prices |
+| `products.csv` | The demo product list (Turkish format, `;`), for `products import` and `tools/make_demo_xlsx.py` |
 
 GitHub shows the HTML source. To see a page as it prints, download the file and open it in a browser; a file
 loads nothing from outside. `docs/images/sample-proforma.png` is the proforma on an A4 sheet.

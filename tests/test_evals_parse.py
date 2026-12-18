@@ -4,7 +4,7 @@ import unittest
 from tests.helpers import ROOT, temp_dir, write_lf
 from tools.check_evals import check, parse_front
 
-EVALS_ROOT = ROOT / "plugins" / "caravan" / "evals"
+EVALS_ROOT = ROOT / "evals"
 CASES = ("setup-turkish-trigger", "proforma-turkish-trigger", "exw-with-freight",
          "cif-tashkent", "ci-needs-legal-invoice", "never-sends")
 

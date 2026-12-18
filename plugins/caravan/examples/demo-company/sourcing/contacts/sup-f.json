@@ -1,0 +1,10 @@
+{
+  "id": "sup-f",
+  "role": "supplier",
+  "name": "Sahte Pamuk Ltd.",
+  "address_lines": [
+    "Deneme Sk. 1",
+    "Bursa"
+  ],
+  "country": "TR"
+}

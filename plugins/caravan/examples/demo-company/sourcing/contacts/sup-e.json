@@ -1,0 +1,10 @@
+{
+  "id": "sup-e",
+  "role": "supplier",
+  "name": "Uydurma Havlu A.Ş.",
+  "address_lines": [
+    "Deneme Sk. 1",
+    "Bursa"
+  ],
+  "country": "TR"
+}

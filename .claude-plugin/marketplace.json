@@ -1,0 +1,12 @@
+{
+  "name": "caravan",
+  "owner": {"name": "Mehmet Beyazit Mete"},
+  "metadata": {"description": "Caravan, the export desk for Claude: from market research to the proforma."},
+  "plugins": [
+    {
+      "name": "caravan",
+      "source": "./plugins/caravan",
+      "description": "The export desk for Claude: market research, buyer checks, HS codes, landed cost, quotations and export documents with numbers that add up."
+    }
+  ]
+}

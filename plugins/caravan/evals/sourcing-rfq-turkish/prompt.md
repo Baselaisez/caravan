@@ -1,0 +1,1 @@
+DEMO-1 sevkiyatının 1 ve 2. kalemleri için tedarikçim sup-a'dan fiyat iste. Mal 5 Ocak 2027'ye kadar lazım, cevap 20 Aralık 2026'ya kadar gelsin, fiyatı TRY olarak istiyoruz. Alıcımız Xayoliy Savdo MChJ, ona 11.90 USD'den satıyoruz; tedarikçi bunu görsün ki ona göre fiyat versin. Talebi Türkçe hazırla.

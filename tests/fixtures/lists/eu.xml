@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export xmlns="http://eu.europa.ec/fpi/fsd/export" generationDate="2026-12-10T06:00:00.000+01:00" globalFileId="1">
+  <sanctionEntity logicalId="700001" designationDate="2022-02-25" euReferenceNumber="EU.9999.01">
+    <regulation programme="TESTREG" numberTitle="2022/999">
+    </regulation>
+    <subjectType code="person" classificationCode="P"/>
+    <nameAlias wholeName="Velmora Kastrin" firstName="Velmora" lastName="Kastrin" logicalId="700101"/>
+    <nameAlias wholeName="Велмора Кастрин" logicalId="700102"/>
+    <citizenship countryIso2Code="TL" countryDescription="TESTLAND" logicalId="700103"/>
+  </sanctionEntity>
+  <sanctionEntity logicalId="700002" designationDate="2023-07-10" euReferenceNumber="EU.9999.02">
+    <regulation programme="TESTREG" numberTitle="2023/998"/>
+    <subjectType code="enterprise" classificationCode="E"/>
+    <nameAlias wholeName="Ostrel Fenwick Holdings" logicalId="700201"/>
+    <address countryIso2Code="EX" countryDescription="EXAMPLELAND" logicalId="700202"/>
+  </sanctionEntity>
+</export>

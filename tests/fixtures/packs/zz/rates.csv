@@ -1,0 +1,10 @@
+tax,code,regime,valid_from,valid_to,ad_valorem_percent,min_per_kg,min_currency,proof_of_origin,source,checked_on,note
+duty,6302,standard,2026-01-01,,10,0.90,USD,,Test source A,2026-11-01,
+duty,6302,standard,2020-01-01,2025-12-31,20,,,,Test source A,2026-11-01,old rate
+duty,630260,standard,2026-01-01,,5,,,,Test source B,2026-11-01,
+duty,630221,ZZ-TR PTA,2026-01-01,,2,,,certificate of origin (test),Test source C,2026-11-01,
+excise,63,standard,2026-01-01,,0,,,,Test source D,2026-11-01,not levied
+vat,*,standard,2026-01-01,,12,,,,Test source D,2026-11-01,
+duty,9999,standard,2026-01-01,,,,,,Test source D,2026-11-01,known code; rate missing
+duty,8501,standard,2026-01-01,,7,,,,Test source D,2026-11-01,
+duty,85011000,standard,2026-01-01,,3,,,,Test source D,2026-11-01,

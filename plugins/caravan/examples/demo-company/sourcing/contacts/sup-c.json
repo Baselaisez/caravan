@@ -1,0 +1,10 @@
+{
+  "id": "sup-c",
+  "role": "supplier",
+  "name": "Kurgu Ev Ürünleri Ltd.",
+  "address_lines": [
+    "Deneme Sk. 1",
+    "Bursa"
+  ],
+  "country": "TR"
+}

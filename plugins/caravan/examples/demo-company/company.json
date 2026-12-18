@@ -1,0 +1,28 @@
+{
+  "name": "Kurmaca Ev Tekstili A.Ş.",
+  "address_lines": [
+    "Örnek Mah. Deneme Cad. No: 1",
+    "34000 İstanbul"
+  ],
+  "country": "TR",
+  "tax_office": "Örnek VD",
+  "tax_id": "0000000000",
+  "phone": null,
+  "email": "info@example.invalid",
+  "website": null,
+  "banks": [
+    {
+      "bank": "Örnek Banka",
+      "branch": null,
+      "iban": "TR24 0000 0000 0000 0000 0123 45",
+      "swift": null,
+      "currency": "USD"
+    }
+  ],
+  "logo_path": null,
+  "brand_colour": "#6B2E4F",
+  "default_langs": [
+    "en"
+  ],
+  "proforma_prefix": "PI"
+}

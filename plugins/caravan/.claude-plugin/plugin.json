@@ -1,0 +1,7 @@
+{
+  "name": "caravan",
+  "version": "0.1.0",
+  "description": "The export desk for Claude: market research, buyer checks, HS codes, landed cost, quotations and export documents with numbers that add up.",
+  "author": {"name": "Mehmet Beyazit Mete"},
+  "license": "MIT"
+}

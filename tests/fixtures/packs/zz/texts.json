@@ -1,0 +1,59 @@
+{
+  "national_lists": {
+    "lists": [
+      {
+        "key": "zz-assets",
+        "name": {"en": "ZZ asset list"},
+        "links": ["https://example.invalid/zz-assets"],
+        "text": {"en": "You checked the ZZ asset list by hand; Caravan did not read it. Fictional test text."}
+      }
+    ],
+    "source": "Test source T",
+    "checked_on": "2026-11-01"
+  },
+  "invoice_notes": {
+    "notes": [
+      {"key": "zz_note", "text": {"en": "Zedland export, exempt (fictional)"}, "code": "Z1"}
+    ],
+    "source": "Test source T",
+    "checked_on": "2026-11-01"
+  },
+  "export_proceeds_deadline": {
+    "value": "120",
+    "counted_from": "export_date",
+    "text": {"en": "Proceeds come back within 120 days of the export date (fictional test rule)."},
+    "source": "Test source T",
+    "checked_on": "2026-11-01"
+  },
+  "vat_refund": {
+    "checklist": [
+      {"key": "zz_request", "text": {"en": "The refund request form (fictional)."}},
+      {"key": "zz_declaration", "text": {"en": "The export declaration (fictional)."}}
+    ],
+    "period": "12 months after the export",
+    "ceiling_percent": "20",
+    "conversion": {"en": "Convert at the file rate of the export day (fictional)."},
+    "source": "Test source T",
+    "checked_on": "2026-11-01"
+  },
+  "incentives": {
+    "schemes": [
+      {
+        "key": "zz_ip",
+        "name": {"en": "ZZ inward processing"},
+        "kind": "inward_processing",
+        "text": {"en": "Inputs enter duty-free against an export commitment (fictional)."},
+        "warn_days": "90"
+      }
+    ],
+    "source": "Test source T",
+    "checked_on": "2026-11-01"
+  },
+  "export_control": {
+    "authority": {"en": "ZZ Export Control Office"},
+    "links": ["https://example.invalid/zz-export-control"],
+    "text": {"en": "Ask the ZZ Export Control Office before shipping controlled goods (fictional)."},
+    "source": "Test source T",
+    "checked_on": "2026-11-01"
+  }
+}

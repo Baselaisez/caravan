@@ -1,0 +1,148 @@
+{
+  "buyer": {
+    "country": "UZ",
+    "folder": "vymyshlennaya-kompaniya-c527897d",
+    "name": "Vymyshlennaya Kompaniya MChJ",
+    "screened_at": "2026-12-17T09:00:00Z",
+    "screened_on": "2026-12-17"
+  },
+  "date": "2026-12-17",
+  "kind": "buyer",
+  "lang": "en",
+  "list_status": {
+    "eu": "checked 2026-12-17",
+    "masak": "checked 2026-12-17",
+    "ofac": "checked 2026-12-17",
+    "uk": "checked 2026-12-17",
+    "un": "checked 2026-12-17"
+  },
+  "questions": [],
+  "red_flags": [],
+  "red_lines": [],
+  "sections": [
+    {
+      "items": [
+        {
+          "text": "Buyer check for Vymyshlennaya Kompaniya MChJ (UZ), 2026-12-17. Verdict: proceed."
+        },
+        {
+          "text": "5 of 5 lists checked; 0 possible match(es) unresolved."
+        },
+        {
+          "text": "The name was screened on 2026-12-17."
+        }
+      ],
+      "key": "summary"
+    },
+    {
+      "items": [
+        {
+          "date": "2026-12-17",
+          "source": "UN Security Council list",
+          "text": "no possible match in the list of 2026-12-17",
+          "tier": "MEDIUM"
+        },
+        {
+          "date": "2026-12-17",
+          "source": "OFAC SDN list",
+          "text": "no possible match in the list of 2026-12-17",
+          "tier": "MEDIUM"
+        },
+        {
+          "date": "2026-12-17",
+          "source": "EU consolidated list",
+          "text": "no possible match in the list of 2026-12-17",
+          "tier": "MEDIUM"
+        },
+        {
+          "date": "2026-12-17",
+          "source": "UK sanctions list",
+          "text": "no possible match in the list of 2026-12-17",
+          "tier": "MEDIUM"
+        },
+        {
+          "date": "2026-12-17",
+          "source": "GLEIF LEI register",
+          "text": "No LEI found (many small firms have none); that is a gap in what could be looked up, not a red flag on its own.",
+          "tier": "DATA GAP"
+        },
+        {
+          "date": "2026-12-17",
+          "source": "MASAK and Resmî Gazete lists, checked by hand",
+          "text": "You recorded a manual check of the MASAK and Resmî Gazete lists on 2026-12-17 with no match noted. The engine did not read these lists.",
+          "tier": "MEDIUM"
+        },
+        {
+          "date": "2026-12-17",
+          "source": "MASAK and Resmî Gazete lists, checked by hand",
+          "text": "Your note on the MASAK check: looked at both lists",
+          "tier": "MEDIUM"
+        },
+        {
+          "date": "2026-12-17",
+          "source": "company website",
+          "text": "Trades under this name since 2019",
+          "tier": "MEDIUM"
+        }
+      ],
+      "key": "findings"
+    },
+    {
+      "items": [],
+      "key": "analysis"
+    },
+    {
+      "items": [],
+      "key": "recommendations"
+    },
+    {
+      "items": [
+        {
+          "text": "Only the lists shown as checked were searched; a list shown as not checked says nothing about the buyer."
+        },
+        {
+          "text": "A possible match is something to check, not a finding; a name with no match is not a clearance."
+        }
+      ],
+      "key": "limits"
+    }
+  ],
+  "sources": [
+    {
+      "name": "UN Security Council list",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "name": "OFAC SDN list",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "name": "EU consolidated list",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "name": "UK sanctions list",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "name": "GLEIF LEI register",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "name": "LEI data: GLEIF, CC0"
+    },
+    {
+      "name": "MASAK and Resmî Gazete lists, checked by hand",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "title": "Buyer check: Vymyshlennaya Kompaniya MChJ",
+  "unresolved": [],
+  "verdict": "proceed",
+  "verdict_basis": {
+    "final": "proceed",
+    "proposed": "proceed",
+    "rule": "proposed in the findings file; no cap applied"
+  },
+  "warnings": []
+}

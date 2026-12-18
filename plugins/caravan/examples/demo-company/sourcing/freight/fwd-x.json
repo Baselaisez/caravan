@@ -1,0 +1,18 @@
+{
+  "request": "FRQ-2026-0001",
+  "received": "2026-12-16",
+  "source": "email",
+  "currency": "USD",
+  "items": {
+    "export_clearance": "150.00",
+    "main_carriage": "1050.00",
+    "insurance": null,
+    "unloading_at_destination": "60.00",
+    "import_clearance": "200.00"
+  },
+  "others": [],
+  "transit_days": 12,
+  "valid_until": "2027-01-31",
+  "free_days": 3,
+  "conditions": "Rate holds for one truck; payment 30 days after delivery"
+}

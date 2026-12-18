@@ -1,0 +1,26 @@
+{
+  "fees": [
+    {
+      "name": "Test percent fee",
+      "kind": "percent",
+      "percent": "0.2",
+      "amount": null,
+      "currency": null,
+      "min": null,
+      "max": null,
+      "source": "Test source D",
+      "checked_on": "2026-11-01"
+    },
+    {
+      "name": "Test fixed fee",
+      "kind": "fixed",
+      "percent": null,
+      "amount": "20.00",
+      "currency": "USD",
+      "min": null,
+      "max": null,
+      "source": "Test source D",
+      "checked_on": "2026-11-01"
+    }
+  ]
+}

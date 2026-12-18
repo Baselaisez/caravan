@@ -1,0 +1,19 @@
+{
+  "presented_on": "2027-01-04",
+  "transport": {
+    "kind": "cmr",
+    "date": "2026-12-15",
+    "count": 1
+  },
+  "insurance": {
+    "amount": "30624.00",
+    "currency": "USD",
+    "cover_from": "2026-12-15"
+  },
+  "documents_held": [
+    "Commercial invoice",
+    "Packing list",
+    "CMR consignment note",
+    "Insurance certificate"
+  ]
+}

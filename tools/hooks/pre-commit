@@ -1,0 +1,11 @@
+#!/bin/sh
+# Blocks a commit when the staged files contain deny-listed terms or credential shapes.
+# The deny-list path comes from env CARAVAN_DENYLIST, or the old name KERVAN_DENYLIST (see tools/clean_scan.py).
+root=$(git rev-parse --show-toplevel) || exit 1
+cd "$root" || exit 1
+python tools/clean_scan.py --staged
+status=$?
+if [ "$status" -ne 0 ]; then
+  echo "pre-commit: clean-data scan failed (exit $status); commit refused." >&2
+  exit 1
+fi

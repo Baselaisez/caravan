@@ -1,0 +1,77 @@
+{
+  "_note": "Invented demo settings for the Plan 4 chain. Every name here is fictional.",
+  "shipment": {
+    "id": "DEMO-1",
+    "rule": "CIP",
+    "place": "Tashkent",
+    "mode": "road",
+    "currency": "USD",
+    "promised": "2027-01-20"
+  },
+  "dates": {
+    "date": "2026-12-14",
+    "order_date": "2026-12-14",
+    "as_of": "2026-12-14",
+    "needed_by": "2027-01-05",
+    "rfq_reply_by": "2026-12-18",
+    "frq_reply_by": "2026-12-18"
+  },
+  "rfq": [
+    {
+      "supplier": "sup-a",
+      "lines": "1,2",
+      "currency": "TRY",
+      "number": "RFQ-2026-0001"
+    },
+    {
+      "supplier": "sup-b",
+      "lines": "1",
+      "currency": "USD",
+      "number": "RFQ-2026-0002"
+    },
+    {
+      "supplier": "sup-c",
+      "lines": "1",
+      "currency": "USD",
+      "number": "RFQ-2026-0003"
+    },
+    {
+      "supplier": "sup-d",
+      "lines": "2",
+      "currency": "USD",
+      "number": "RFQ-2026-0004"
+    },
+    {
+      "supplier": "sup-e",
+      "lines": "3",
+      "currency": "EUR",
+      "number": "RFQ-2026-0005"
+    },
+    {
+      "supplier": "sup-f",
+      "lines": "3",
+      "currency": "TRY",
+      "number": "RFQ-2026-0006"
+    }
+  ],
+  "choose": "1=sup-a,2=sup-d,3=sup-e",
+  "frq": [
+    {
+      "forwarder": "fwd-x",
+      "equipment": "FTL",
+      "number": "FRQ-2026-0001"
+    },
+    {
+      "forwarder": "fwd-y",
+      "equipment": "FTL",
+      "number": "FRQ-2026-0002"
+    }
+  ],
+  "freight_award": "fwd-x",
+  "other": {
+    "item": "insurance",
+    "amount": "120.00",
+    "currency": "USD",
+    "source": "insurer quote by phone"
+  }
+}

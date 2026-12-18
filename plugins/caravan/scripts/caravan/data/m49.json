@@ -1,0 +1,1008 @@
+{
+ "_comment": "Keys of two letters are ISO 3166 alpha-2 codes of 192 of the 193 UN member states: comtrade is the numeric code Comtrade uses (unpadded; it differs from iso_numeric for US, FR, IN, CH, NO), iso_numeric is the 3-digit ISO code (for WITS). Keys of any other length are not countries: WORLD is the all-partners total (code 0, kept apart from partners) and the AREA_ keys are Comtrade partner codes that are groups or special categories, marked aggregate true; rows for them are dropped. Monaco is reported within France (251) and has no key of its own: Comtrade 492 is \"Europe EU, nes\", a group (AREA_EUROPE_EU_NES), not Monaco. AREA_EU (97) is a Comtrade reporter code (the European Union) and is not in Comtrade's partner list; it is kept as an aggregate so that a row with it would be dropped. Observer states and territories are left out until their codes are checked against Comtrade's reference list. Written from the ISO 3166 numeric table, not copied from Comtrade. Comtrade 490 (Other Asia, nes) is deliberately not an aggregate: it reports a real supplier. A partner code that is neither here nor an aggregate is kept and flagged by the market figures; the isAggregate field of a row is not read, its meaning is unverified.",
+ "AF": {
+  "comtrade": "4",
+  "iso_numeric": "004",
+  "aggregate": false
+ },
+ "AL": {
+  "comtrade": "8",
+  "iso_numeric": "008",
+  "aggregate": false
+ },
+ "DZ": {
+  "comtrade": "12",
+  "iso_numeric": "012",
+  "aggregate": false
+ },
+ "AD": {
+  "comtrade": "20",
+  "iso_numeric": "020",
+  "aggregate": false
+ },
+ "AO": {
+  "comtrade": "24",
+  "iso_numeric": "024",
+  "aggregate": false
+ },
+ "AG": {
+  "comtrade": "28",
+  "iso_numeric": "028",
+  "aggregate": false
+ },
+ "AR": {
+  "comtrade": "32",
+  "iso_numeric": "032",
+  "aggregate": false
+ },
+ "AM": {
+  "comtrade": "51",
+  "iso_numeric": "051",
+  "aggregate": false
+ },
+ "AU": {
+  "comtrade": "36",
+  "iso_numeric": "036",
+  "aggregate": false
+ },
+ "AT": {
+  "comtrade": "40",
+  "iso_numeric": "040",
+  "aggregate": false
+ },
+ "AZ": {
+  "comtrade": "31",
+  "iso_numeric": "031",
+  "aggregate": false
+ },
+ "BS": {
+  "comtrade": "44",
+  "iso_numeric": "044",
+  "aggregate": false
+ },
+ "BH": {
+  "comtrade": "48",
+  "iso_numeric": "048",
+  "aggregate": false
+ },
+ "BD": {
+  "comtrade": "50",
+  "iso_numeric": "050",
+  "aggregate": false
+ },
+ "BB": {
+  "comtrade": "52",
+  "iso_numeric": "052",
+  "aggregate": false
+ },
+ "BY": {
+  "comtrade": "112",
+  "iso_numeric": "112",
+  "aggregate": false
+ },
+ "BE": {
+  "comtrade": "56",
+  "iso_numeric": "056",
+  "aggregate": false
+ },
+ "BZ": {
+  "comtrade": "84",
+  "iso_numeric": "084",
+  "aggregate": false
+ },
+ "BJ": {
+  "comtrade": "204",
+  "iso_numeric": "204",
+  "aggregate": false
+ },
+ "BT": {
+  "comtrade": "64",
+  "iso_numeric": "064",
+  "aggregate": false
+ },
+ "BO": {
+  "comtrade": "68",
+  "iso_numeric": "068",
+  "aggregate": false
+ },
+ "BA": {
+  "comtrade": "70",
+  "iso_numeric": "070",
+  "aggregate": false
+ },
+ "BW": {
+  "comtrade": "72",
+  "iso_numeric": "072",
+  "aggregate": false
+ },
+ "BR": {
+  "comtrade": "76",
+  "iso_numeric": "076",
+  "aggregate": false
+ },
+ "BN": {
+  "comtrade": "96",
+  "iso_numeric": "096",
+  "aggregate": false
+ },
+ "BG": {
+  "comtrade": "100",
+  "iso_numeric": "100",
+  "aggregate": false
+ },
+ "BF": {
+  "comtrade": "854",
+  "iso_numeric": "854",
+  "aggregate": false
+ },
+ "BI": {
+  "comtrade": "108",
+  "iso_numeric": "108",
+  "aggregate": false
+ },
+ "CV": {
+  "comtrade": "132",
+  "iso_numeric": "132",
+  "aggregate": false
+ },
+ "KH": {
+  "comtrade": "116",
+  "iso_numeric": "116",
+  "aggregate": false
+ },
+ "CM": {
+  "comtrade": "120",
+  "iso_numeric": "120",
+  "aggregate": false
+ },
+ "CA": {
+  "comtrade": "124",
+  "iso_numeric": "124",
+  "aggregate": false
+ },
+ "CF": {
+  "comtrade": "140",
+  "iso_numeric": "140",
+  "aggregate": false
+ },
+ "TD": {
+  "comtrade": "148",
+  "iso_numeric": "148",
+  "aggregate": false
+ },
+ "CL": {
+  "comtrade": "152",
+  "iso_numeric": "152",
+  "aggregate": false
+ },
+ "CN": {
+  "comtrade": "156",
+  "iso_numeric": "156",
+  "aggregate": false
+ },
+ "CO": {
+  "comtrade": "170",
+  "iso_numeric": "170",
+  "aggregate": false
+ },
+ "KM": {
+  "comtrade": "174",
+  "iso_numeric": "174",
+  "aggregate": false
+ },
+ "CG": {
+  "comtrade": "178",
+  "iso_numeric": "178",
+  "aggregate": false
+ },
+ "CD": {
+  "comtrade": "180",
+  "iso_numeric": "180",
+  "aggregate": false
+ },
+ "CR": {
+  "comtrade": "188",
+  "iso_numeric": "188",
+  "aggregate": false
+ },
+ "CI": {
+  "comtrade": "384",
+  "iso_numeric": "384",
+  "aggregate": false
+ },
+ "HR": {
+  "comtrade": "191",
+  "iso_numeric": "191",
+  "aggregate": false
+ },
+ "CU": {
+  "comtrade": "192",
+  "iso_numeric": "192",
+  "aggregate": false
+ },
+ "CY": {
+  "comtrade": "196",
+  "iso_numeric": "196",
+  "aggregate": false
+ },
+ "CZ": {
+  "comtrade": "203",
+  "iso_numeric": "203",
+  "aggregate": false
+ },
+ "DK": {
+  "comtrade": "208",
+  "iso_numeric": "208",
+  "aggregate": false
+ },
+ "DJ": {
+  "comtrade": "262",
+  "iso_numeric": "262",
+  "aggregate": false
+ },
+ "DM": {
+  "comtrade": "212",
+  "iso_numeric": "212",
+  "aggregate": false
+ },
+ "DO": {
+  "comtrade": "214",
+  "iso_numeric": "214",
+  "aggregate": false
+ },
+ "EC": {
+  "comtrade": "218",
+  "iso_numeric": "218",
+  "aggregate": false
+ },
+ "EG": {
+  "comtrade": "818",
+  "iso_numeric": "818",
+  "aggregate": false
+ },
+ "SV": {
+  "comtrade": "222",
+  "iso_numeric": "222",
+  "aggregate": false
+ },
+ "GQ": {
+  "comtrade": "226",
+  "iso_numeric": "226",
+  "aggregate": false
+ },
+ "ER": {
+  "comtrade": "232",
+  "iso_numeric": "232",
+  "aggregate": false
+ },
+ "EE": {
+  "comtrade": "233",
+  "iso_numeric": "233",
+  "aggregate": false
+ },
+ "SZ": {
+  "comtrade": "748",
+  "iso_numeric": "748",
+  "aggregate": false
+ },
+ "ET": {
+  "comtrade": "231",
+  "iso_numeric": "231",
+  "aggregate": false
+ },
+ "FJ": {
+  "comtrade": "242",
+  "iso_numeric": "242",
+  "aggregate": false
+ },
+ "FI": {
+  "comtrade": "246",
+  "iso_numeric": "246",
+  "aggregate": false
+ },
+ "FR": {
+  "comtrade": "251",
+  "iso_numeric": "250",
+  "aggregate": false
+ },
+ "GA": {
+  "comtrade": "266",
+  "iso_numeric": "266",
+  "aggregate": false
+ },
+ "GM": {
+  "comtrade": "270",
+  "iso_numeric": "270",
+  "aggregate": false
+ },
+ "GE": {
+  "comtrade": "268",
+  "iso_numeric": "268",
+  "aggregate": false
+ },
+ "DE": {
+  "comtrade": "276",
+  "iso_numeric": "276",
+  "aggregate": false
+ },
+ "GH": {
+  "comtrade": "288",
+  "iso_numeric": "288",
+  "aggregate": false
+ },
+ "GR": {
+  "comtrade": "300",
+  "iso_numeric": "300",
+  "aggregate": false
+ },
+ "GD": {
+  "comtrade": "308",
+  "iso_numeric": "308",
+  "aggregate": false
+ },
+ "GT": {
+  "comtrade": "320",
+  "iso_numeric": "320",
+  "aggregate": false
+ },
+ "GN": {
+  "comtrade": "324",
+  "iso_numeric": "324",
+  "aggregate": false
+ },
+ "GW": {
+  "comtrade": "624",
+  "iso_numeric": "624",
+  "aggregate": false
+ },
+ "GY": {
+  "comtrade": "328",
+  "iso_numeric": "328",
+  "aggregate": false
+ },
+ "HT": {
+  "comtrade": "332",
+  "iso_numeric": "332",
+  "aggregate": false
+ },
+ "HN": {
+  "comtrade": "340",
+  "iso_numeric": "340",
+  "aggregate": false
+ },
+ "HU": {
+  "comtrade": "348",
+  "iso_numeric": "348",
+  "aggregate": false
+ },
+ "IS": {
+  "comtrade": "352",
+  "iso_numeric": "352",
+  "aggregate": false
+ },
+ "IN": {
+  "comtrade": "699",
+  "iso_numeric": "356",
+  "aggregate": false
+ },
+ "ID": {
+  "comtrade": "360",
+  "iso_numeric": "360",
+  "aggregate": false
+ },
+ "IR": {
+  "comtrade": "364",
+  "iso_numeric": "364",
+  "aggregate": false
+ },
+ "IQ": {
+  "comtrade": "368",
+  "iso_numeric": "368",
+  "aggregate": false
+ },
+ "IE": {
+  "comtrade": "372",
+  "iso_numeric": "372",
+  "aggregate": false
+ },
+ "IL": {
+  "comtrade": "376",
+  "iso_numeric": "376",
+  "aggregate": false
+ },
+ "IT": {
+  "comtrade": "380",
+  "iso_numeric": "380",
+  "aggregate": false
+ },
+ "JM": {
+  "comtrade": "388",
+  "iso_numeric": "388",
+  "aggregate": false
+ },
+ "JP": {
+  "comtrade": "392",
+  "iso_numeric": "392",
+  "aggregate": false
+ },
+ "JO": {
+  "comtrade": "400",
+  "iso_numeric": "400",
+  "aggregate": false
+ },
+ "KZ": {
+  "comtrade": "398",
+  "iso_numeric": "398",
+  "aggregate": false
+ },
+ "KE": {
+  "comtrade": "404",
+  "iso_numeric": "404",
+  "aggregate": false
+ },
+ "KI": {
+  "comtrade": "296",
+  "iso_numeric": "296",
+  "aggregate": false
+ },
+ "KP": {
+  "comtrade": "408",
+  "iso_numeric": "408",
+  "aggregate": false
+ },
+ "KR": {
+  "comtrade": "410",
+  "iso_numeric": "410",
+  "aggregate": false
+ },
+ "KW": {
+  "comtrade": "414",
+  "iso_numeric": "414",
+  "aggregate": false
+ },
+ "KG": {
+  "comtrade": "417",
+  "iso_numeric": "417",
+  "aggregate": false
+ },
+ "LA": {
+  "comtrade": "418",
+  "iso_numeric": "418",
+  "aggregate": false
+ },
+ "LV": {
+  "comtrade": "428",
+  "iso_numeric": "428",
+  "aggregate": false
+ },
+ "LB": {
+  "comtrade": "422",
+  "iso_numeric": "422",
+  "aggregate": false
+ },
+ "LS": {
+  "comtrade": "426",
+  "iso_numeric": "426",
+  "aggregate": false
+ },
+ "LR": {
+  "comtrade": "430",
+  "iso_numeric": "430",
+  "aggregate": false
+ },
+ "LY": {
+  "comtrade": "434",
+  "iso_numeric": "434",
+  "aggregate": false
+ },
+ "LI": {
+  "comtrade": "438",
+  "iso_numeric": "438",
+  "aggregate": false
+ },
+ "LT": {
+  "comtrade": "440",
+  "iso_numeric": "440",
+  "aggregate": false
+ },
+ "LU": {
+  "comtrade": "442",
+  "iso_numeric": "442",
+  "aggregate": false
+ },
+ "MG": {
+  "comtrade": "450",
+  "iso_numeric": "450",
+  "aggregate": false
+ },
+ "MW": {
+  "comtrade": "454",
+  "iso_numeric": "454",
+  "aggregate": false
+ },
+ "MY": {
+  "comtrade": "458",
+  "iso_numeric": "458",
+  "aggregate": false
+ },
+ "MV": {
+  "comtrade": "462",
+  "iso_numeric": "462",
+  "aggregate": false
+ },
+ "ML": {
+  "comtrade": "466",
+  "iso_numeric": "466",
+  "aggregate": false
+ },
+ "MT": {
+  "comtrade": "470",
+  "iso_numeric": "470",
+  "aggregate": false
+ },
+ "MH": {
+  "comtrade": "584",
+  "iso_numeric": "584",
+  "aggregate": false
+ },
+ "MR": {
+  "comtrade": "478",
+  "iso_numeric": "478",
+  "aggregate": false
+ },
+ "MU": {
+  "comtrade": "480",
+  "iso_numeric": "480",
+  "aggregate": false
+ },
+ "MX": {
+  "comtrade": "484",
+  "iso_numeric": "484",
+  "aggregate": false
+ },
+ "FM": {
+  "comtrade": "583",
+  "iso_numeric": "583",
+  "aggregate": false
+ },
+ "MD": {
+  "comtrade": "498",
+  "iso_numeric": "498",
+  "aggregate": false
+ },
+ "MN": {
+  "comtrade": "496",
+  "iso_numeric": "496",
+  "aggregate": false
+ },
+ "ME": {
+  "comtrade": "499",
+  "iso_numeric": "499",
+  "aggregate": false
+ },
+ "MA": {
+  "comtrade": "504",
+  "iso_numeric": "504",
+  "aggregate": false
+ },
+ "MZ": {
+  "comtrade": "508",
+  "iso_numeric": "508",
+  "aggregate": false
+ },
+ "MM": {
+  "comtrade": "104",
+  "iso_numeric": "104",
+  "aggregate": false
+ },
+ "NA": {
+  "comtrade": "516",
+  "iso_numeric": "516",
+  "aggregate": false
+ },
+ "NR": {
+  "comtrade": "520",
+  "iso_numeric": "520",
+  "aggregate": false
+ },
+ "NP": {
+  "comtrade": "524",
+  "iso_numeric": "524",
+  "aggregate": false
+ },
+ "NL": {
+  "comtrade": "528",
+  "iso_numeric": "528",
+  "aggregate": false
+ },
+ "NZ": {
+  "comtrade": "554",
+  "iso_numeric": "554",
+  "aggregate": false
+ },
+ "NI": {
+  "comtrade": "558",
+  "iso_numeric": "558",
+  "aggregate": false
+ },
+ "NE": {
+  "comtrade": "562",
+  "iso_numeric": "562",
+  "aggregate": false
+ },
+ "NG": {
+  "comtrade": "566",
+  "iso_numeric": "566",
+  "aggregate": false
+ },
+ "MK": {
+  "comtrade": "807",
+  "iso_numeric": "807",
+  "aggregate": false
+ },
+ "NO": {
+  "comtrade": "579",
+  "iso_numeric": "578",
+  "aggregate": false
+ },
+ "OM": {
+  "comtrade": "512",
+  "iso_numeric": "512",
+  "aggregate": false
+ },
+ "PK": {
+  "comtrade": "586",
+  "iso_numeric": "586",
+  "aggregate": false
+ },
+ "PW": {
+  "comtrade": "585",
+  "iso_numeric": "585",
+  "aggregate": false
+ },
+ "PA": {
+  "comtrade": "591",
+  "iso_numeric": "591",
+  "aggregate": false
+ },
+ "PG": {
+  "comtrade": "598",
+  "iso_numeric": "598",
+  "aggregate": false
+ },
+ "PY": {
+  "comtrade": "600",
+  "iso_numeric": "600",
+  "aggregate": false
+ },
+ "PE": {
+  "comtrade": "604",
+  "iso_numeric": "604",
+  "aggregate": false
+ },
+ "PH": {
+  "comtrade": "608",
+  "iso_numeric": "608",
+  "aggregate": false
+ },
+ "PL": {
+  "comtrade": "616",
+  "iso_numeric": "616",
+  "aggregate": false
+ },
+ "PT": {
+  "comtrade": "620",
+  "iso_numeric": "620",
+  "aggregate": false
+ },
+ "QA": {
+  "comtrade": "634",
+  "iso_numeric": "634",
+  "aggregate": false
+ },
+ "RO": {
+  "comtrade": "642",
+  "iso_numeric": "642",
+  "aggregate": false
+ },
+ "RU": {
+  "comtrade": "643",
+  "iso_numeric": "643",
+  "aggregate": false
+ },
+ "RW": {
+  "comtrade": "646",
+  "iso_numeric": "646",
+  "aggregate": false
+ },
+ "KN": {
+  "comtrade": "659",
+  "iso_numeric": "659",
+  "aggregate": false
+ },
+ "LC": {
+  "comtrade": "662",
+  "iso_numeric": "662",
+  "aggregate": false
+ },
+ "VC": {
+  "comtrade": "670",
+  "iso_numeric": "670",
+  "aggregate": false
+ },
+ "WS": {
+  "comtrade": "882",
+  "iso_numeric": "882",
+  "aggregate": false
+ },
+ "SM": {
+  "comtrade": "674",
+  "iso_numeric": "674",
+  "aggregate": false
+ },
+ "ST": {
+  "comtrade": "678",
+  "iso_numeric": "678",
+  "aggregate": false
+ },
+ "SA": {
+  "comtrade": "682",
+  "iso_numeric": "682",
+  "aggregate": false
+ },
+ "SN": {
+  "comtrade": "686",
+  "iso_numeric": "686",
+  "aggregate": false
+ },
+ "RS": {
+  "comtrade": "688",
+  "iso_numeric": "688",
+  "aggregate": false
+ },
+ "SC": {
+  "comtrade": "690",
+  "iso_numeric": "690",
+  "aggregate": false
+ },
+ "SL": {
+  "comtrade": "694",
+  "iso_numeric": "694",
+  "aggregate": false
+ },
+ "SG": {
+  "comtrade": "702",
+  "iso_numeric": "702",
+  "aggregate": false
+ },
+ "SK": {
+  "comtrade": "703",
+  "iso_numeric": "703",
+  "aggregate": false
+ },
+ "SI": {
+  "comtrade": "705",
+  "iso_numeric": "705",
+  "aggregate": false
+ },
+ "SB": {
+  "comtrade": "90",
+  "iso_numeric": "090",
+  "aggregate": false
+ },
+ "SO": {
+  "comtrade": "706",
+  "iso_numeric": "706",
+  "aggregate": false
+ },
+ "ZA": {
+  "comtrade": "710",
+  "iso_numeric": "710",
+  "aggregate": false
+ },
+ "SS": {
+  "comtrade": "728",
+  "iso_numeric": "728",
+  "aggregate": false
+ },
+ "ES": {
+  "comtrade": "724",
+  "iso_numeric": "724",
+  "aggregate": false
+ },
+ "LK": {
+  "comtrade": "144",
+  "iso_numeric": "144",
+  "aggregate": false
+ },
+ "SD": {
+  "comtrade": "729",
+  "iso_numeric": "729",
+  "aggregate": false
+ },
+ "SR": {
+  "comtrade": "740",
+  "iso_numeric": "740",
+  "aggregate": false
+ },
+ "SE": {
+  "comtrade": "752",
+  "iso_numeric": "752",
+  "aggregate": false
+ },
+ "CH": {
+  "comtrade": "757",
+  "iso_numeric": "756",
+  "aggregate": false
+ },
+ "SY": {
+  "comtrade": "760",
+  "iso_numeric": "760",
+  "aggregate": false
+ },
+ "TJ": {
+  "comtrade": "762",
+  "iso_numeric": "762",
+  "aggregate": false
+ },
+ "TZ": {
+  "comtrade": "834",
+  "iso_numeric": "834",
+  "aggregate": false
+ },
+ "TH": {
+  "comtrade": "764",
+  "iso_numeric": "764",
+  "aggregate": false
+ },
+ "TL": {
+  "comtrade": "626",
+  "iso_numeric": "626",
+  "aggregate": false
+ },
+ "TG": {
+  "comtrade": "768",
+  "iso_numeric": "768",
+  "aggregate": false
+ },
+ "TO": {
+  "comtrade": "776",
+  "iso_numeric": "776",
+  "aggregate": false
+ },
+ "TT": {
+  "comtrade": "780",
+  "iso_numeric": "780",
+  "aggregate": false
+ },
+ "TN": {
+  "comtrade": "788",
+  "iso_numeric": "788",
+  "aggregate": false
+ },
+ "TR": {
+  "comtrade": "792",
+  "iso_numeric": "792",
+  "aggregate": false
+ },
+ "TM": {
+  "comtrade": "795",
+  "iso_numeric": "795",
+  "aggregate": false
+ },
+ "TV": {
+  "comtrade": "798",
+  "iso_numeric": "798",
+  "aggregate": false
+ },
+ "UG": {
+  "comtrade": "800",
+  "iso_numeric": "800",
+  "aggregate": false
+ },
+ "UA": {
+  "comtrade": "804",
+  "iso_numeric": "804",
+  "aggregate": false
+ },
+ "AE": {
+  "comtrade": "784",
+  "iso_numeric": "784",
+  "aggregate": false
+ },
+ "GB": {
+  "comtrade": "826",
+  "iso_numeric": "826",
+  "aggregate": false
+ },
+ "US": {
+  "comtrade": "842",
+  "iso_numeric": "840",
+  "aggregate": false
+ },
+ "UY": {
+  "comtrade": "858",
+  "iso_numeric": "858",
+  "aggregate": false
+ },
+ "UZ": {
+  "comtrade": "860",
+  "iso_numeric": "860",
+  "aggregate": false
+ },
+ "VU": {
+  "comtrade": "548",
+  "iso_numeric": "548",
+  "aggregate": false
+ },
+ "VE": {
+  "comtrade": "862",
+  "iso_numeric": "862",
+  "aggregate": false
+ },
+ "VN": {
+  "comtrade": "704",
+  "iso_numeric": "704",
+  "aggregate": false
+ },
+ "YE": {
+  "comtrade": "887",
+  "iso_numeric": "887",
+  "aggregate": false
+ },
+ "ZM": {
+  "comtrade": "894",
+  "iso_numeric": "894",
+  "aggregate": false
+ },
+ "ZW": {
+  "comtrade": "716",
+  "iso_numeric": "716",
+  "aggregate": false
+ },
+ "WORLD": {
+  "comtrade": "0",
+  "iso_numeric": "000",
+  "aggregate": false
+ },
+ "AREA_EU": {
+  "comtrade": "97",
+  "iso_numeric": null,
+  "aggregate": true
+ },
+ "AREA_NES": {
+  "comtrade": "899",
+  "iso_numeric": null,
+  "aggregate": true
+ },
+ "AREA_BUNKERS": {
+  "comtrade": "837",
+  "iso_numeric": null,
+  "aggregate": true
+ },
+ "AREA_FREE_ZONES": {
+  "comtrade": "838",
+  "iso_numeric": null,
+  "aggregate": true
+ },
+ "AREA_SPECIAL": {
+  "comtrade": "839",
+  "iso_numeric": null,
+  "aggregate": true
+ },
+ "AREA_OTHER_EUROPE_NES": {
+  "comtrade": "568",
+  "iso_numeric": null,
+  "aggregate": true
+ },
+ "AREA_OTHER_AFRICA_NES": {
+  "comtrade": "577",
+  "iso_numeric": null,
+  "aggregate": true
+ },
+ "AREA_EUROPE_EU_NES": {
+  "comtrade": "492",
+  "iso_numeric": null,
+  "aggregate": true
+ }
+}

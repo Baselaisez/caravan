@@ -1,0 +1,10 @@
+{
+  "id": "fwd-y",
+  "role": "forwarder",
+  "name": "Sahte Spedisyon A.S.",
+  "address_lines": [
+    "Ornek Cd. 12",
+    "Izmir"
+  ],
+  "country": "TR"
+}

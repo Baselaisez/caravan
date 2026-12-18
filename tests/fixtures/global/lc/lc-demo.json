@@ -1,0 +1,20 @@
+{
+  "amount": {"value": "27840.00", "tag": "32B"},
+  "currency": {"value": "USD", "tag": "32B"},
+  "tolerance_percent": null,
+  "about": false,
+  "applicant": {"value": "Xayoliy Savdo MChJ", "tag": "50"},
+  "beneficiary": {"value": "Kurmaca Ev Tekstili A.Ş.", "tag": "59"},
+  "expiry_date": {"value": "2027-01-15", "tag": "31D"},
+  "expiry_place": {"value": "Istanbul", "tag": "31D"},
+  "latest_shipment": {"value": "2026-12-20", "tag": "44C"},
+  "presentation_days": {"value": 21, "tag": "48"},
+  "partial_shipments": {"value": false, "tag": "43P"},
+  "transhipment": {"value": true, "tag": "43T"},
+  "taking_in_charge": {"value": "Istanbul", "tag": "44A"},
+  "final_destination": {"value": "Tashkent", "tag": "44B"},
+  "goods": {"value": ["Bed linen set, cotton, 200×220", "Tablecloth, cotton, 160×220", "Towel set, terry, 4 pcs"], "tag": "45A"},
+  "incoterm": {"value": "CIP", "tag": "45A"},
+  "documents_required": {"value": ["Commercial invoice", "Packing list", "CMR consignment note", "Insurance certificate"], "tag": "46A"},
+  "insurance_percent": {"value": "110", "tag": "46A"}
+}

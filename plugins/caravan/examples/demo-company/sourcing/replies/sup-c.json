@@ -1,0 +1,21 @@
+{
+  "request": "RFQ-2026-0003",
+  "received": "2026-12-15",
+  "source": "email",
+  "lines": [
+    {
+      "line": 1,
+      "unit_price": "11.50",
+      "currency": "USD",
+      "vat_included": false,
+      "vat_rate": "0",
+      "rule": "EXW",
+      "price_place": "supplier_works",
+      "moq": "1500",
+      "lead_days": 10,
+      "valid_until": "2027-01-31",
+      "origin": "TR",
+      "note": null
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "sup-a",
+  "role": "supplier",
+  "name": "Örnek Dokuma Ltd.",
+  "address_lines": [
+    "Deneme Sk. 1",
+    "Bursa"
+  ],
+  "country": "TR"
+}

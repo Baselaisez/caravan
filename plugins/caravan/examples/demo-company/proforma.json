@@ -1,0 +1,72 @@
+{
+  "kind": "proforma",
+  "doc_id": "demo-proforma",
+  "buyer": {
+    "name": "Xayoliy Savdo MChJ",
+    "address_lines": [
+      "Tashkent"
+    ],
+    "country": "UZ",
+    "tax_id": null
+  },
+  "currency": "USD",
+  "incoterm": "CIP",
+  "named_place": "Tashkent",
+  "mode": "road",
+  "place_is_inland": true,
+  "lines": [
+    {
+      "no": 1,
+      "sku": "BL-200220",
+      "description": "Bed linen set, cotton, 200×220",
+      "hs_code": "630221",
+      "qty": "1200",
+      "unit": "pcs",
+      "unit_price": "11.90",
+      "boxes": 120,
+      "pcs_per_box": 10,
+      "net_kg": "1920",
+      "gross_kg": "2040",
+      "origin": "TR"
+    },
+    {
+      "no": 2,
+      "sku": "TC-160220",
+      "description": "Tablecloth, cotton, 160×220",
+      "hs_code": "630251",
+      "qty": "800",
+      "unit": "pcs",
+      "unit_price": "8.70",
+      "boxes": 40,
+      "pcs_per_box": 20,
+      "net_kg": "720",
+      "gross_kg": "768",
+      "origin": "TR"
+    },
+    {
+      "no": 3,
+      "sku": "TS-4",
+      "description": "Towel set, terry, 4 pcs",
+      "hs_code": "630260",
+      "qty": "600",
+      "unit": "pcs",
+      "unit_price": "9.05",
+      "boxes": 50,
+      "pcs_per_box": 12,
+      "net_kg": "840",
+      "gross_kg": "880",
+      "origin": "TR"
+    }
+  ],
+  "freight": "1050.00",
+  "insurance": "120.00",
+  "payment_terms": "30 % advance, 70 % against documents",
+  "validity_days": 30,
+  "langs": [
+    "en"
+  ],
+  "issue_date": "2026-12-05",
+  "legal_invoice": null,
+  "ref": null,
+  "notes": []
+}

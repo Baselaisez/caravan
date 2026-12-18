@@ -1,0 +1,174 @@
+{
+  "at_rule": {
+    "CIP": 2799000,
+    "CPT": 2787000,
+    "DAP": 2787000,
+    "DDP": 3977553,
+    "DPU": 2793000,
+    "EXW": 2667000,
+    "FCA": 2682000
+  },
+  "complete": true,
+  "currency": "USD",
+  "doc_id": "demo-landed",
+  "issues": [
+    {
+      "code": "W_CUSTOMS_VALUE_FULL_CARRIAGE",
+      "line": null,
+      "message": "the customs value includes the whole main carriage; carriage after the border may be left out when the invoice shows it separately, so the customs value, duty and VAT err high",
+      "severity": "warning"
+    },
+    {
+      "code": "W_MIN_WEIGHT_ASSUMED",
+      "line": null,
+      "message": "the UZ pack does not say whether a minimum duty per kg is on net or gross weight; gross is used, so the duty errs high",
+      "severity": "warning"
+    }
+  ],
+  "landed_alternative": null,
+  "lines": [
+    {
+      "alternatives": [],
+      "boxes": 120,
+      "customs_value": 1501015,
+      "description": "Bed linen set, cotton, 200×220",
+      "dest_code": null,
+      "duty": 408000,
+      "duty_basis": "min_per_kg",
+      "excise": 0,
+      "export_clearance": 8297,
+      "fees": 4735,
+      "goods": 1428000,
+      "gross_kg": "2040",
+      "hs_code": "630221",
+      "import_clearance": 11063,
+      "incomplete": [],
+      "insurance": 6638,
+      "landed": 1928132,
+      "lookup_code": "630221",
+      "main_carriage": 58080,
+      "net_kg": "1920",
+      "no": 1,
+      "per_unit": 1607,
+      "qty": "1200",
+      "sku": "BL-200220",
+      "unit": "pcs",
+      "unloading_at_destination": 3319,
+      "vat": 229082
+    },
+    {
+      "alternatives": [],
+      "boxes": 40,
+      "customs_value": 723489,
+      "description": "Tablecloth, cotton, 160×220",
+      "dest_code": null,
+      "duty": 153600,
+      "duty_basis": "min_per_kg",
+      "excise": 0,
+      "export_clearance": 3124,
+      "fees": 1783,
+      "goods": 696000,
+      "gross_kg": "768",
+      "hs_code": "630251",
+      "import_clearance": 4165,
+      "incomplete": [],
+      "insurance": 2499,
+      "landed": 884286,
+      "lookup_code": "630251",
+      "main_carriage": 21866,
+      "net_kg": "720",
+      "no": 2,
+      "per_unit": 1105,
+      "qty": "800",
+      "sku": "TC-160220",
+      "unit": "pcs",
+      "unloading_at_destination": 1249,
+      "vat": 105251
+    },
+    {
+      "alternatives": [],
+      "boxes": 50,
+      "customs_value": 574496,
+      "description": "Towel set, terry, 4 pcs",
+      "dest_code": null,
+      "duty": 176000,
+      "duty_basis": "min_per_kg",
+      "excise": 0,
+      "export_clearance": 3579,
+      "fees": 2042,
+      "goods": 543000,
+      "gross_kg": "880",
+      "hs_code": "630260",
+      "import_clearance": 4772,
+      "incomplete": [],
+      "insurance": 2863,
+      "landed": 758742,
+      "lookup_code": "630260",
+      "main_carriage": 25054,
+      "net_kg": "840",
+      "no": 3,
+      "per_unit": 1265,
+      "qty": "600",
+      "sku": "TS-4",
+      "unit": "pcs",
+      "unloading_at_destination": 1432,
+      "vat": 90060
+    }
+  ],
+  "missing": [],
+  "ok": true,
+  "show_in": null,
+  "sources": [
+    {
+      "checked_on": "2026-12-12",
+      "from": "pack UZ",
+      "item": "duty 6302 (standard)",
+      "source": "https://lex.uz/ru/docs/3802366"
+    },
+    {
+      "checked_on": "2026-12-12",
+      "from": "pack UZ",
+      "item": "excise 63 (standard)",
+      "source": "https://lex.uz/ru/docs/4674893"
+    },
+    {
+      "checked_on": "2026-12-12",
+      "from": "pack UZ",
+      "item": "base amount BRV",
+      "source": "https://lex.uz/docs/8283656"
+    },
+    {
+      "checked_on": "2026-12-12",
+      "from": "pack UZ",
+      "item": "fee Customs clearance fee (per declaration)",
+      "source": "https://lex.uz/ru/docs/7358261"
+    },
+    {
+      "checked_on": "2026-12-06",
+      "from": "pack UZ",
+      "item": "vat * (standard)",
+      "source": "https://lex.uz/ru/docs/4674893"
+    },
+    {
+      "checked_on": "2026-12-05",
+      "from": "rates rates/cbu_2026-12-05_official.json",
+      "item": "CBU rates of 2026-12-05 (official)",
+      "source": "Central Bank of the Republic of Uzbekistan"
+    }
+  ],
+  "totals": {
+    "customs_value": 2799000,
+    "duty": 737600,
+    "excise": 0,
+    "export_clearance": 15000,
+    "fees": 8560,
+    "goods": 2667000,
+    "import_clearance": 20000,
+    "incomplete": [],
+    "insurance": 12000,
+    "landed": 3571160,
+    "main_carriage": 105000,
+    "unloading_at_destination": 6000,
+    "vat": 424393
+  }
+}

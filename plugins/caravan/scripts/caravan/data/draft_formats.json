@@ -1,0 +1,24 @@
+{
+  "_comment": "How a draft writes numbers and dates (Task 22). en, tr and ru are fixed. A language the origin pack lists uses the pack's number_format (pack_formats) and ISO dates. Any other language gets plain numbers (19488.00 USD) and ISO dates.",
+  "languages": {
+    "en": {"group": ",", "decimal": ".", "date": "{d} {mon} {yyyy}",
+           "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]},
+    "tr": {"group": ".", "decimal": ",", "date": "{dd}.{mm}.{yyyy}"},
+    "ru": {"group": " ", "decimal": ",", "date": "{dd}.{mm}.{yyyy}"}
+  },
+  "pack_formats": {
+    "comma_dot": {"group": ",", "decimal": "."},
+    "dot_comma": {"group": ".", "decimal": ","},
+    "space_comma": {"group": " ", "decimal": ","},
+    "apostrophe_dot": {"group": "'", "decimal": "."},
+    "indian": {"group": ",", "decimal": ".", "indian": true}
+  },
+  "plain": {"group": "", "decimal": ".", "date": "{yyyy}-{mm}-{dd}"},
+  "_percent_comment": "How a draft may write a percent: a sign, or a word before or after the number. The leak check reads them to find a margin written in words (yüzde 26,09; 26 процентов). A word ending in * is a stem: any letters may follow it.",
+  "percent_signs": ["%", "％", "٪"],
+  "percent_words": {
+    "en": {"after": ["percent", "per cent", "per-cent", "pct", "percentage point*"]},
+    "tr": {"before": ["yüzde"]},
+    "ru": {"after": ["процент*", "проц", "проц."]}
+  }
+}

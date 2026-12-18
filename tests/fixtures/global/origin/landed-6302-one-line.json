@@ -1,0 +1,19 @@
+{
+  "doc_id": "zy-origin-one-line",
+  "currency": "USD",
+  "origin": "ZZ",
+  "destination": "ZY",
+  "shipment_date": "2026-12-15",
+  "mode": "road",
+  "allocate_by": "weight",
+  "regime": "standard",
+  "lines": [
+    {"sku": "BL-1", "description": "Bed linen set (fictional)", "hs_code": "6302", "dest_code": null,
+     "qty": "1000", "unit": "pcs", "exw_unit_price": "5.00", "net_kg": "1000", "gross_kg": "1100", "boxes": 50}
+  ],
+  "costs": {"export_clearance": "100.00", "main_carriage": "300.00", "insurance": "30.00",
+            "unloading_at_destination": "0.00", "import_clearance": "0.00"},
+  "extra_rates": [],
+  "rates_file": null,
+  "show_in": null
+}

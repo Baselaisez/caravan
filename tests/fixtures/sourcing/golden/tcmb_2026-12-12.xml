@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Tarih_Date Tarih="12.12.2026" Date="12/12/2026" Bulten_No="2026/000">
+	<Currency CrossOrder="0" Kod="USD" CurrencyCode="USD">
+		<Unit>1</Unit>
+		<CurrencyName>US DOLLAR</CurrencyName>
+		<ForexBuying>40.0000</ForexBuying>
+		<ForexSelling>40.1000</ForexSelling>
+	</Currency>
+	<Currency CrossOrder="1" Kod="EUR" CurrencyCode="EUR">
+		<Unit>1</Unit>
+		<CurrencyName>EURO</CurrencyName>
+		<ForexBuying>45.2500</ForexBuying>
+		<ForexSelling>45.3500</ForexSelling>
+	</Currency>
+</Tarih_Date>

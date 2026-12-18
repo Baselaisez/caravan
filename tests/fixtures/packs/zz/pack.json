@@ -1,0 +1,29 @@
+{
+  "country": "ZZ",
+  "name": "Zedland (test fixture)",
+  "roles": ["origin", "destination"],
+  "version": "test-1",
+  "currency": "USD",
+  "fx_source": "file",
+  "languages": ["en"],
+  "number_format": "space_comma",
+  "cisg": {"value": true, "source": "Test source C", "checked_on": "2026-11-01"},
+  "destination": {
+    "customs_value_basis": "cif",
+    "vat_base": ["customs_value", "duty", "excise"],
+    "min_per_kg_weight": "net"
+  },
+  "codes_build": {
+    "sheet": "Sheet1",
+    "code_column": "A",
+    "description_column": "B",
+    "source": "Test source E",
+    "checked_on": "2026-11-01"
+  },
+  "files": {
+    "rates.csv": {"source": "Test source A to D", "checked_on": "2026-11-01"},
+    "fees.json": {"source": "Test source D", "checked_on": "2026-11-01"},
+    "codes.csv": {"source": "Test source E", "checked_on": "2026-11-01"},
+    "texts.json": {"source": "Test source T", "checked_on": "2026-11-01"}
+  }
+}

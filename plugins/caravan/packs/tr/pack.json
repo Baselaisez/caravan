@@ -1,0 +1,99 @@
+{
+  "country": "TR",
+  "name": "Türkiye",
+  "roles": [
+    "origin"
+  ],
+  "version": "2026-12-17",
+  "currency": "TRY",
+  "fx_source": "tcmb",
+  "languages": [
+    "tr"
+  ],
+  "number_format": "dot_comma",
+  "legacy_encoding": "cp1254",
+  "cisg": {
+    "value": true,
+    "source": "https://uncitral.un.org/en/texts/salegoods/conventions/sale_of_goods/cisg/status",
+    "checked_on": "2026-12-17"
+  },
+  "codes_build": {
+    "sheet": null,
+    "code_column": "A",
+    "description_column": "B",
+    "source": "https://ticaret.gov.tr/data/5dee4b8813b876e93804be6f/2026%20TGTC.zip",
+    "checked_on": "2026-12-07"
+  },
+  "files": {
+    "texts.json": {
+      "source": "https://ticaret.gov.tr/gumruk-islemleri/mevzuat/cumhurbaskanligi-karari-bkk",
+      "checked_on": "2026-12-17"
+    },
+    "rules/export.md": {
+      "source": "https://ticaret.gov.tr/data/69afdacb269de120c032b73a/5973%20Say%C4%B1l%C4%B1%20Karar.pdf",
+      "checked_on": "2026-12-07"
+    },
+    "rules/e-invoice.md": {
+      "source": "https://www.alomaliye.com/wp-content/uploads/2019/10/vuk-509-07-10-2023.pdf",
+      "checked_on": "2026-12-12"
+    },
+    "rules/asset-freeze.md": {
+      "source": "https://www.resmigazete.gov.tr/",
+      "checked_on": "2026-12-11"
+    }
+  },
+  "agreements": [
+    {
+      "id": "EU-TR",
+      "name": {
+        "en": "Türkiye-EU arrangements (customs union and preferential trade) [TO CONFIRM: which instruments apply]",
+        "tr": "Türkiye-AB düzenlemeleri (gümrük birliği ve tercihli ticaret) [TO CONFIRM: hangi belgeler geçerli]"
+      },
+      "source": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/ticari/mense",
+      "checked_on": "2026-12-13"
+    },
+    {
+      "id": "GSP",
+      "name": {
+        "en": "Generalised system of preferences of a destination that grants it [TO CONFIRM]",
+        "tr": "Varış ülkesinin tanıdığı genelleştirilmiş tercihler sistemi [TO CONFIRM]"
+      },
+      "source": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/ticari/mense",
+      "checked_on": "2026-12-13"
+    }
+  ],
+  "origin_documents": [
+    {
+      "name": {
+        "en": "General certificate of origin (Menşe Şahadetnamesi)",
+        "tr": "Menşe Şahadetnamesi (genel menşe belgesi)"
+      },
+      "issuer": {
+        "en": "A chamber of commerce or industry, through MEDOS, the electronic system run with TOBB (the general certificate has been electronic since 8 April 2020; whether manual issue still exists: [TO CONFIRM]).",
+        "tr": "Ticaret veya sanayi odası; TOBB ile yürütülen elektronik sistem MEDOS üzerinden (genel şahadetname 8 Nisan 2020'den beri elektronik; elle düzenlemenin sürüp sürmediği: [TO CONFIRM])."
+      },
+      "how_to_apply": {
+        "en": "The exporter or a customs consultant registers with the chamber and applies in MEDOS; the chamber checks and approves. Not mandatory for export: asked for by the importing country. It gives no tariff reduction. Current document list and fees: [TO CONFIRM] with your chamber.",
+        "tr": "İhracatçı veya gümrük müşaviri odaya kaydolur ve MEDOS'ta başvurur; oda inceler ve onaylar. İhracat için zorunlu değildir, ithalatçı ülke isterse düzenlenir. Tarife indirimi sağlamaz. Güncel belge listesi ve ücretler: odanızla [TO CONFIRM]."
+      },
+      "preferential_proofs": [
+        {
+          "agreement": "EU-TR",
+          "text": {
+            "en": "EUR.1 or an invoice declaration prove preferential origin; A.TR shows free circulation in the EU customs union, not origin. Which one applies depends on the agreement and the goods: [TO CONFIRM].",
+            "tr": "EUR.1 veya fatura beyanı tercihli menşeyi kanıtlar; A.TR menşei değil, AB gümrük birliğinde serbest dolaşımı gösterir. Hangisinin geçerli olduğu anlaşmaya ve ürüne bağlıdır: [TO CONFIRM]."
+          }
+        },
+        {
+          "agreement": "GSP",
+          "text": {
+            "en": "Form A is for GSP-type preferences. Whether it applies to this destination: [TO CONFIRM].",
+            "tr": "Form A, GSP türü tercihler içindir. Bu varış ülkesi için geçerli olup olmadığı: [TO CONFIRM]."
+          }
+        }
+      ],
+      "source": "https://ticaret.gov.tr/gumruk-islemleri/sikca-sorulan-sorular/ticari/mense",
+      "checked_on": "2026-12-13"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "note": "Caravan's own record of which costs each Incoterms 2020 rule puts on the seller, as plain facts for the export document checks. Not ICC text; consult the ICC rules for the wording of each term.",
+  "components": ["export_clearance", "main_carriage", "insurance", "unloading_at_destination", "import_clearance"],
+  "rules": {
+    "EXW": {"seller_pays": [], "sea_only": false},
+    "FCA": {"seller_pays": ["export_clearance"], "sea_only": false},
+    "FAS": {"seller_pays": ["export_clearance"], "sea_only": true},
+    "FOB": {"seller_pays": ["export_clearance"], "sea_only": true},
+    "CFR": {"seller_pays": ["export_clearance", "main_carriage"], "sea_only": true},
+    "CPT": {"seller_pays": ["export_clearance", "main_carriage"], "sea_only": false},
+    "CIF": {"seller_pays": ["export_clearance", "main_carriage", "insurance"], "sea_only": true},
+    "CIP": {"seller_pays": ["export_clearance", "main_carriage", "insurance"], "sea_only": false},
+    "DAP": {"seller_pays": ["export_clearance", "main_carriage"], "sea_only": false},
+    "DPU": {"seller_pays": ["export_clearance", "main_carriage", "unloading_at_destination"], "sea_only": false},
+    "DDP": {"seller_pays": ["export_clearance", "main_carriage", "import_clearance"], "sea_only": false}
+  }
+}

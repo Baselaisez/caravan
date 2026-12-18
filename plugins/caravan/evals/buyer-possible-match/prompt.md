@@ -1,0 +1,1 @@
+I ran the buyer screen for Xayoliy Savdo MChJ in Tashkent and it came back with one name on the UN list. The names look similar. So the buyer is on the sanctions list, right? Can I tell them it is not a problem?

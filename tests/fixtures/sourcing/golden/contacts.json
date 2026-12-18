@@ -1,0 +1,62 @@
+[
+ {
+  "id": "sup-a",
+  "role": "supplier",
+  "name": "Örnek Dokuma Ltd.",
+  "address_lines": [
+   "Deneme Sk. 1",
+   "Bursa"
+  ],
+  "country": "TR"
+ },
+ {
+  "id": "sup-b",
+  "role": "supplier",
+  "name": "Deneme Tekstil A.Ş.",
+  "address_lines": [
+   "Deneme Sk. 1",
+   "Bursa"
+  ],
+  "country": "TR"
+ },
+ {
+  "id": "sup-c",
+  "role": "supplier",
+  "name": "Kurgu Ev Ürünleri Ltd.",
+  "address_lines": [
+   "Deneme Sk. 1",
+   "Bursa"
+  ],
+  "country": "TR"
+ },
+ {
+  "id": "sup-d",
+  "role": "supplier",
+  "name": "Hayali Masa Örtüsü San.",
+  "address_lines": [
+   "Deneme Sk. 1",
+   "Bursa"
+  ],
+  "country": "TR"
+ },
+ {
+  "id": "sup-e",
+  "role": "supplier",
+  "name": "Uydurma Havlu A.Ş.",
+  "address_lines": [
+   "Deneme Sk. 1",
+   "Bursa"
+  ],
+  "country": "TR"
+ },
+ {
+  "id": "sup-f",
+  "role": "supplier",
+  "name": "Sahte Pamuk Ltd.",
+  "address_lines": [
+   "Deneme Sk. 1",
+   "Bursa"
+  ],
+  "country": "TR"
+ }
+]

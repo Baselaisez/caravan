@@ -1,0 +1,21 @@
+{
+  "meta": {"goldenCopy": {"publishDate": "2026-12-10T00:00:00Z"}, "pagination": {"currentPage": 1, "perPage": 10, "from": 1, "to": 3, "total": 3}},
+  "data": [
+    {"type": "lei-records", "id": "529900TESTFIXTURE001",
+     "attributes": {"lei": "529900TESTFIXTURE001",
+                    "entity": {"legalName": {"name": "Ipak Yoli Savdo MChJ", "language": "uz"},
+                               "otherNames": [{"name": "Ipak Yoli Trade LLC", "type": "ALTERNATIVE_LANGUAGE_LEGAL_NAME", "language": "en"}],
+                               "legalAddress": {"country": "UZ", "city": "Tashkent"},
+                               "status": "ACTIVE"},
+                    "registration": {"status": "ISSUED", "lastUpdateDate": "2026-05-01T08:00:00Z"}}},
+    {"type": "lei-records", "id": "529900TESTFIXTURE002",
+     "attributes": {"lei": "529900TESTFIXTURE002",
+                    "entity": {"legalName": {"name": "Ipak Yoli Savdo Group MChJ"},
+                               "legalAddress": {"country": "UZ"},
+                               "status": "INACTIVE"},
+                    "registration": {"status": "LAPSED", "lastUpdateDate": "2024-02-03T10:00:00Z"}}},
+    {"type": "lei-records", "id": "529900TESTFIXTURE003",
+     "attributes": {"lei": "529900TESTFIXTURE003",
+                    "entity": {"legalName": {"name": "Tolqin Metall LLC"}, "legalAddress": {"country": "UZ"}}}}
+  ]
+}

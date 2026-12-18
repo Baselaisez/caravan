@@ -1,0 +1,4 @@
+{"materials": [
+  {"name": "fabric", "hs": "5208", "value": "4.00", "currency": "USD", "origin": "non_originating"},
+  {"name": "thread", "hs": "5401", "value": "0.25", "currency": "USD", "origin": "originating"}
+]}

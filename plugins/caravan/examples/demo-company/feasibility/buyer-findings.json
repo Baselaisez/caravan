@@ -1,0 +1,22 @@
+{
+  "verdict": "proceed",
+  "summary": "Xayoliy Savdo MChJ, Tashkent: a registered importer of home textiles; two sources agree on the address and the activity.",
+  "findings": [
+    {"tier": "VERIFIED", "text": "Registered as a limited liability company (MChJ) in Tashkent", "source": "national company register entry", "date": "2026-12-11"},
+    {"tier": "MEDIUM", "text": "The website and a trade-fair listing give the same address and home-textile imports", "source": "company website; trade-fair exhibitor list", "date": "2026-12-11"},
+    {"tier": "LOW", "text": "The company says it has imported home textiles for ten years", "source": "company website, own claim", "date": "2026-12-11"},
+    {"tier": "DATA GAP", "text": "No court or complaint record could be searched", "source": "national court registers (no search interface)", "date": "2026-12-11"}
+  ],
+  "red_flags": [],
+  "questions": [
+    {"question": "Who signs the contract and who pays?", "decision": "Whether the payment terms need a letter of credit"},
+    {"question": "Is Uzbekistan the goods' final destination?", "decision": "Whether the end-use clause goes on the proforma"}
+  ],
+  "red_lines": [
+    {"condition": "The payer is a third party in another country", "why": "The origin of the funds cannot be checked", "met": false}
+  ],
+  "resolutions": [],
+  "analysis": ["Registration and website agree; nothing found that points to a sanctioned party."],
+  "recommendations": ["Ask for the registration certificate before the proforma"],
+  "limits": ["Fictional demo buyer: every finding in this file is invented for the demo company.", "Web search only; no site visit."]
+}

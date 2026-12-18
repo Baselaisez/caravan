@@ -1,0 +1,11 @@
+[
+  {"request": "draft-fwd-x-FTL", "received": "2026-12-16", "source": "email", "currency": "USD",
+   "items": {"export_clearance": "150.00", "main_carriage": "1050.00", "insurance": null,
+             "unloading_at_destination": "60.00", "import_clearance": "200.00"},
+   "others": [], "transit_days": 12, "valid_until": "2027-01-31", "free_days": 3,
+   "conditions": "Rate holds for one truck; payment 30 days after delivery"},
+  {"request": "draft-fwd-y-FTL", "received": "2026-12-16", "source": "pdf", "currency": "EUR",
+   "items": {"export_clearance": "130.00", "main_carriage": "900.00"},
+   "others": [{"name": "customs escort", "amount": "25.00", "placed_on": null}],
+   "transit_days": 18, "valid_until": "2027-01-31", "free_days": null, "conditions": null}
+]

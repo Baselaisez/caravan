@@ -1,0 +1,3157 @@
+{
+  "proforma_invoice": {
+    "en": "PROFORMA INVOICE",
+    "tr": "PROFORMA FATURA",
+    "ru": "ПРОФОРМА-ИНВОЙС"
+  },
+  "commercial_invoice": {
+    "en": "COMMERCIAL INVOICE",
+    "tr": "TİCARİ FATURA",
+    "ru": "КОММЕРЧЕСКИЙ ИНВОЙС"
+  },
+  "packing_list": {
+    "en": "PACKING LIST",
+    "tr": "ÇEKİ LİSTESİ",
+    "ru": "УПАКОВОЧНЫЙ ЛИСТ"
+  },
+  "invoice_data_sheet": {
+    "en": "INVOICE DATA SHEET",
+    "tr": "FATURA BİLGİ FORMU",
+    "ru": "ЛИСТ ДАННЫХ ДЛЯ ИНВОЙСА"
+  },
+  "quotation": {
+    "en": "QUOTATION",
+    "tr": "FİYAT TEKLİFİ",
+    "ru": "КОММЕРЧЕСКОЕ ПРЕДЛОЖЕНИЕ"
+  },
+  "lead_time": {
+    "en": "Lead time",
+    "tr": "Teslim süresi",
+    "ru": "Срок поставки"
+  },
+  "costs_in_prices": {
+    "en": "Seller's costs under this rule are included in the unit prices",
+    "tr": "Bu kurala göre satıcı masrafları birim fiyatlara dahildir",
+    "ru": "Расходы продавца по этому условию включены в цены за единицу"
+  },
+  "draft": {
+    "en": "DRAFT",
+    "tr": "TASLAK",
+    "ru": "ПРОЕКТ"
+  },
+  "draft_not_invoice": {
+    "en": "DRAFT — NOT AN INVOICE",
+    "tr": "TASLAK — FATURA DEĞİLDİR",
+    "ru": "ПРОЕКТ — НЕ ЯВЛЯЕТСЯ СЧЁТОМ"
+  },
+  "seller": {
+    "en": "Seller",
+    "tr": "Satıcı",
+    "ru": "Продавец"
+  },
+  "buyer": {
+    "en": "Buyer",
+    "tr": "Alıcı",
+    "ru": "Покупатель"
+  },
+  "number": {
+    "en": "Number",
+    "tr": "Numara",
+    "ru": "Номер"
+  },
+  "date": {
+    "en": "Date",
+    "tr": "Tarih",
+    "ru": "Дата"
+  },
+  "valid_until": {
+    "en": "Valid until",
+    "tr": "Geçerlilik tarihi",
+    "ru": "Действительно до"
+  },
+  "terms": {
+    "en": "Delivery terms",
+    "tr": "Teslim şekli",
+    "ru": "Условия поставки"
+  },
+  "payment": {
+    "en": "Payment terms",
+    "tr": "Ödeme koşulları",
+    "ru": "Условия оплаты"
+  },
+  "description": {
+    "en": "Description",
+    "tr": "Açıklama",
+    "ru": "Наименование"
+  },
+  "hs_code": {
+    "en": "HS code",
+    "tr": "GTİP",
+    "ru": "Код ТН ВЭД"
+  },
+  "qty": {
+    "en": "Quantity",
+    "tr": "Miktar",
+    "ru": "Количество"
+  },
+  "unit": {
+    "en": "Unit",
+    "tr": "Birim",
+    "ru": "Ед. изм."
+  },
+  "unit_price": {
+    "en": "Unit price",
+    "tr": "Birim fiyat",
+    "ru": "Цена за ед."
+  },
+  "amount": {
+    "en": "Amount",
+    "tr": "Tutar",
+    "ru": "Сумма"
+  },
+  "goods": {
+    "en": "Goods total",
+    "tr": "Mal bedeli",
+    "ru": "Стоимость товаров"
+  },
+  "freight": {
+    "en": "Freight",
+    "tr": "Navlun",
+    "ru": "Фрахт"
+  },
+  "insurance": {
+    "en": "Insurance",
+    "tr": "Sigorta",
+    "ru": "Страхование"
+  },
+  "total": {
+    "en": "Total",
+    "tr": "Toplam",
+    "ru": "Итого"
+  },
+  "say": {
+    "en": "Say",
+    "tr": "Yalnız",
+    "ru": "Сумма прописью"
+  },
+  "boxes": {
+    "en": "Boxes",
+    "tr": "Koli",
+    "ru": "Коробки"
+  },
+  "net_weight": {
+    "en": "Net weight (kg)",
+    "tr": "Net ağırlık (kg)",
+    "ru": "Вес нетто (кг)"
+  },
+  "gross_weight": {
+    "en": "Gross weight (kg)",
+    "tr": "Brüt ağırlık (kg)",
+    "ru": "Вес брутто (кг)"
+  },
+  "bank": {
+    "en": "Bank details",
+    "tr": "Banka bilgileri",
+    "ru": "Банковские реквизиты"
+  },
+  "account_number": {
+    "en": "Account No.",
+    "tr": "Hesap No.",
+    "ru": "Номер счёта"
+  },
+  "preliminary": {
+    "en": "Preliminary",
+    "tr": "Ön",
+    "ru": "Предварительный"
+  },
+  "ref": {
+    "en": "Reference",
+    "tr": "Referans",
+    "ru": "Ссылка"
+  },
+  "no": {
+    "en": "No.",
+    "tr": "Sıra",
+    "ru": "№"
+  },
+  "sku": {
+    "en": "SKU",
+    "tr": "Stok kodu",
+    "ru": "Артикул"
+  },
+  "origin": {
+    "en": "Origin",
+    "tr": "Menşe",
+    "ru": "Происхождение"
+  },
+  "currency": {
+    "en": "Currency",
+    "tr": "Para birimi",
+    "ru": "Валюта"
+  },
+  "notes": {
+    "en": "Notes",
+    "tr": "Notlar",
+    "ru": "Примечания"
+  },
+  "tax_id": {
+    "en": "Tax ID",
+    "tr": "Vergi no",
+    "ru": "ИНН"
+  },
+  "total_in": {
+    "en": "Total in",
+    "tr": "Toplam tutar",
+    "ru": "Итого в"
+  },
+  "for_e_invoice": {
+    "en": "For your e-invoice",
+    "tr": "e-Fatura için",
+    "ru": "Для электронного счёта"
+  },
+  "fx_forexbuying": {
+    "en": "forex buying",
+    "tr": "döviz alış",
+    "ru": "покупка"
+  },
+  "fx_forexselling": {
+    "en": "forex selling",
+    "tr": "döviz satış",
+    "ru": "продажа"
+  },
+  "fx_official": {
+    "en": "official rate",
+    "tr": "resmî kur",
+    "ru": "официальный курс"
+  },
+  "fx_reference": {
+    "en": "reference rate",
+    "tr": "referans kur",
+    "ru": "справочный курс"
+  },
+  "fx_imported": {
+    "en": "imported rate",
+    "tr": "içe aktarılan kur",
+    "ru": "импортированный курс"
+  },
+  "end_use_clause": {
+    "en": "End use: the buyer confirms that the goods will not be sold, supplied, transferred or exported, directly or indirectly, to the Russian Federation or Belarus, or for use there.",
+    "tr": "Nihai kullanım: Alıcı, malların doğrudan veya dolaylı olarak Rusya Federasyonu'na veya Belarus'a satılmayacağını, tedarik edilmeyeceğini, devredilmeyeceğini veya ihraç edilmeyeceğini ve bu ülkelerde kullanılmayacağını kabul eder.",
+    "ru": "Конечное использование: покупатель подтверждает, что товары не будут прямо или косвенно проданы, поставлены, переданы или экспортированы в Российскую Федерацию или Республику Беларусь либо для использования в них."
+  },
+  "page": {
+    "en": "Page",
+    "tr": "Sayfa",
+    "ru": "Стр."
+  },
+  "rfq": {
+    "en": "REQUEST FOR QUOTATION",
+    "tr": "FİYAT TEKLİF TALEBİ",
+    "ru": "ЗАПРОС ЦЕНЫ"
+  },
+  "rfq_to": {
+    "en": "To (supplier)",
+    "tr": "Tedarikçi",
+    "ru": "Поставщику"
+  },
+  "rfq_destination": {
+    "en": "Destination country",
+    "tr": "Varış ülkesi",
+    "ru": "Страна назначения"
+  },
+  "rfq_ask": {
+    "en": "Please state for each line",
+    "tr": "Her kalem için lütfen belirtiniz",
+    "ru": "Просим указать по каждой позиции"
+  },
+  "rfq_item": {
+    "en": "Information requested",
+    "tr": "İstenen bilgi",
+    "ru": "Запрашиваемые сведения"
+  },
+  "rfq_answer": {
+    "en": "Your answer",
+    "tr": "Yanıtınız",
+    "ru": "Ваш ответ"
+  },
+  "rfq_note_vat": {
+    "en": "Please quote unit prices without VAT and state the VAT rate separately.",
+    "tr": "Lütfen birim fiyatları KDV hariç verin ve KDV oranını ayrıca belirtin.",
+    "ru": "Просим указывать цены без НДС, а ставку НДС - отдельно."
+  },
+  "supplier_works": {
+    "en": "Supplier's works",
+    "tr": "Tedarikçinin tesisi",
+    "ru": "Предприятие поставщика"
+  },
+  "needed_by": {
+    "en": "Goods needed by",
+    "tr": "Malların gerektiği tarih",
+    "ru": "Товар необходим к"
+  },
+  "reply_by": {
+    "en": "Please reply by",
+    "tr": "Yanıt için son tarih",
+    "ru": "Просим ответить до"
+  },
+  "basis_rule": {
+    "en": "Price basis wanted (Incoterms 2020 rule)",
+    "tr": "İstenen fiyat esası (Incoterms 2020 kuralı)",
+    "ru": "Желаемый базис цены (правило Инкотермс 2020)"
+  },
+  "basis_place": {
+    "en": "Place of the price basis",
+    "tr": "Fiyat esasının yeri",
+    "ru": "Место базиса цены"
+  },
+  "specification": {
+    "en": "Specification",
+    "tr": "Şartname",
+    "ru": "Спецификация"
+  },
+  "ask_price": {
+    "en": "Unit price, excluding VAT",
+    "tr": "Birim fiyat, KDV hariç",
+    "ru": "Цена за единицу без НДС"
+  },
+  "ask_vat": {
+    "en": "VAT rate (%)",
+    "tr": "KDV oranı (%)",
+    "ru": "Ставка НДС (%)"
+  },
+  "ask_rule": {
+    "en": "Incoterms 2020 rule of your price",
+    "tr": "Fiyatınızın Incoterms 2020 kuralı",
+    "ru": "Правило Инкотермс 2020 вашей цены"
+  },
+  "ask_place": {
+    "en": "Place of your price",
+    "tr": "Fiyatınızın yeri",
+    "ru": "Место вашей цены"
+  },
+  "ask_moq": {
+    "en": "Minimum order quantity",
+    "tr": "Asgari sipariş miktarı",
+    "ru": "Минимальный объём заказа"
+  },
+  "ask_lead": {
+    "en": "Lead time (days from order)",
+    "tr": "Teslim süresi (siparişten itibaren gün)",
+    "ru": "Срок изготовления (дней с заказа)"
+  },
+  "ask_payment": {
+    "en": "Payment terms",
+    "tr": "Ödeme koşulları",
+    "ru": "Условия оплаты"
+  },
+  "ask_validity": {
+    "en": "Price valid until",
+    "tr": "Fiyatın geçerlilik tarihi",
+    "ru": "Цена действительна до"
+  },
+  "ask_origin": {
+    "en": "Country of origin of the goods",
+    "tr": "Malların menşei ülkesi",
+    "ru": "Страна происхождения товара"
+  },
+  "ask_pcs_box": {
+    "en": "Pieces per box",
+    "tr": "Koli başına adet",
+    "ru": "Штук в коробке"
+  },
+  "ask_box_size": {
+    "en": "Box size (cm)",
+    "tr": "Koli ebadı (cm)",
+    "ru": "Размер коробки (см)"
+  },
+  "ask_net_box": {
+    "en": "Net weight per box (kg)",
+    "tr": "Koli başına net ağırlık (kg)",
+    "ru": "Масса нетто коробки (кг)"
+  },
+  "ask_gross_box": {
+    "en": "Gross weight per box (kg)",
+    "tr": "Koli başına brüt ağırlık (kg)",
+    "ru": "Масса брутто коробки (кг)"
+  },
+  "cmp_title": {
+    "en": "SUPPLIER COMPARISON",
+    "tr": "TEDARİKÇİ KARŞILAŞTIRMASI",
+    "ru": "СРАВНЕНИЕ ПОСТАВЩИКОВ"
+  },
+  "cmp_shipment": {
+    "en": "Shipment",
+    "tr": "Sevkiyat",
+    "ru": "Отгрузка"
+  },
+  "cmp_as_of": {
+    "en": "Comparison date",
+    "tr": "Karşılaştırma tarihi",
+    "ru": "Дата сравнения"
+  },
+  "cmp_rate_table": {
+    "en": "Rate table",
+    "tr": "Kur tablosu",
+    "ru": "Таблица курсов"
+  },
+  "cmp_rate": {
+    "en": "Rate used",
+    "tr": "Kullanılan kur",
+    "ru": "Применённый курс"
+  },
+  "cmp_candidates": {
+    "en": "Answers per line",
+    "tr": "Satır başına yanıtlar",
+    "ru": "Ответы по позициям"
+  },
+  "cmp_supplier": {
+    "en": "Supplier",
+    "tr": "Tedarikçi",
+    "ru": "Поставщик"
+  },
+  "cmp_reply": {
+    "en": "Reply",
+    "tr": "Yanıt",
+    "ru": "Ответ"
+  },
+  "cmp_status": {
+    "en": "Status",
+    "tr": "Durum",
+    "ru": "Статус"
+  },
+  "cmp_gross": {
+    "en": "Line total as written (gross)",
+    "tr": "Yazıldığı gibi satır toplamı (brüt)",
+    "ru": "Сумма по строке как указана (брутто)"
+  },
+  "cmp_vat": {
+    "en": "VAT",
+    "tr": "KDV",
+    "ru": "НДС"
+  },
+  "cmp_net": {
+    "en": "Net of VAT",
+    "tr": "KDV hariç",
+    "ru": "Без НДС"
+  },
+  "cmp_goods": {
+    "en": "Goods in basis currency",
+    "tr": "Esas para biriminde mal bedeli",
+    "ru": "Товар в базовой валюте"
+  },
+  "cmp_haulage": {
+    "en": "Haulage to loading point",
+    "tr": "Yükleme noktasına nakliye",
+    "ru": "Перевозка до места погрузки"
+  },
+  "cmp_total": {
+    "en": "Total",
+    "tr": "Toplam",
+    "ru": "Итого"
+  },
+  "cmp_ready": {
+    "en": "Ready by",
+    "tr": "Hazır olma tarihi",
+    "ru": "Готовность"
+  },
+  "cmp_reasons": {
+    "en": "Reasons and gaps",
+    "tr": "Nedenler ve eksikler",
+    "ru": "Причины и пробелы"
+  },
+  "cmp_payment": {
+    "en": "Payment terms (not costed)",
+    "tr": "Ödeme koşulları (maliyete katılmadı)",
+    "ru": "Условия оплаты (не учтены в стоимости)"
+  },
+  "cmp_recommended": {
+    "en": "Recommended (not awarded)",
+    "tr": "Önerilen (verilmedi)",
+    "ru": "Рекомендуется (не присуждено)"
+  },
+  "cmp_superseded": {
+    "en": "Superseded replies (kept)",
+    "tr": "Geçersiz kılınan yanıtlar (saklandı)",
+    "ru": "Замещённые ответы (сохранены)"
+  },
+  "cmp_received": {
+    "en": "Received",
+    "tr": "Alındığı tarih",
+    "ru": "Получено"
+  },
+  "cmp_status_comparable": {
+    "en": "comparable",
+    "tr": "karşılaştırılabilir",
+    "ru": "сопоставимо"
+  },
+  "cmp_status_knocked_out": {
+    "en": "knocked out",
+    "tr": "elendi",
+    "ru": "исключено"
+  },
+  "cmp_status_not_comparable": {
+    "en": "not comparable yet",
+    "tr": "henüz karşılaştırılamaz",
+    "ru": "пока несопоставимо"
+  },
+  "cmp_note_limits": {
+    "en": "Not modelled: the trader's own handling costs; payment terms not costed (shown only).",
+    "tr": "Modele katılmayanlar: tüccarın kendi elleçleme maliyetleri. Ödeme koşulları gösterilir, maliyete katılmaz.",
+    "ru": "Не моделируются: собственные расходы трейдера на обработку. Условия оплаты показаны, но не учтены в стоимости."
+  },
+  "cmp_note_recommendation": {
+    "en": "The recommendation is the lowest total among comparable answers. It is not a decision: nothing is awarded until you award it.",
+    "tr": "Öneri, karşılaştırılabilir yanıtlar arasındaki en düşük toplamdır. Bir karar değildir: siz vermedikçe hiçbir şey verilmez.",
+    "ru": "Рекомендация - наименьший итог среди сопоставимых ответов. Это не решение: ничего не присуждается, пока вы не присудите."
+  },
+  "awd_title": {
+    "en": "SUPPLIER AWARD",
+    "tr": "TEDARİKÇİ SEÇİMİ",
+    "ru": "ВЫБОР ПОСТАВЩИКОВ"
+  },
+  "awd_awarded": {
+    "en": "Awarded lines",
+    "tr": "Seçilen satırlar",
+    "ru": "Выбранные позиции"
+  },
+  "awd_date": {
+    "en": "Award date",
+    "tr": "Seçim tarihi",
+    "ru": "Дата выбора"
+  },
+  "awd_qty": {
+    "en": "Quantity",
+    "tr": "Miktar",
+    "ru": "Количество"
+  },
+  "awd_unit_price": {
+    "en": "Unit price (EXW, with haulage)",
+    "tr": "Birim fiyat (EXW, nakliye dahil)",
+    "ru": "Цена за единицу (EXW, с доставкой до места погрузки)"
+  },
+  "awd_origin": {
+    "en": "Origin",
+    "tr": "Menşe",
+    "ru": "Происхождение"
+  },
+  "awd_followed": {
+    "en": "Followed the recommendation",
+    "tr": "Öneriye uyuldu",
+    "ru": "Рекомендация учтена"
+  },
+  "awd_yes": {
+    "en": "yes",
+    "tr": "evet",
+    "ru": "да"
+  },
+  "awd_no": {
+    "en": "no",
+    "tr": "hayır",
+    "ru": "нет"
+  },
+  "awd_note": {
+    "en": "Recorded from your choice. Caravan never awards on its own, and nothing here has been sent to a supplier.",
+    "tr": "Seçiminiz olarak kaydedildi. Caravan kendiliğinden seçim yapmaz; buradaki hiçbir şey bir tedarikçiye gönderilmedi.",
+    "ru": "Записано по вашему выбору. Caravan сам ничего не выбирает, и ничего отсюда не отправлено поставщику."
+  },
+  "frq": {
+    "en": "REQUEST FOR FREIGHT QUOTATION",
+    "tr": "FRAKT FİYAT TEKLİF TALEBİ",
+    "ru": "ЗАПРОС СТАВКИ НА ПЕРЕВОЗКУ"
+  },
+  "frq_to": {
+    "en": "To (forwarder)",
+    "tr": "Nakliyeci / forwarder",
+    "ru": "Экспедитору"
+  },
+  "frq_mode": {
+    "en": "Mode of transport",
+    "tr": "Taşıma şekli",
+    "ru": "Вид перевозки"
+  },
+  "frq_mode_road": {
+    "en": "Road",
+    "tr": "Karayolu",
+    "ru": "Автомобильный"
+  },
+  "frq_mode_sea": {
+    "en": "Sea",
+    "tr": "Denizyolu",
+    "ru": "Морской"
+  },
+  "frq_equipment": {
+    "en": "Equipment wanted",
+    "tr": "İstenen ekipman",
+    "ru": "Требуемое оборудование"
+  },
+  "frq_delivery": {
+    "en": "Place of delivery",
+    "tr": "Teslim yeri",
+    "ru": "Место поставки"
+  },
+  "frq_insurance": {
+    "en": "Cargo insurance",
+    "tr": "Yük sigortası",
+    "ru": "Страхование груза"
+  },
+  "frq_insurance_yes": {
+    "en": "please quote it",
+    "tr": "fiyat verilmesini istiyoruz",
+    "ru": "просим указать стоимость"
+  },
+  "frq_insurance_no": {
+    "en": "not asked for",
+    "tr": "istenmiyor",
+    "ru": "не запрашивается"
+  },
+  "frq_dangerous": {
+    "en": "Dangerous goods",
+    "tr": "Tehlikeli madde",
+    "ru": "Опасные грузы"
+  },
+  "frq_none_declared": {
+    "en": "none declared",
+    "tr": "beyan edilmemiştir",
+    "ru": "не заявлены"
+  },
+  "frq_packages": {
+    "en": "Packages",
+    "tr": "Koli / paket sayısı",
+    "ru": "Количество мест"
+  },
+  "frq_cbm": {
+    "en": "Volume (CBM)",
+    "tr": "Hacim (CBM)",
+    "ru": "Объём (м³)"
+  },
+  "frq_chargeable": {
+    "en": "Chargeable weight",
+    "tr": "Ücrete esas ağırlık",
+    "ru": "Расчётный вес"
+  },
+  "frq_to_confirm": {
+    "en": "to confirm",
+    "tr": "teyit edilecek",
+    "ru": "уточняется"
+  },
+  "frq_pickups": {
+    "en": "Pickup points",
+    "tr": "Yükleme noktaları",
+    "ru": "Пункты погрузки"
+  },
+  "frq_pickup": {
+    "en": "Pickup point",
+    "tr": "Yükleme noktası",
+    "ru": "Пункт погрузки"
+  },
+  "frq_address": {
+    "en": "Address",
+    "tr": "Adres",
+    "ru": "Адрес"
+  },
+  "frq_ready": {
+    "en": "Ready for pickup",
+    "tr": "Yüklemeye hazır tarih",
+    "ru": "Готовность к погрузке"
+  },
+  "frq_lines": {
+    "en": "Lines",
+    "tr": "Kalemler",
+    "ru": "Позиции"
+  },
+  "frq_items": {
+    "en": "Cost items to quote",
+    "tr": "Teklif istenen maliyet kalemleri",
+    "ru": "Статьи расходов для расчёта"
+  },
+  "frq_item": {
+    "en": "Item",
+    "tr": "Kalem",
+    "ru": "Статья"
+  },
+  "frq_status": {
+    "en": "Status",
+    "tr": "Durum",
+    "ru": "Статус"
+  },
+  "frq_required": {
+    "en": "required",
+    "tr": "gerekli",
+    "ru": "обязательно"
+  },
+  "frq_for_estimate": {
+    "en": "for our cost estimate at destination",
+    "tr": "varış noktasındaki maliyet tahminimiz için",
+    "ru": "для нашей оценки расходов в пункте назначения"
+  },
+  "frq_answer": {
+    "en": "Your quote (amount, currency)",
+    "tr": "Teklifiniz (tutar, para birimi)",
+    "ru": "Ваша ставка (сумма, валюта)"
+  },
+  "frq_c_export_clearance": {
+    "en": "Export clearance",
+    "tr": "İhracat gümrükleme",
+    "ru": "Экспортное оформление"
+  },
+  "frq_c_main_carriage": {
+    "en": "Main carriage",
+    "tr": "Ana taşıma",
+    "ru": "Основная перевозка"
+  },
+  "frq_c_insurance": {
+    "en": "Insurance",
+    "tr": "Sigorta",
+    "ru": "Страхование"
+  },
+  "frq_c_unloading_at_destination": {
+    "en": "Unloading at destination",
+    "tr": "Varışta boşaltma",
+    "ru": "Разгрузка в пункте назначения"
+  },
+  "frq_c_import_clearance": {
+    "en": "Import clearance",
+    "tr": "İthalat gümrükleme",
+    "ru": "Импортное оформление"
+  },
+  "frq_note": {
+    "en": "Please quote each item separately, state the currency, the transit time and how long the quote is valid. An item you do not quote stays blank.",
+    "tr": "Lütfen her kalemi ayrı fiyatlayın; para birimini, transit süresini ve teklifin geçerlilik süresini belirtin. Fiyat vermediğiniz kalem boş kalır.",
+    "ru": "Просим указать каждую статью отдельно, с валютой, сроком доставки и сроком действия ставки. Не указанная статья остаётся пустой."
+  },
+  "fcmp_title": {
+    "en": "FREIGHT COMPARISON",
+    "tr": "NAVLUN KARŞILAŞTIRMASI",
+    "ru": "СРАВНЕНИЕ ФРАХТА"
+  },
+  "fcmp_candidates": {
+    "en": "Answers per forwarder request",
+    "tr": "Nakliyeci yanıtları",
+    "ru": "Ответы экспедиторов"
+  },
+  "fcmp_forwarder": {
+    "en": "Forwarder",
+    "tr": "Nakliyeci",
+    "ru": "Экспедитор"
+  },
+  "fcmp_quoted_in": {
+    "en": "Quoted in (currency of the reply)",
+    "tr": "Teklif para birimi (yanıtın)",
+    "ru": "Валюта ответа"
+  },
+  "fcmp_c_export_clearance": {
+    "en": "Export clearance, in shipment currency",
+    "tr": "İhracat gümrükleme, sevkiyat para biriminde",
+    "ru": "Экспортное оформление, в валюте отгрузки"
+  },
+  "fcmp_c_main_carriage": {
+    "en": "Main carriage, in shipment currency",
+    "tr": "Ana taşıma, sevkiyat para biriminde",
+    "ru": "Основная перевозка, в валюте отгрузки"
+  },
+  "fcmp_c_insurance": {
+    "en": "Insurance, in shipment currency",
+    "tr": "Sigorta, sevkiyat para biriminde",
+    "ru": "Страхование, в валюте отгрузки"
+  },
+  "fcmp_c_unloading_at_destination": {
+    "en": "Unloading at destination, in shipment currency",
+    "tr": "Varışta boşaltma, sevkiyat para biriminde",
+    "ru": "Разгрузка в месте назначения, в валюте отгрузки"
+  },
+  "fcmp_c_import_clearance": {
+    "en": "Import clearance, in shipment currency",
+    "tr": "İthalat gümrükleme, sevkiyat para biriminde",
+    "ru": "Импортное оформление, в валюте отгрузки"
+  },
+  "fcmp_seller_total": {
+    "en": "Seller's total: the items the seller pays, in shipment currency",
+    "tr": "Satıcı toplamı: satıcının ödediği kalemler, sevkiyat para biriminde",
+    "ru": "Итого продавца: статьи за счёт продавца, в валюте отгрузки"
+  },
+  "fcmp_transit": {
+    "en": "Transit time (days)",
+    "tr": "Transit süre (gün)",
+    "ru": "Время в пути (дни)"
+  },
+  "fcmp_arrival": {
+    "en": "Estimated arrival (latest ready date plus transit)",
+    "tr": "Tahmini varış (en geç hazır olma tarihi + transit)",
+    "ru": "Ожидаемое прибытие (последняя готовность + время в пути)"
+  },
+  "fcmp_valid_until": {
+    "en": "Quote valid until",
+    "tr": "Teklif geçerlilik tarihi",
+    "ru": "Предложение действует до"
+  },
+  "fcmp_free_days": {
+    "en": "Free days quoted (waiting time before extra charges)",
+    "tr": "Teklif edilen ücretsiz gün (ek ücret öncesi bekleme)",
+    "ru": "Бесплатные дни (ожидание до доплат)"
+  },
+  "fcmp_unplaced": {
+    "en": "Charges not placed on an item (not in the total)",
+    "tr": "Kaleme yerleştirilmemiş ücretler (toplamda yok)",
+    "ru": "Сборы без статьи (не в итоге)"
+  },
+  "fcmp_outside": {
+    "en": "Charges placed outside the five items (listed only)",
+    "tr": "Beş kalem dışına konan ücretler (yalnız listelenir)",
+    "ru": "Сборы вне пяти статей (только перечень)"
+  },
+  "fcmp_conditions": {
+    "en": "Conditions as quoted",
+    "tr": "Teklifteki koşullar",
+    "ru": "Условия в предложении"
+  },
+  "fcmp_rule": {
+    "en": "Delivery rule and place",
+    "tr": "Teslim kuralı ve yeri",
+    "ru": "Условие поставки и место"
+  },
+  "fcmp_latest_ready": {
+    "en": "Goods ready (latest pickup)",
+    "tr": "Mal hazır (en geç yükleme noktası)",
+    "ru": "Товар готов (последняя загрузка)"
+  },
+  "fcmp_promised": {
+    "en": "Promised delivery date",
+    "tr": "Taahhüt edilen teslim tarihi",
+    "ru": "Обещанная дата поставки"
+  },
+  "fcmp_other_sources": {
+    "en": "Amounts from other sources (an insurer, a tariff)",
+    "tr": "Diğer kaynaklardan tutarlar (sigortacı, tarife)",
+    "ru": "Суммы из других источников (страховщик, тариф)"
+  },
+  "fcmp_os_item": {
+    "en": "Item",
+    "tr": "Kalem",
+    "ru": "Статья"
+  },
+  "fcmp_os_amount": {
+    "en": "Amount as entered (in the source's currency)",
+    "tr": "Girilen tutar (kaynağın para biriminde)",
+    "ru": "Введённая сумма (в валюте источника)"
+  },
+  "fcmp_os_source": {
+    "en": "Where it comes from",
+    "tr": "Kaynağı",
+    "ru": "Источник"
+  },
+  "fcmp_tag_other": {
+    "en": "other source",
+    "tr": "diğer kaynak",
+    "ru": "другой источник"
+  },
+  "fcmp_tag_buyer": {
+    "en": "buyer pays, not ranked",
+    "tr": "alıcı öder, sıralamaya girmez",
+    "ru": "платит покупатель, не в рейтинге"
+  },
+  "fcmp_note_limits": {
+    "en": "Not modelled: duty and VAT at destination and the trader's own handling costs. A charge not placed on an item is not in any total. Items the buyer pays are shown but never ranked.",
+    "tr": "Modele katılmayanlar: varış ülkesindeki vergiler ve tüccarın kendi elleçleme maliyetleri. Kaleme yerleştirilmemiş ücret hiçbir toplamda yoktur. Alıcının ödediği kalemler gösterilir, sıralamaya girmez.",
+    "ru": "Не моделируются: пошлины и НДС в стране назначения и собственные расходы трейдера. Сбор без статьи не входит ни в один итог. Статьи за счёт покупателя показаны, но не ранжируются."
+  },
+  "fcmp_note_recommendation": {
+    "en": "The recommendation is the lowest seller total among comparable answers. It is not a decision: nothing is awarded until you award it.",
+    "tr": "Öneri, karşılaştırılabilir yanıtlar arasındaki en düşük satıcı toplamıdır. Bir karar değildir: siz vermedikçe hiçbir şey verilmez.",
+    "ru": "Рекомендация - наименьший итог продавца среди сопоставимых ответов. Это не решение: ничего не присуждается, пока вы не присудите."
+  },
+  "fawd_title": {
+    "en": "FREIGHT AWARD",
+    "tr": "NAVLUN SEÇİMİ",
+    "ru": "ВЫБОР ЭКСПЕДИТОРА"
+  },
+  "fawd_costs": {
+    "en": "Cost items written to the landed input",
+    "tr": "Maliyet girdisine yazılan kalemler",
+    "ru": "Статьи, записанные во входные данные расчёта"
+  },
+  "fawd_item": {
+    "en": "Item",
+    "tr": "Kalem",
+    "ru": "Статья"
+  },
+  "fawd_amount": {
+    "en": "Amount",
+    "tr": "Tutar",
+    "ru": "Сумма"
+  },
+  "fawd_source": {
+    "en": "Source",
+    "tr": "Kaynak",
+    "ru": "Источник"
+  },
+  "fawd_note": {
+    "en": "Recorded from your choice. Caravan never awards on its own, and nothing here has been sent to a forwarder. An item with no amount stays empty (not known), never 0.",
+    "tr": "Seçiminiz olarak kaydedildi. Caravan kendiliğinden seçim yapmaz; buradaki hiçbir şey bir forwarder'a gönderilmedi. Tutarı olmayan kalem boş kalır (bilinmiyor), asla 0 olmaz.",
+    "ru": "Записано по вашему выбору. Caravan сам ничего не выбирает, и ничего отсюда не отправлено экспедитору. Статья без суммы остаётся пустой (неизвестно), а не 0."
+  },
+  "booking_data": {
+    "en": "BOOKING DATA",
+    "tr": "BOOKING VERİSİ (REZERVASYON BİLGİLERİ)",
+    "ru": "ДАННЫЕ ДЛЯ БРОНИРОВАНИЯ"
+  },
+  "booking_data_not_a_booking": {
+    "en": "BOOKING DATA — NOT A BOOKING",
+    "tr": "REZERVASYON BİLGİLERİ — REZERVASYON DEĞİLDİR",
+    "ru": "ДАННЫЕ ДЛЯ БРОНИРОВАНИЯ — НЕ БРОНИРОВАНИЕ"
+  },
+  "bk_shipper": {
+    "en": "Shipper",
+    "tr": "Gönderici",
+    "ru": "Грузоотправитель"
+  },
+  "bk_consignee": {
+    "en": "Consignee",
+    "tr": "Alıcı",
+    "ru": "Грузополучатель"
+  },
+  "bk_notify": {
+    "en": "Notify party",
+    "tr": "Bildirim yapılacak taraf",
+    "ru": "Уведомляемая сторона"
+  },
+  "bk_terms": {
+    "en": "Incoterms rule and place",
+    "tr": "Incoterms kuralı ve yer",
+    "ru": "Условие Инкотермс и место"
+  },
+  "bk_freight": {
+    "en": "Freight payable",
+    "tr": "Navlun ödemesi",
+    "ru": "Оплата перевозки"
+  },
+  "bk_prepaid": {
+    "en": "prepaid",
+    "tr": "peşin (gönderici öder)",
+    "ru": "предоплачена (оплачивает отправитель)"
+  },
+  "bk_collect": {
+    "en": "collect",
+    "tr": "varışta (alıcı öder)",
+    "ru": "оплачивается получателем"
+  },
+  "bk_marks": {
+    "en": "Marks and numbers",
+    "tr": "Marka ve numaralar",
+    "ru": "Маркировка и номера"
+  },
+  "bk_references": {
+    "en": "References",
+    "tr": "Referanslar",
+    "ru": "Ссылки на документы"
+  },
+  "bk_quote_ref": {
+    "en": "Forwarder's quote reference",
+    "tr": "Nakliyecinin teklif referansı",
+    "ru": "Номер ставки экспедитора"
+  },
+  "bk_contact": {
+    "en": "Contact",
+    "tr": "İletişim",
+    "ru": "Контакт"
+  },
+  "bk_cargo": {
+    "en": "Cargo",
+    "tr": "Yük",
+    "ru": "Груз"
+  },
+  "data_for_carrier_not_a_cmr": {
+    "en": "DATA FOR THE CARRIER — NOT A CMR CONSIGNMENT NOTE",
+    "tr": "TAŞIYICI İÇİN BİLGİLER — CMR TAŞIMA SENEDİ DEĞİLDİR",
+    "ru": "ДАННЫЕ ДЛЯ ПЕРЕВОЗЧИКА — НЕ НАКЛАДНАЯ CMR"
+  },
+  "shipping_instructions_not_a_bl": {
+    "en": "SHIPPING INSTRUCTIONS — NOT A BILL OF LADING",
+    "tr": "YÜKLEME TALİMATI — KONİŞMENTO DEĞİLDİR",
+    "ru": "ИНСТРУКЦИИ ПО ОТГРУЗКЕ — НЕ КОНОСАМЕНТ"
+  },
+  "data_for_chamber_not_a_certificate": {
+    "en": "DATA FOR THE CHAMBER — NOT A CERTIFICATE OF ORIGIN",
+    "tr": "ODA İÇİN BİLGİLER — MENŞE BELGESİ DEĞİLDİR",
+    "ru": "ДАННЫЕ ДЛЯ ПАЛАТЫ — НЕ СЕРТИФИКАТ ПРОИСХОЖДЕНИЯ"
+  },
+  "cmr_data_title": {
+    "en": "CMR consignment note data",
+    "tr": "CMR taşıma senedi bilgileri",
+    "ru": "Данные для накладной CMR"
+  },
+  "bl_data_title": {
+    "en": "Bill of lading shipping instructions",
+    "tr": "Konişmento yükleme talimatı",
+    "ru": "Инструкции для коносамента"
+  },
+  "origin_data_title": {
+    "en": "Certificate of origin application data",
+    "tr": "Menşe belgesi başvuru bilgileri",
+    "ru": "Данные для заявления на сертификат происхождения"
+  },
+  "tp_preliminary_text": {
+    "en": "PRELIMINARY: based on the proforma, no commercial invoice yet",
+    "tr": "ÖN BİLGİ: proformaya dayanır, henüz ticari fatura yok",
+    "ru": "ПРЕДВАРИТЕЛЬНО: на основе проформы, коммерческого инвойса ещё нет"
+  },
+  "tp_made_out_place": {
+    "en": "Place made out",
+    "tr": "Düzenleme yeri",
+    "ru": "Место составления"
+  },
+  "tp_made_out_date": {
+    "en": "Date made out",
+    "tr": "Düzenleme tarihi",
+    "ru": "Дата составления"
+  },
+  "tp_sender_name": {
+    "en": "Sender: name",
+    "tr": "Gönderici: ad",
+    "ru": "Отправитель: наименование"
+  },
+  "tp_sender_address": {
+    "en": "Sender: address",
+    "tr": "Gönderici: adres",
+    "ru": "Отправитель: адрес"
+  },
+  "tp_carrier_name": {
+    "en": "Carrier: name",
+    "tr": "Taşıyıcı: ad",
+    "ru": "Перевозчик: наименование"
+  },
+  "tp_carrier_address": {
+    "en": "Carrier: address",
+    "tr": "Taşıyıcı: adres",
+    "ru": "Перевозчик: адрес"
+  },
+  "tp_carrier_fills": {
+    "en": "carrier fills",
+    "tr": "taşıyıcı doldurur",
+    "ru": "заполняет перевозчик"
+  },
+  "tp_consignee_name": {
+    "en": "Consignee: name",
+    "tr": "Alıcı: ad",
+    "ru": "Получатель: наименование"
+  },
+  "tp_consignee_address": {
+    "en": "Consignee: address",
+    "tr": "Alıcı: adres",
+    "ru": "Получатель: адрес"
+  },
+  "tp_taking_over_place": {
+    "en": "Place of taking over",
+    "tr": "Teslim alma yeri",
+    "ru": "Место принятия груза"
+  },
+  "tp_taking_over_date": {
+    "en": "Date of taking over",
+    "tr": "Teslim alma tarihi",
+    "ru": "Дата принятия груза"
+  },
+  "tp_delivery_place": {
+    "en": "Place designated for delivery",
+    "tr": "Teslim için belirlenen yer",
+    "ru": "Место, назначенное для сдачи груза"
+  },
+  "tp_documents": {
+    "en": "Documents attached",
+    "tr": "Ekli belgeler",
+    "ru": "Прилагаемые документы"
+  },
+  "tp_package_kind": {
+    "en": "Kind of packages",
+    "tr": "Ambalaj türü",
+    "ru": "Вид упаковки"
+  },
+  "tp_goods": {
+    "en": "Description of the goods",
+    "tr": "Eşyanın tanımı",
+    "ru": "Описание груза"
+  },
+  "tp_hs_codes": {
+    "en": "HS codes",
+    "tr": "GTİP kodları",
+    "ru": "Коды ТН ВЭД"
+  },
+  "tp_instructions": {
+    "en": "Sender's instructions (customs and other formalities)",
+    "tr": "Göndericinin talimatları (gümrük ve diğer işlemler)",
+    "ru": "Указания отправителя (таможня и другие формальности)"
+  },
+  "tp_charges": {
+    "en": "Carriage charges paid by",
+    "tr": "Taşıma ücretini ödeyen",
+    "ru": "Провозные платежи оплачивает"
+  },
+  "tp_charges_sender": {
+    "en": "the sender (carriage paid)",
+    "tr": "gönderici (ücret ödenmiş)",
+    "ru": "отправитель (провозная плата оплачена)"
+  },
+  "tp_charges_consignee": {
+    "en": "the consignee (carriage forward)",
+    "tr": "alıcı (ücret alıcıya ait)",
+    "ru": "получатель (провозная плата за счёт получателя)"
+  },
+  "tp_convention": {
+    "en": "Convention statement",
+    "tr": "Sözleşme beyanı",
+    "ru": "Заявление о Конвенции"
+  },
+  "tp_convention_text": {
+    "en": "This carriage is subject to the Convention on the Contract for the International Carriage of Goods by Road (CMR), despite any clause to the contrary.",
+    "tr": "Bu taşıma, aksine herhangi bir hüküm olsa da, Uluslararası Karayolu Eşya Taşıma Sözleşmesi'ne (CMR) tabidir.",
+    "ru": "Настоящая перевозка подчиняется Конвенции о договоре международной дорожной перевозки грузов (КДПГ/CMR), несмотря на любые противоположные условия."
+  },
+  "tp_special": {
+    "en": "Special agreements",
+    "tr": "Özel anlaşmalar",
+    "ru": "Особые соглашения"
+  },
+  "tp_goods_table": {
+    "en": "Goods",
+    "tr": "Eşya",
+    "ru": "Товары"
+  },
+  "tp_line_origin": {
+    "en": "Country of origin",
+    "tr": "Menşe ülke",
+    "ru": "Страна происхождения"
+  },
+  "tp_tax_id": {
+    "en": "Tax ID",
+    "tr": "Vergi no",
+    "ru": "ИНН / налоговый номер"
+  },
+  "bl_type": {
+    "en": "Document type",
+    "tr": "Belge türü",
+    "ru": "Вид документа"
+  },
+  "bl_type_bl": {
+    "en": "Bill of lading",
+    "tr": "Konişmento",
+    "ru": "Коносамент"
+  },
+  "bl_type_waybill": {
+    "en": "Sea waybill",
+    "tr": "Deniz taşıma senedi (waybill)",
+    "ru": "Морская накладная"
+  },
+  "bl_shipper_name": {
+    "en": "Shipper: name",
+    "tr": "Yükleten: ad",
+    "ru": "Грузоотправитель: наименование"
+  },
+  "bl_shipper_address": {
+    "en": "Shipper: address",
+    "tr": "Yükleten: adres",
+    "ru": "Грузоотправитель: адрес"
+  },
+  "bl_consignee_mode": {
+    "en": "Consignee type",
+    "tr": "Alıcı türü",
+    "ru": "Тип получателя"
+  },
+  "bl_mode_named": {
+    "en": "named consignee",
+    "tr": "adı yazılı alıcı",
+    "ru": "именной получатель"
+  },
+  "bl_mode_to_order": {
+    "en": "to order",
+    "tr": "emre",
+    "ru": "по приказу"
+  },
+  "bl_mode_to_order_of_shipper": {
+    "en": "to order of shipper",
+    "tr": "yükletenin emrine",
+    "ru": "по приказу грузоотправителя"
+  },
+  "bl_consignee_name": {
+    "en": "Consignee: name",
+    "tr": "Alıcı: ad",
+    "ru": "Грузополучатель: наименование"
+  },
+  "bl_consignee_address": {
+    "en": "Consignee: address",
+    "tr": "Alıcı: adres",
+    "ru": "Грузополучатель: адрес"
+  },
+  "bl_notify_name": {
+    "en": "Notify party: name",
+    "tr": "Bildirim tarafı: ad",
+    "ru": "Уведомляемая сторона: наименование"
+  },
+  "bl_notify_address": {
+    "en": "Notify party: address",
+    "tr": "Bildirim tarafı: adres",
+    "ru": "Уведомляемая сторона: адрес"
+  },
+  "bl_place_of_receipt": {
+    "en": "Place of receipt",
+    "tr": "Teslim alma yeri",
+    "ru": "Место приёма"
+  },
+  "bl_port_loading": {
+    "en": "Port of loading",
+    "tr": "Yükleme limanı",
+    "ru": "Порт погрузки"
+  },
+  "bl_port_discharge": {
+    "en": "Port of discharge",
+    "tr": "Boşaltma limanı",
+    "ru": "Порт выгрузки"
+  },
+  "bl_place_of_delivery": {
+    "en": "Place of delivery",
+    "tr": "Teslim yeri",
+    "ru": "Место доставки"
+  },
+  "bl_vessel": {
+    "en": "Vessel and voyage",
+    "tr": "Gemi ve sefer",
+    "ru": "Судно и рейс"
+  },
+  "bl_containers": {
+    "en": "Container numbers",
+    "tr": "Konteyner numaraları",
+    "ru": "Номера контейнеров"
+  },
+  "bl_seals": {
+    "en": "Seal numbers",
+    "tr": "Mühür numaraları",
+    "ru": "Номера пломб"
+  },
+  "bl_freight_terms": {
+    "en": "Freight",
+    "tr": "Navlun",
+    "ru": "Фрахт"
+  },
+  "bl_originals": {
+    "en": "Number of original bills",
+    "tr": "Orijinal nüsha sayısı",
+    "ru": "Количество оригиналов"
+  },
+  "bl_confirm_note": {
+    "en": "Freight wording and the number of originals are to be confirmed against the carrier's own form.",
+    "tr": "Navlun ifadesi ve orijinal nüsha sayısı taşıyıcının kendi formuyla teyit edilmelidir.",
+    "ru": "Формулировку фрахта и число оригиналов нужно сверить с формой перевозчика."
+  },
+  "og_exporter": {
+    "en": "Exporter",
+    "tr": "İhracatçı",
+    "ru": "Экспортёр"
+  },
+  "og_consignee": {
+    "en": "Consignee",
+    "tr": "Alıcı",
+    "ru": "Получатель"
+  },
+  "og_transport": {
+    "en": "Transport details",
+    "tr": "Taşıma bilgileri",
+    "ru": "Данные о перевозке"
+  },
+  "og_invoice_no": {
+    "en": "Invoice number",
+    "tr": "Fatura no",
+    "ru": "Номер инвойса"
+  },
+  "og_invoice_date": {
+    "en": "Invoice date",
+    "tr": "Fatura tarihi",
+    "ru": "Дата инвойса"
+  },
+  "og_certificate": {
+    "en": "Certificate",
+    "tr": "Belge",
+    "ru": "Сертификат"
+  },
+  "og_generic": {
+    "en": "A general certificate of origin, issued by a chamber of commerce in your country; check with your chamber.",
+    "tr": "Genel menşe şahadetnamesi, ülkenizdeki ticaret odası tarafından düzenlenir; odanıza danışın.",
+    "ru": "Общий сертификат происхождения, выдаваемый торговой палатой вашей страны; уточните в палате."
+  },
+  "og_issuer": {
+    "en": "Issued by",
+    "tr": "Düzenleyen",
+    "ru": "Кем выдаётся"
+  },
+  "og_how": {
+    "en": "How to apply",
+    "tr": "Başvuru",
+    "ru": "Как подать заявление"
+  },
+  "og_source": {
+    "en": "Source",
+    "tr": "Kaynak",
+    "ru": "Источник"
+  },
+  "og_checked": {
+    "en": "Checked on",
+    "tr": "Kontrol tarihi",
+    "ru": "Проверено"
+  },
+  "og_proofs": {
+    "en": "Preferential proofs (only where both countries name the agreement)",
+    "tr": "Tercihli ispatlar (yalnız iki ülke de anlaşmayı anıyorsa)",
+    "ru": "Преференциальные доказательства (только если обе страны называют соглашение)"
+  },
+  "og_agreement": {
+    "en": "Agreement",
+    "tr": "Anlaşma",
+    "ru": "Соглашение"
+  },
+  "og_proof": {
+    "en": "Proof",
+    "tr": "İspat",
+    "ru": "Документ"
+  },
+  "og_none_offered": {
+    "en": "No preferential proof is offered: the two packs name no shared agreement [TO CONFIRM].",
+    "tr": "Tercihli ispat sunulmuyor: iki paket ortak bir anlaşma anmıyor [TO CONFIRM].",
+    "ru": "Преференциальные доказательства не предлагаются: в двух пакетах нет общего соглашения [TO CONFIRM]."
+  },
+  "rc_title": {
+    "en": "Receivables",
+    "tr": "Alacaklar",
+    "ru": "Дебиторская задолженность"
+  },
+  "rc_parts": {
+    "en": "Payment parts",
+    "tr": "Ödeme parçaları",
+    "ru": "Части платежа"
+  },
+  "rc_totals": {
+    "en": "Totals by currency",
+    "tr": "Para birimine göre toplamlar",
+    "ru": "Итоги по валютам"
+  },
+  "rc_exposure": {
+    "en": "Exposure in home currency",
+    "tr": "Ana para birimi cinsinden riske açık tutar",
+    "ru": "Экспозиция в основной валюте"
+  },
+  "rc_rate_date": {
+    "en": "Rate date",
+    "tr": "Kur tarihi",
+    "ru": "Дата курса"
+  },
+  "rc_shift_up": {
+    "en": "Exposure if the rate moves up",
+    "tr": "Kur yukarı giderse tutar",
+    "ru": "Экспозиция при росте курса"
+  },
+  "rc_shift_down": {
+    "en": "Exposure if the rate moves down",
+    "tr": "Kur aşağı giderse tutar",
+    "ru": "Экспозиция при падении курса"
+  },
+  "rc_not_converted": {
+    "en": "not converted",
+    "tr": "çevrilmedi",
+    "ru": "не пересчитано"
+  },
+  "rc_nothing_open": {
+    "en": "nothing open",
+    "tr": "açık tutar yok",
+    "ru": "нет открытых сумм"
+  },
+  "rc_overpaid": {
+    "en": "Overpaid",
+    "tr": "Fazla ödeme",
+    "ru": "Переплата"
+  },
+  "rc_charges": {
+    "en": "Bank charges",
+    "tr": "Banka masrafı",
+    "ru": "Банковские комиссии"
+  },
+  "rc_missing_documents_date": {
+    "en": "documents date not recorded yet",
+    "tr": "belge tarihi henüz girilmedi",
+    "ru": "дата документов пока не внесена"
+  },
+  "rc_missing_shipped_on": {
+    "en": "shipment not picked up or departed yet",
+    "tr": "sevkiyat henüz alınmadı/çıkmadı",
+    "ru": "груз ещё не забран и не отправлен"
+  },
+  "rc_due_before_shipment": {
+    "en": "before shipment",
+    "tr": "sevkiyattan önce",
+    "ru": "до отгрузки"
+  },
+  "rc_due_against_documents": {
+    "en": "against documents",
+    "tr": "belgeler karşılığı",
+    "ru": "против документов"
+  },
+  "rc_b_not_due": {
+    "en": "not due",
+    "tr": "vadesi gelmedi",
+    "ru": "срок не наступил"
+  },
+  "rc_b_1-30": {
+    "en": "1-30 days late",
+    "tr": "1-30 gün gecikmiş",
+    "ru": "просрочка 1-30 дн."
+  },
+  "rc_b_31-60": {
+    "en": "31-60 days late",
+    "tr": "31-60 gün gecikmiş",
+    "ru": "просрочка 31-60 дн."
+  },
+  "rc_b_61-90": {
+    "en": "61-90 days late",
+    "tr": "61-90 gün gecikmiş",
+    "ru": "просрочка 61-90 дн."
+  },
+  "rc_b_over_90": {
+    "en": "over 90 days late",
+    "tr": "90 günden fazla gecikmiş",
+    "ru": "просрочка более 90 дн."
+  },
+  "rc_b_not_known_yet": {
+    "en": "not known yet",
+    "tr": "henüz belli değil",
+    "ru": "пока неизвестно"
+  },
+  "rc_c_invoice": {
+    "en": "Invoice",
+    "tr": "Fatura",
+    "ru": "Инвойс"
+  },
+  "rc_c_part": {
+    "en": "Part",
+    "tr": "Parça",
+    "ru": "Часть"
+  },
+  "rc_c_due": {
+    "en": "Due",
+    "tr": "Vade",
+    "ru": "Срок"
+  },
+  "rc_c_due_date": {
+    "en": "Due date",
+    "tr": "Vade tarihi",
+    "ru": "Дата срока"
+  },
+  "rc_c_currency": {
+    "en": "Currency",
+    "tr": "Para birimi",
+    "ru": "Валюта"
+  },
+  "rc_c_amount": {
+    "en": "Amount",
+    "tr": "Tutar",
+    "ru": "Сумма"
+  },
+  "rc_c_received": {
+    "en": "Received",
+    "tr": "Tahsil edilen",
+    "ru": "Получено"
+  },
+  "rc_c_open": {
+    "en": "Open",
+    "tr": "Açık",
+    "ru": "Открыто"
+  },
+  "rc_c_overpaid": {
+    "en": "Overpaid",
+    "tr": "Fazla ödeme",
+    "ru": "Переплата"
+  },
+  "rc_c_days_late": {
+    "en": "Days late",
+    "tr": "Gecikme (gün)",
+    "ru": "Дней просрочки"
+  },
+  "rc_c_bucket": {
+    "en": "Ageing",
+    "tr": "Yaşlandırma",
+    "ru": "Возраст долга"
+  },
+  "rc_c_remark": {
+    "en": "Remark",
+    "tr": "Not",
+    "ru": "Примечание"
+  },
+  "rc_charges_unrecorded": {
+    "en": "no charges recorded for payment(s)",
+    "tr": "şu ödemeler için masraf girilmedi:",
+    "ru": "комиссии не внесены для платежей:"
+  },
+  "rc_proceeds": {
+      "en": "Export proceeds deadline",
+      "tr": "İhracat bedeli süresi",
+      "ru": "Срок возврата экспортной выручки"
+  },
+  "rc_c_deadline": {
+      "en": "Deadline",
+      "tr": "Son gün",
+      "ru": "Крайний срок"
+  },
+  "rc_c_days_left": {
+      "en": "Days left",
+      "tr": "Kalan gün",
+      "ru": "Осталось дней"
+  },
+  "rc_c_text": {
+      "en": "Status",
+      "tr": "Durum",
+      "ru": "Статус"
+  },
+  "rc_pr_open": {
+      "en": "due {deadline}, {days_left} days left{mark}",
+      "tr": "son gün {deadline}, {days_left} gün kaldı{mark}",
+      "ru": "срок {deadline}, осталось дней: {days_left}{mark}"
+  },
+  "rc_pr_passed": {
+      "en": "passed on {deadline}, {late} days ago, and money is still open{mark}",
+      "tr": "son gün {deadline} geçti, {late} gün önce; bedel hâlâ açık{mark}",
+      "ru": "срок истек {deadline}, {late} дн. назад; оплата не закрыта{mark}"
+  },
+  "rc_pr_settled": {
+      "en": "money received; the deadline was {deadline}{mark}",
+      "tr": "bedel alındı; son gün {deadline} idi{mark}",
+      "ru": "оплата получена; срок был {deadline}{mark}"
+  },
+  "rc_pr_not_known_yet": {
+      "en": "not known yet: record {event}{mark}",
+      "tr": "henüz belli değil: {event} kaydedin{mark}",
+      "ru": "пока неизвестно: запишите событие {event}{mark}"
+  },
+  "rc_pr_nothing_recorded": {
+      "en": "nothing recorded in the {cc} pack; check your rules",
+      "tr": "{cc} paketinde kayıt yok; kurallarınızı kontrol edin",
+      "ru": "в пакете {cc} ничего не записано; проверьте свои правила"
+  },
+  "rc_pr_nothing_generic": {
+      "en": "no pack installed; nothing recorded; check your rules",
+      "tr": "paket kurulu değil; kayıt yok; kurallarınızı kontrol edin",
+      "ru": "пакет не установлен; ничего не записано; проверьте свои правила"
+  },
+  "rc_pr_no_pack": {
+      "en": "no {cc} pack installed; nothing recorded; check your rules",
+      "tr": "{cc} paketi kurulu değil; kayıt yok; kurallarınızı kontrol edin",
+      "ru": "пакет {cc} не установлен; ничего не записано; проверьте свои правила"
+  },
+  "rc_pr_open_1": {
+      "en": "due {deadline}, 1 day left{mark}",
+      "tr": "son gün {deadline}, 1 gün kaldı{mark}",
+      "ru": "срок {deadline}, остался 1 день{mark}"
+  },
+  "rc_pr_passed_1": {
+      "en": "passed on {deadline}, 1 day ago, and money is still open{mark}",
+      "tr": "son gün {deadline} geçti, 1 gün önce; bedel hâlâ açık{mark}",
+      "ru": "срок истек {deadline}, 1 день назад; оплата не закрыта{mark}"
+  },
+  "draft_for_legal_review": {
+    "en": "DRAFT FOR LEGAL REVIEW — NOT A CONTRACT; SHOW IT TO YOUR LAWYER",
+    "tr": "TASLAK — HUKUKİ İNCELEME İÇİN; SÖZLEŞME DEĞİLDİR, AVUKATINIZA GÖSTERİN",
+    "ru": "ЧЕРНОВИК ДЛЯ ЮРИДИЧЕСКОЙ ПРОВЕРКИ — НЕ ДОГОВОР, ПОКАЖИТЕ ЮРИСТУ"
+  },
+  "ct_title": {
+    "en": "Sales contract (draft)",
+    "tr": "Satış sözleşmesi (taslak)",
+    "ru": "Договор купли-продажи (черновик)"
+  },
+  "ct_proforma_ref": {
+    "en": "Proforma invoice",
+    "tr": "Proforma fatura",
+    "ru": "Проформа-инвойс"
+  },
+  "ct_date": {
+    "en": "Date of this draft",
+    "tr": "Taslak tarihi",
+    "ru": "Дата черновика"
+  },
+  "ct_parties": {
+    "en": "1. Parties",
+    "tr": "1. Taraflar",
+    "ru": "1. Стороны"
+  },
+  "ct_seller": {
+    "en": "Seller",
+    "tr": "Satıcı",
+    "ru": "Продавец"
+  },
+  "ct_buyer": {
+    "en": "Buyer",
+    "tr": "Alıcı",
+    "ru": "Покупатель"
+  },
+  "ct_goods": {
+    "en": "2. Goods and price",
+    "tr": "2. Mallar ve fiyat",
+    "ru": "2. Товар и цена"
+  },
+  "ct_rule": {
+    "en": "3. Delivery terms",
+    "tr": "3. Teslim şartı",
+    "ru": "3. Условия поставки"
+  },
+  "ct_rule_text": {
+    "en": "{rule} {place}, Incoterms® 2020",
+    "tr": "{rule} {place}, Incoterms® 2020",
+    "ru": "{rule} {place}, Incoterms® 2020"
+  },
+  "ct_delivery": {
+    "en": "4. Delivery period",
+    "tr": "4. Teslim süresi",
+    "ru": "4. Срок поставки"
+  },
+  "ct_packing": {
+    "en": "5. Packing and marking",
+    "tr": "5. Ambalaj ve işaretleme",
+    "ru": "5. Упаковка и маркировка"
+  },
+  "ct_packing_text": {
+    "en": "Packed for the mode of transport; marks as in the shipping documents. Packages: {boxes}; gross weight: {gross} kg.",
+    "tr": "Taşıma türüne uygun ambalaj; işaretler sevk belgelerindeki gibidir. Koli: {boxes}; brüt ağırlık: {gross} kg.",
+    "ru": "Упаковка соответствует виду перевозки; маркировка как в отгрузочных документах. Мест: {boxes}; вес брутто: {gross} кг."
+  },
+  "ct_payment": {
+    "en": "6. Payment terms",
+    "tr": "6. Ödeme koşulları",
+    "ru": "6. Условия оплаты"
+  },
+  "ct_pay_part": {
+    "en": "{percent} % {due}",
+    "tr": "%{percent} {due}",
+    "ru": "{percent} % {due}"
+  },
+  "ct_due_before_shipment": {
+    "en": "before shipment",
+    "tr": "sevkiyattan önce",
+    "ru": "до отгрузки"
+  },
+  "ct_due_against_documents": {
+    "en": "against documents",
+    "tr": "belgeler karşılığı",
+    "ru": "против документов"
+  },
+  "ct_due_days_after_invoice": {
+    "en": "{n} days after the invoice date",
+    "tr": "fatura tarihinden {n} gün sonra",
+    "ru": "через {n} дн. после даты инвойса"
+  },
+  "ct_due_days_after_shipment": {
+    "en": "{n} days after shipment",
+    "tr": "sevkiyattan {n} gün sonra",
+    "ru": "через {n} дн. после отгрузки"
+  },
+  "ct_due_days_after_documents": {
+    "en": "{n} days after the documents",
+    "tr": "belgelerden {n} gün sonra",
+    "ru": "через {n} дн. после документов"
+  },
+  "ct_due_on": {
+    "en": "by {date}",
+    "tr": "{date} tarihine kadar",
+    "ru": "до {date}"
+  },
+  "ct_documents": {
+    "en": "7. Documents",
+    "tr": "7. Belgeler",
+    "ru": "7. Документы"
+  },
+  "ct_documents_text": {
+    "en": "The seller hands over the commercial invoice, the packing list and the transport document.",
+    "tr": "Satıcı ticari faturayı, çeki listesini ve taşıma belgesini teslim eder.",
+    "ru": "Продавец передаёт коммерческий инвойс, упаковочный лист и транспортный документ."
+  },
+  "ct_inspection": {
+    "en": "8. Inspection",
+    "tr": "8. Muayene",
+    "ru": "8. Приёмка"
+  },
+  "ct_inspection_text": {
+    "en": "The buyer inspects the goods on receipt and tells the seller of any defect in writing.",
+    "tr": "Alıcı malları teslim aldığında inceler ve eksiklikleri satıcıya yazılı olarak bildirir.",
+    "ru": "Покупатель осматривает товар при получении и письменно сообщает продавцу о недостатках."
+  },
+  "ct_risk": {
+    "en": "9. Risk",
+    "tr": "9. Risk",
+    "ru": "9. Риск"
+  },
+  "ct_risk_text": {
+    "en": "As the named Incoterms rule sets.",
+    "tr": "Belirtilen Incoterms kuralının belirlediği gibidir.",
+    "ru": "Как определено указанным правилом Инкотермс."
+  },
+  "ct_cisg": {
+    "en": "10. CISG",
+    "tr": "10. Viyana Satım Sözleşmesi (CISG)",
+    "ru": "10. Венская конвенция (CISG)"
+  },
+  "ct_cisg_applies": {
+    "en": "The UN Convention on Contracts for the International Sale of Goods (CISG) applies, as both countries are contracting states.",
+    "tr": "Her iki ülke de akit devlet olduğundan BM Uluslararası Mal Satımına İlişkin Sözleşme (CISG) uygulanır.",
+    "ru": "Применяется Конвенция ООН о договорах международной купли-продажи товаров (CISG): обе страны являются её участницами."
+  },
+  "ct_cisg_excluded": {
+    "en": "The parties exclude the CISG.",
+    "tr": "Taraflar CISG'nin uygulanmasını hariç tutar.",
+    "ru": "Стороны исключают применение CISG."
+  },
+  "ct_law": {
+    "en": "11. Governing law",
+    "tr": "11. Uygulanacak hukuk",
+    "ru": "11. Применимое право"
+  },
+  "ct_disputes": {
+    "en": "12. Disputes",
+    "tr": "12. Uyuşmazlıklar",
+    "ru": "12. Споры"
+  },
+  "ct_language": {
+    "en": "13. Language",
+    "tr": "13. Dil",
+    "ru": "13. Язык"
+  },
+  "ct_language_text": {
+    "en": "This contract is made in: {langs}.",
+    "tr": "Bu sözleşme şu dilde düzenlenir: {langs}.",
+    "ru": "Договор составлен на языке: {langs}."
+  },
+  "ct_signatures": {
+    "en": "14. Signatures",
+    "tr": "14. İmzalar",
+    "ru": "14. Подписи"
+  },
+  "ct_note_lawyer": {
+    "en": "Governing law and the court or arbitration are for you and your lawyer to choose; Caravan does not propose them.",
+    "tr": "Uygulanacak hukuk ile mahkeme veya tahkim seçimini siz ve avukatınız yaparsınız; Caravan bunları önermez.",
+    "ru": "Применимое право и суд или арбитраж выбираете вы вместе с юристом; Caravan их не предлагает."
+  },
+  "ct_note_draft": {
+    "en": "A draft built from the final proforma; it is not legal advice. Have a lawyer review it before anyone signs.",
+    "tr": "Kesinleşmiş proformadan hazırlanan taslaktır; hukuki tavsiye değildir. İmzadan önce bir avukata inceletin.",
+    "ru": "Черновик на основе окончательной проформы; это не юридическая консультация. Перед подписанием покажите его юристу."
+  },
+  "ct_entered_by_user": {
+    "en": "entered by the user, not proposed by Caravan",
+    "tr": "kullanıcı tarafından girildi, Caravan önermedi",
+    "ru": "введено пользователем, не предложено Caravan"
+  },
+  "lp_title": {
+    "en": "LOAD PLAN (ESTIMATE)",
+    "tr": "YÜK PLANI (TAHMİN)",
+    "ru": "ПЛАН ЗАГРУЗКИ (ОЦЕНКА)"
+  },
+  "lp_banner": {
+    "en": "ESTIMATE, NOT A LOADING INSTRUCTION",
+    "tr": "TAHMİNDİR, YÜKLEME TALİMATI DEĞİLDİR",
+    "ru": "ОЦЕНКА, А НЕ ИНСТРУКЦИЯ ПО ПОГРУЗКЕ"
+  },
+  "lp_shipment": {
+    "en": "Shipment",
+    "tr": "Sevkiyat",
+    "ru": "Отгрузка"
+  },
+  "lp_pallet": {
+    "en": "Pallet",
+    "tr": "Palet",
+    "ru": "Поддон"
+  },
+  "lp_pallets": {
+    "en": "Pallets",
+    "tr": "Palet",
+    "ru": "Поддонов"
+  },
+  "lp_cbm": {
+    "en": "Volume of the boxes (CBM)",
+    "tr": "Kolilerin hacmi (CBM)",
+    "ru": "Объём коробок (м³)"
+  },
+  "lp_goods_kg": {
+    "en": "Goods, gross kg",
+    "tr": "Mal, brüt kg",
+    "ru": "Груз брутто, кг"
+  },
+  "lp_tare_kg": {
+    "en": "Pallet tare, kg",
+    "tr": "Palet darası, kg",
+    "ru": "Тара поддонов, кг"
+  },
+  "lp_gross_kg": {
+    "en": "Total gross, kg",
+    "tr": "Toplam brüt, kg",
+    "ru": "Всего брутто, кг"
+  },
+  "lp_lines_title": {
+    "en": "Lines on pallets",
+    "tr": "Paletlere göre kalemler",
+    "ru": "Позиции по поддонам"
+  },
+  "lp_fit_title": {
+    "en": "Pallets in the equipment",
+    "tr": "Ekipmana göre paletler",
+    "ru": "Поддоны по транспорту"
+  },
+  "lp_line": {
+    "en": "Line",
+    "tr": "Kalem",
+    "ru": "Позиция"
+  },
+  "lp_per_layer": {
+    "en": "Boxes per layer",
+    "tr": "Katta koli",
+    "ru": "Коробок в слое"
+  },
+  "lp_layers": {
+    "en": "Layers",
+    "tr": "Kat",
+    "ru": "Слоёв"
+  },
+  "lp_per_pallet": {
+    "en": "Boxes per pallet",
+    "tr": "Palet başına koli",
+    "ru": "Коробок на поддоне"
+  },
+  "lp_height": {
+    "en": "Loaded pallet height, mm",
+    "tr": "Yüklü palet yüksekliği, mm",
+    "ru": "Высота загруженного поддона, мм"
+  },
+  "lp_remark": {
+    "en": "Remark",
+    "tr": "Açıklama",
+    "ru": "Примечание"
+  },
+  "lp_equipment": {
+    "en": "Equipment",
+    "tr": "Ekipman",
+    "ru": "Транспорт"
+  },
+  "lp_places": {
+    "en": "Pallet places",
+    "tr": "Palet yeri",
+    "ru": "Мест под поддоны"
+  },
+  "lp_used": {
+    "en": "Pallets",
+    "tr": "Palet",
+    "ru": "Поддонов"
+  },
+  "lp_ldm": {
+    "en": "Loading metres (LDM)",
+    "tr": "Yükleme metresi (LDM)",
+    "ru": "Погрузочные метры (LDM)"
+  },
+  "lp_payload": {
+    "en": "Payload, kg",
+    "tr": "Yük kapasitesi, kg",
+    "ru": "Грузоподъёмность, кг"
+  },
+  "lp_fits": {
+    "en": "Fits",
+    "tr": "Sığar",
+    "ru": "Помещается"
+  },
+  "lp_needs": {
+    "en": "What is needed",
+    "tr": "Gerekenler",
+    "ru": "Что требуется"
+  },
+  "lp_yes": {
+    "en": "yes",
+    "tr": "evet",
+    "ru": "да"
+  },
+  "lp_no": {
+    "en": "no",
+    "tr": "hayır",
+    "ru": "нет"
+  },
+  "lp_not_known": {
+    "en": "not known",
+    "tr": "bilinmiyor",
+    "ru": "не известно"
+  },
+  "lp_note_estimate": {
+    "en": "An estimate: each line on its own pallets, boxes upright, in uniform rows. A loader may fit more or less.",
+    "tr": "Bir tahmindir: her kalem kendi paletinde, koliler dik, düzenli sıralarla. Yükleyici daha fazla veya daha az sığdırabilir.",
+    "ru": "Оценка: каждая позиция на своих поддонах, коробки стоят прямо, ровными рядами. Грузчик может уместить больше или меньше."
+  },
+  "lp_note_typical": {
+    "en": "Equipment sizes are typical; your carrier's figures win.",
+    "tr": "Ekipman ölçüleri tipiktir; taşıyıcınızın rakamları geçerlidir.",
+    "ru": "Размеры транспорта типовые; цифры вашего перевозчика важнее."
+  },
+  "lp_note_payload": {
+    "en": "Where no payload is shown, the weight was not checked against it. Ask the carrier.",
+    "tr": "Yük kapasitesi görünmüyorsa ağırlık buna karşı kontrol edilmedi. Taşıyıcıya sorun.",
+    "ru": "Если грузоподъёмность не указана, вес с ней не сверялся. Спросите перевозчика."
+  },
+  "lp_note_unplanned": {
+    "en": "Lines that could not be planned are listed with the reason and are not in the totals.",
+    "tr": "Planlanamayan kalemler nedeniyle listelenir ve toplamlara girmez.",
+    "ru": "Позиции, которые не удалось разместить, указаны с причиной и не входят в итоги."
+  },
+  "lc_title": {
+    "en": "LETTER OF CREDIT PRE-CHECK",
+    "tr": "AKREDİTİF ÖN KONTROLÜ",
+    "ru": "ПРЕДВАРИТЕЛЬНАЯ ПРОВЕРКА АККРЕДИТИВА"
+  },
+  "lc_result": {
+    "en": "Result",
+    "tr": "Sonuç",
+    "ru": "Результат"
+  },
+  "lc_findings": {
+    "en": "Checks",
+    "tr": "Kontroller",
+    "ru": "Проверки"
+  },
+  "lc_c_check": {
+    "en": "Check",
+    "tr": "Kontrol",
+    "ru": "Проверка"
+  },
+  "lc_c_result": {
+    "en": "Result",
+    "tr": "Sonuç",
+    "ru": "Результат"
+  },
+  "lc_c_document": {
+    "en": "Document",
+    "tr": "Belge",
+    "ru": "Документ"
+  },
+  "lc_c_lc_value": {
+    "en": "The credit says",
+    "tr": "Akreditif diyor ki",
+    "ru": "Аккредитив требует"
+  },
+  "lc_c_doc_value": {
+    "en": "The document says",
+    "tr": "Belge diyor ki",
+    "ru": "В документе"
+  },
+  "lc_c_cite": {
+    "en": "Article",
+    "tr": "Madde",
+    "ru": "Статья"
+  },
+  "lc_c_why": {
+    "en": "Note",
+    "tr": "Not",
+    "ru": "Примечание"
+  },
+  "lc_res_discrepancy": {
+    "en": "discrepancy",
+    "tr": "uyumsuzluk",
+    "ru": "расхождение"
+  },
+  "lc_res_passed": {
+    "en": "passed",
+    "tr": "geçti",
+    "ru": "без расхождений"
+  },
+  "lc_res_not_run": {
+    "en": "not run",
+    "tr": "yapılmadı",
+    "ru": "не проверялось"
+  },
+  "lc_words_none": {
+    "en": "no discrepancy found in the checks Caravan ran",
+    "tr": "Caravan'ın yaptığı kontrollerde uyumsuzluk bulunmadı",
+    "ru": "в проверках Caravan расхождений не найдено"
+  },
+  "lc_words_one": {
+    "en": "1 discrepancy found",
+    "tr": "1 uyumsuzluk bulundu",
+    "ru": "найдено 1 расхождение"
+  },
+  "lc_words_many": {
+    "en": "{n} discrepancies found",
+    "tr": "{n} uyumsuzluk bulundu",
+    "ru": "найдено расхождений: {n}"
+  },
+  "lc_words_notrun": {
+    "en": "checks not run: {list}",
+    "tr": "yapılmayan kontroller: {list}",
+    "ru": "не проверялось: {list}"
+  },
+  "lc_words_notchecked": {
+    "en": "Not checked by Caravan: {list}",
+    "tr": "Caravan'ın kontrol etmedikleri: {list}",
+    "ru": "Caravan не проверял: {list}"
+  },
+  "lc_nc_signatures": {
+    "en": "signatures",
+    "tr": "imzalar",
+    "ru": "подписи"
+  },
+  "lc_nc_originals_and_copies": {
+    "en": "originals and copies",
+    "tr": "asıllar ve kopyalar",
+    "ru": "оригиналы и копии"
+  },
+  "lc_nc_stamps": {
+    "en": "stamps",
+    "tr": "kaşe ve mühürler",
+    "ru": "печати и штампы"
+  },
+  "lc_nc_the_bank_reading": {
+    "en": "how the bank reads the documents",
+    "tr": "bankanın belgeleri nasıl okuduğu",
+    "ru": "как банк прочтёт документы"
+  },
+  "lc_nc_isbp_paragraphs": {
+    "en": "the ISBP paragraphs",
+    "tr": "ISBP paragrafları",
+    "ru": "параграфы ISBP"
+  },
+  "lc_note_scope": {
+    "en": "This is a pre-check of data the user gave, made by Caravan. The bank decides; Caravan never presents documents to a bank.",
+    "tr": "Bu, kullanıcının verdiği verilerin Caravan tarafından yapılan bir ön kontrolüdür. Kararı banka verir; Caravan belgeleri bankaya asla sunmaz.",
+    "ru": "Это предварительная проверка данных пользователя, сделанная Caravan. Решение принимает банк; Caravan никогда не представляет документы в банк."
+  },
+  "lc_note_isbp": {
+    "en": "ISBP paragraph numbers are not cited here; they are to be confirmed.",
+    "tr": "ISBP paragraf numaraları burada verilmez; teyit edilecektir.",
+    "ru": "Номера параграфов ISBP здесь не указываются; их нужно уточнить."
+  },
+  "lc_chk_amount": {
+    "en": "Invoice amount",
+    "tr": "Fatura tutarı",
+    "ru": "Сумма инвойса"
+  },
+  "lc_chk_currency": {
+    "en": "Invoice currency",
+    "tr": "Fatura para birimi",
+    "ru": "Валюта инвойса"
+  },
+  "lc_chk_applicant": {
+    "en": "Applicant name on the invoice",
+    "tr": "Faturadaki alıcı (başvurucu) adı",
+    "ru": "Имя заявителя в инвойсе"
+  },
+  "lc_chk_beneficiary": {
+    "en": "Beneficiary name",
+    "tr": "Lehtar adı",
+    "ru": "Имя бенефициара"
+  },
+  "lc_chk_goods": {
+    "en": "Goods description",
+    "tr": "Mal tanımı",
+    "ru": "Описание товара"
+  },
+  "lc_chk_conflict": {
+    "en": "Data across invoice and packing list",
+    "tr": "Fatura ve çeki listesi arasında veri",
+    "ru": "Данные в инвойсе и упаковочном листе"
+  },
+  "lc_chk_shipment_date": {
+    "en": "Shipment date against the latest date",
+    "tr": "Yükleme tarihi, son tarihe karşı",
+    "ru": "Дата отгрузки и крайний срок"
+  },
+  "lc_chk_presentation_period": {
+    "en": "Presentation period",
+    "tr": "Ibraz süresi",
+    "ru": "Срок представления"
+  },
+  "lc_chk_expiry": {
+    "en": "Presentation before expiry",
+    "tr": "Vadeden önce ibraz",
+    "ru": "Представление до истечения"
+  },
+  "lc_chk_partial": {
+    "en": "Partial shipments",
+    "tr": "Kısmi sevkiyat",
+    "ru": "Частичные отгрузки"
+  },
+  "lc_chk_transport_kind": {
+    "en": "Kind of transport document",
+    "tr": "Taşıma belgesi türü",
+    "ru": "Вид транспортного документа"
+  },
+  "lc_chk_insurance_amount": {
+    "en": "Insurance amount",
+    "tr": "Sigorta tutarı",
+    "ru": "Сумма страхования"
+  },
+  "lc_chk_insurance_cover": {
+    "en": "Insurance cover start",
+    "tr": "Sigorta teminat başlangıcı",
+    "ru": "Начало страхового покрытия"
+  },
+  "lc_chk_documents": {
+    "en": "Documents required",
+    "tr": "İstenen belgeler",
+    "ru": "Требуемые документы"
+  },
+  "lp_r_size_missing": {
+    "en": "not planned: size missing",
+    "tr": "planlanmadı: ölçü eksik",
+    "ru": "не размещено: нет размера"
+  },
+  "lp_r_no_boxes": {
+    "en": "not planned: no boxes",
+    "tr": "planlanmadı: koli yok",
+    "ru": "не размещено: нет коробок"
+  },
+  "lp_r_too_long": {
+    "en": "does not fit on a pallet: line {no} (a box of {a} x {b} mm is longer than the {l} x {w} mm pallet both ways)",
+    "tr": "palete sığmaz: kalem {no} ({a} x {b} mm koli, {l} x {w} mm paletten her iki yönde de uzun)",
+    "ru": "не помещается на поддон: позиция {no} (коробка {a} x {b} мм длиннее поддона {l} x {w} мм в обоих направлениях)"
+  },
+  "lp_r_too_tall": {
+    "en": "does not fit on a pallet: line {no} (a box {h} mm high, with {free} mm of room above the pallet under the {max} mm load height)",
+    "tr": "palete sığmaz: kalem {no} ({h} mm yüksekliğinde koli; {max} mm yükleme yüksekliğinde palet üstünde {free} mm yer var)",
+    "ru": "не помещается на поддон: позиция {no} (коробка высотой {h} мм; над поддоном {free} мм при высоте загрузки {max} мм)"
+  },
+  "lp_n_none_planned": {
+    "en": "no pallet was planned, so nothing is placed",
+    "tr": "hiç palet planlanmadı, bu yüzden yerleştirilen bir şey yok",
+    "ru": "ни один поддон не размещён, поэтому ничего не загружено"
+  },
+  "lp_n_too_high": {
+    "en": "a pallet loaded to {max} mm is higher than the {inside} mm inside",
+    "tr": "{max} mm yüklü palet, içteki {inside} mm yükseklikten fazla",
+    "ru": "поддон с загрузкой {max} мм выше внутренней высоты {inside} мм"
+  },
+  "lp_n_short": {
+    "en": "{needed} places needed, {places} in this equipment ({short} short): a second one or a larger one",
+    "tr": "{needed} yer gerekir, bu ekipmanda {places} var ({short} eksik): ikinci bir ekipman veya daha büyüğü",
+    "ru": "нужно мест: {needed}, в этом транспорте {places} (не хватает {short}): второй или больший транспорт"
+  },
+  "lp_n_payload": {
+    "en": "{kg} kg is over the {payload} kg payload",
+    "tr": "{kg} kg, {payload} kg yük kapasitesini aşıyor",
+    "ru": "{kg} кг превышает грузоподъёмность {payload} кг"
+  },
+  "lp_pallet_desc": {
+    "en": "{l} x {w} mm, {h} mm high, tare {tare} kg, load height {max} mm, stack {stack}",
+    "tr": "{l} x {w} mm, yükseklik {h} mm, dara {tare} kg, yükleme yüksekliği {max} mm, istif {stack}",
+    "ru": "{l} x {w} мм, высота {h} мм, тара {tare} кг, высота загрузки {max} мм, ярусов {stack}"
+  },
+  "ds_title_page": {
+    "en": "Deal page",
+    "tr": "Sevkiyat sayfası",
+    "ru": "Карточка сделки"
+  },
+  "ds_title_pipeline": {
+    "en": "Pipeline",
+    "tr": "Sevkiyat hattı",
+    "ru": "Список сделок"
+  },
+  "ds_buyer": {
+    "en": "Buyer",
+    "tr": "Alıcı",
+    "ru": "Покупатель"
+  },
+  "ds_destination": {
+    "en": "Destination",
+    "tr": "Varış",
+    "ru": "Назначение"
+  },
+  "ds_rule": {
+    "en": "Rule",
+    "tr": "Teslim şekli",
+    "ru": "Условие поставки"
+  },
+  "ds_place": {
+    "en": "Named place",
+    "tr": "Belirtilen yer",
+    "ru": "Место поставки"
+  },
+  "ds_currency": {
+    "en": "Currency",
+    "tr": "Para birimi",
+    "ru": "Валюта"
+  },
+  "ds_stage": {
+    "en": "Stage",
+    "tr": "Aşama",
+    "ru": "Этап"
+  },
+  "ds_invoice_total": {
+    "en": "Invoice total",
+    "tr": "Fatura toplamı",
+    "ru": "Сумма инвойсов"
+  },
+  "ds_received": {
+    "en": "Received",
+    "tr": "Tahsil edilen",
+    "ru": "Получено"
+  },
+  "ds_open": {
+    "en": "Open",
+    "tr": "Açık",
+    "ru": "Не оплачено"
+  },
+  "ds_next_due": {
+    "en": "Next due",
+    "tr": "Sıradaki vade",
+    "ru": "Ближайший срок"
+  },
+  "ds_lc": {
+    "en": "LC check",
+    "tr": "Akreditif kontrolü",
+    "ru": "Проверка аккредитива"
+  },
+  "ds_origin": {
+    "en": "Origin check",
+    "tr": "Menşe kontrolü",
+    "ru": "Проверка происхождения"
+  },
+  "ds_requirements": {
+    "en": "Requirements check",
+    "tr": "Gereklilik kontrolü",
+    "ru": "Проверка требований"
+  },
+  "ds_controls": {
+    "en": "Controls check",
+    "tr": "Kontrol listesi",
+    "ru": "Проверка ограничений"
+  },
+  "ds_latest_event": {
+    "en": "Latest event",
+    "tr": "Son olay",
+    "ru": "Последнее событие"
+  },
+  "ds_not_run": {
+    "en": "not run",
+    "tr": "çalıştırılmadı",
+    "ru": "не выполнялась"
+  },
+  "ds_unreadable": {
+    "en": "not readable",
+    "tr": "okunamadı",
+    "ru": "не читается"
+  },
+  "ds_documents": {
+    "en": "Documents",
+    "tr": "Belgeler",
+    "ru": "Документы"
+  },
+  "ds_next_steps": {
+    "en": "Next steps",
+    "tr": "Sonraki adımlar",
+    "ru": "Следующие шаги"
+  },
+  "ds_pipeline_rows": {
+    "en": "Deals",
+    "tr": "Sevkiyatlar",
+    "ru": "Сделки"
+  },
+  "ds_c_kind": {
+    "en": "Kind",
+    "tr": "Tür",
+    "ru": "Вид"
+  },
+  "ds_c_file": {
+    "en": "File",
+    "tr": "Dosya",
+    "ru": "Файл"
+  },
+  "ds_c_number": {
+    "en": "Number",
+    "tr": "Numara",
+    "ru": "Номер"
+  },
+  "ds_c_step": {
+    "en": "Step",
+    "tr": "Adım",
+    "ru": "Шаг"
+  },
+  "ds_c_id": {
+    "en": "Shipment",
+    "tr": "Sevkiyat",
+    "ru": "Отгрузка"
+  },
+  "ds_c_buyer": {
+    "en": "Buyer",
+    "tr": "Alıcı",
+    "ru": "Покупатель"
+  },
+  "ds_c_destination": {
+    "en": "Destination",
+    "tr": "Varış",
+    "ru": "Назначение"
+  },
+  "ds_c_stage": {
+    "en": "Stage",
+    "tr": "Aşama",
+    "ru": "Этап"
+  },
+  "ds_c_open": {
+    "en": "Open",
+    "tr": "Açık",
+    "ru": "Не оплачено"
+  },
+  "ds_c_next_due": {
+    "en": "Next due",
+    "tr": "Sıradaki vade",
+    "ru": "Ближайший срок"
+  },
+  "ds_c_latest": {
+    "en": "Latest event",
+    "tr": "Son olay",
+    "ru": "Последнее событие"
+  },
+  "ds_c_warnings": {
+    "en": "Warnings",
+    "tr": "Uyarılar",
+    "ru": "Предупреждения"
+  },
+  "ds_stage_none": {
+    "en": "not started",
+    "tr": "başlamadı",
+    "ru": "не начата"
+  },
+  "ds_stage_quoted": {
+    "en": "quoted",
+    "tr": "teklif verildi",
+    "ru": "предложена цена"
+  },
+  "ds_stage_proforma": {
+    "en": "proforma issued",
+    "tr": "proforma düzenlendi",
+    "ru": "выставлен проформа-инвойс"
+  },
+  "ds_stage_contract": {
+    "en": "contract drafted",
+    "tr": "sözleşme taslağı",
+    "ru": "проект договора"
+  },
+  "ds_stage_advance_in": {
+    "en": "advance received",
+    "tr": "avans alındı",
+    "ru": "аванс получен"
+  },
+  "ds_stage_shipped": {
+    "en": "shipped",
+    "tr": "yola çıktı",
+    "ru": "отгружено"
+  },
+  "ds_stage_documents_out": {
+    "en": "documents handed over",
+    "tr": "belgeler teslim edildi",
+    "ru": "документы переданы"
+  },
+  "ds_stage_paid": {
+    "en": "paid",
+    "tr": "ödendi",
+    "ru": "оплачено"
+  },
+  "ds_stage_closed": {
+    "en": "closed",
+    "tr": "kapandı",
+    "ru": "закрыта"
+  },
+  "ds_kind_quotation": {
+    "en": "Quotation",
+    "tr": "Fiyat teklifi",
+    "ru": "Коммерческое предложение"
+  },
+  "ds_kind_proforma": {
+    "en": "Proforma invoice",
+    "tr": "Proforma fatura",
+    "ru": "Проформа-инвойс"
+  },
+  "ds_kind_invoice_data": {
+    "en": "Invoice data",
+    "tr": "Fatura verisi",
+    "ru": "Данные инвойса"
+  },
+  "ds_kind_commercial_invoice": {
+    "en": "Commercial invoice",
+    "tr": "Ticari fatura",
+    "ru": "Коммерческий инвойс"
+  },
+  "ds_kind_packing_list": {
+    "en": "Packing list",
+    "tr": "Çeki listesi",
+    "ru": "Упаковочный лист"
+  },
+  "ds_kind_unreadable": {
+    "en": "not readable",
+    "tr": "okunamadı",
+    "ru": "не читается"
+  },
+  "ds_next_terms": {
+    "en": "Agree the payment terms (pay terms).",
+    "tr": "Ödeme koşullarını kaydedin (pay terms).",
+    "ru": "Согласуйте условия оплаты (pay terms)."
+  },
+  "ds_next_lc_check": {
+    "en": "Check the documents against the letter of credit (lc check).",
+    "tr": "Belgeleri akreditife karşı kontrol edin (lc check).",
+    "ru": "Сверьте документы с аккредитивом (lc check)."
+  },
+  "ds_next_status": {
+    "en": "Record a status entry (shipment log add).",
+    "tr": "Bir durum kaydı girin (shipment log add).",
+    "ru": "Внесите запись о статусе (shipment log add)."
+  },
+  "ds_next_warnings": {
+    "en": "Look at the open warnings.",
+    "tr": "Açık uyarılara bakın.",
+    "ru": "Посмотрите открытые предупреждения."
+  },
+  "or_title": {
+    "en": "RULES-OF-ORIGIN CHECK (INTERNAL)",
+    "tr": "MENŞE KURALI KONTROLÜ (İÇ KULLANIM)",
+    "ru": "ПРОВЕРКА ПРАВИЛА ПРОИСХОЖДЕНИЯ (ВНУТРЕННЯЯ)"
+  },
+  "or_f_line": {
+    "en": "Line",
+    "tr": "Kalem",
+    "ru": "Позиция"
+  },
+  "or_f_sku": {
+    "en": "SKU",
+    "tr": "SKU",
+    "ru": "SKU"
+  },
+  "or_f_hs": {
+    "en": "Product HS code",
+    "tr": "Ürün GTİP kodu",
+    "ru": "Код ТН ВЭД товара"
+  },
+  "or_f_agreement": {
+    "en": "Agreement",
+    "tr": "Anlaşma",
+    "ru": "Соглашение"
+  },
+  "or_f_basis": {
+    "en": "Price basis",
+    "tr": "Fiyat bazı",
+    "ru": "База цены"
+  },
+  "or_f_price": {
+    "en": "Price",
+    "tr": "Fiyat",
+    "ru": "Цена"
+  },
+  "or_f_verdict": {
+    "en": "Result",
+    "tr": "Sonuç",
+    "ru": "Результат"
+  },
+  "or_f_nom": {
+    "en": "NOM, percent of the price",
+    "tr": "NOM, fiyata oranı (%)",
+    "ru": "NOM, процент от цены"
+  },
+  "or_f_duty": {
+    "en": "Duty saved if the rule is met",
+    "tr": "Kural karşılanırsa tasarruf edilen gümrük vergisi",
+    "ru": "Экономия пошлины, если правило выполнено"
+  },
+  "or_f_proof": {
+    "en": "Proof the agreement names",
+    "tr": "Anlaşmanın istediği belge",
+    "ru": "Документ, указанный в соглашении"
+  },
+  "or_f_status": {
+    "en": "Rule status",
+    "tr": "Kural durumu",
+    "ru": "Статус правила"
+  },
+  "or_f_reason": {
+    "en": "Why",
+    "tr": "Neden",
+    "ru": "Причина"
+  },
+  "or_status_to_confirm": {
+    "en": "to be confirmed in the pack",
+    "tr": "pakette teyit edilecek",
+    "ru": "требует подтверждения в пакете"
+  },
+  "or_not_run": {
+    "en": "not known",
+    "tr": "bilinmiyor",
+    "ru": "не известно"
+  },
+  "or_t_atoms": {
+    "en": "Parts of the rule",
+    "tr": "Kuralın bölümleri",
+    "ru": "Части правила"
+  },
+  "or_t_materials": {
+    "en": "Materials (your record)",
+    "tr": "Girdiler (sizin kaydınız)",
+    "ru": "Материалы (ваша запись)"
+  },
+  "or_c_atom": {
+    "en": "Rule part",
+    "tr": "Kural bölümü",
+    "ru": "Часть правила"
+  },
+  "or_c_result": {
+    "en": "Result",
+    "tr": "Sonuç",
+    "ru": "Результат"
+  },
+  "or_c_workings": {
+    "en": "Workings",
+    "tr": "Hesap",
+    "ru": "Расчёт"
+  },
+  "or_c_name": {
+    "en": "Material",
+    "tr": "Girdi",
+    "ru": "Материал"
+  },
+  "or_c_hs": {
+    "en": "HS code",
+    "tr": "GTİP kodu",
+    "ru": "Код ТН ВЭД"
+  },
+  "or_c_value": {
+    "en": "Value per unit",
+    "tr": "Birim değeri",
+    "ru": "Стоимость на единицу"
+  },
+  "or_c_origin": {
+    "en": "origin as you recorded it",
+    "tr": "kaydettiğiniz şekliyle menşe",
+    "ru": "происхождение, как вы записали"
+  },
+  "or_a_cc": {
+    "en": "Change of chapter",
+    "tr": "Fasıl değişimi",
+    "ru": "Смена главы"
+  },
+  "or_a_cth": {
+    "en": "Change of heading",
+    "tr": "Pozisyon değişimi",
+    "ru": "Смена товарной позиции"
+  },
+  "or_a_ctsh": {
+    "en": "Change of subheading",
+    "tr": "Alt pozisyon değişimi",
+    "ru": "Смена субпозиции"
+  },
+  "or_a_max_nom_percent": {
+    "en": "Most NOM, percent",
+    "tr": "En çok NOM (%)",
+    "ru": "Максимум NOM, %"
+  },
+  "or_a_min_rvc_percent": {
+    "en": "Least regional value, percent",
+    "tr": "En az bölgesel değer (%)",
+    "ru": "Минимум региональной стоимости, %"
+  },
+  "or_a_wholly_obtained": {
+    "en": "Wholly obtained",
+    "tr": "Tamamen elde edilmiş",
+    "ru": "Полностью получен"
+  },
+  "or_a_manual": {
+    "en": "Rule to read in the agreement",
+    "tr": "Anlaşmadan okunacak kural",
+    "ru": "Правило для чтения в соглашении"
+  },
+  "or_r_met": {
+    "en": "met",
+    "tr": "karşılandı",
+    "ru": "выполнено"
+  },
+  "or_r_not_met": {
+    "en": "not met",
+    "tr": "karşılanmadı",
+    "ru": "не выполнено"
+  },
+  "or_r_cannot_tell": {
+    "en": "cannot tell",
+    "tr": "belirlenemiyor",
+    "ru": "определить нельзя"
+  },
+  "or_v_met": {
+    "en": "meets the rule on the data given",
+    "tr": "verilen verilere göre kuralı karşılıyor",
+    "ru": "по приведённым данным соответствует правилу"
+  },
+  "or_v_not_met": {
+    "en": "does not meet the rule on the data given",
+    "tr": "verilen verilere göre kuralı karşılamıyor",
+    "ru": "по приведённым данным не соответствует правилу"
+  },
+  "or_v_cannot_tell": {
+    "en": "cannot tell",
+    "tr": "belirlenemiyor",
+    "ru": "определить нельзя"
+  },
+  "or_note_scope": {
+    "en": "Caravan does not decide origin. This compares the rule as the pack records it with the data you gave; the customs authority decides.",
+    "tr": "Caravan menşeye karar vermez. Bu kontrol, paketteki kuralı sizin verdiğiniz verilerle karşılaştırır; kararı gümrük idaresi verir.",
+    "ru": "Caravan не определяет происхождение. Здесь правило из пакета сравнивается с вашими данными; решение принимает таможня."
+  },
+  "or_note_nc": {
+    "en": "Not checked: supplier declarations, cumulation, and the tolerance (kept as text only).",
+    "tr": "Kontrol edilmedi: tedarikçi beyanları, kümülasyon ve tolerans (yalnızca metin olarak tutulur).",
+    "ru": "Не проверялось: декларации поставщиков, кумуляция и допуск (хранится только как текст)."
+  },
+  "or_note_cum": {
+    "en": "Cumulation as recorded:",
+    "tr": "Kayıtlı kümülasyon:",
+    "ru": "Кумуляция по записи:"
+  },
+  "or_note_tol": {
+    "en": "Tolerance as recorded:",
+    "tr": "Kayıtlı tolerans:",
+    "ru": "Допуск по записи:"
+  },
+  "rq_v_recorded": {
+      "en": "requirements as the {cc} pack records them; check them yourself",
+      "tr": "gereklilikler {cc} paketinin kaydettiği gibidir; kendiniz kontrol edin",
+      "ru": "требования так, как их записывает пакет {cc}; проверьте их сами"
+  },
+  "rq_v_partly": {
+      "en": "requirements recorded for some lines only; for the others nothing is recorded in the {cc} pack; check your rules",
+      "tr": "gereklilikler yalnızca bazı satırlar için kayıtlı; diğerleri için {cc} paketinde kayıt yok; kurallarınızı kontrol edin",
+      "ru": "требования записаны только для части строк; для остальных в пакете {cc} ничего не записано; проверьте свои правила"
+  },
+  "rq_v_nothing": {
+      "en": "nothing recorded in the {cc} pack; check your rules",
+      "tr": "{cc} paketinde kayıt yok; kurallarınızı kontrol edin",
+      "ru": "в пакете {cc} ничего не записано; проверьте свои правила"
+  },
+  "rq_v_no_pack": {
+      "en": "no {cc} pack installed; nothing recorded; check your rules",
+      "tr": "{cc} paketi kurulu değil; kayıt yok; kurallarınızı kontrol edin",
+      "ru": "пакет {cc} не установлен; ничего не записано; проверьте свои правила"
+  },
+  "rq_note_to_confirm": {
+      "en": "some rows are still to be confirmed",
+      "tr": "bazı satırların doğrulanması hâlâ bekleniyor",
+      "ru": "часть строк ещё нужно подтвердить"
+  },
+  "rq_note_stale": {
+      "en": "some rows are older than 12 months: check them again",
+      "tr": "bazı satırlar 12 aydan eski: yeniden kontrol edin",
+      "ru": "часть строк старше 12 месяцев: проверьте их снова"
+  },
+  "rq_v_not_run": {
+      "en": "not run: {why}",
+      "tr": "çalıştırılmadı: {why}",
+      "ru": "не выполнено: {why}"
+  },
+  "rq_why_no_lines": {
+      "en": "the shipment has no lines",
+      "tr": "sevkiyatta satır yok",
+      "ru": "в отгрузке нет строк"
+  },
+  "rq_why_no_destination": {
+      "en": "the shipment has no destination country",
+      "tr": "sevkiyatta varış ülkesi yok",
+      "ru": "в отгрузке не указана страна назначения"
+  },
+  "rq_why_no_hs": {
+      "en": "no HS code on line {lines}",
+      "tr": "{lines}. satırda GTİP kodu yok",
+      "ru": "нет кода ТН ВЭД у строки {lines}"
+  },
+  "rq_note_no_hs": {
+      "en": "no HS code on line {lines}: not looked up",
+      "tr": "{lines}. satırda GTİP kodu yok: aranmadı",
+      "ru": "нет кода ТН ВЭД у строки {lines}: не искали"
+  },
+  "ct_not_screened": {
+      "en": "not screened: no control list imported",
+      "tr": "taranmadı: içe aktarılmış kontrol listesi yok",
+      "ru": "не проверено: список контроля не импортирован"
+  },
+  "ct_no_lines": {
+      "en": "not screened: the shipment has no lines",
+      "tr": "taranmadı: sevkiyatta satır yok",
+      "ru": "не проверено: в отгрузке нет строк"
+  },
+  "ct_possible": {
+      "en": "possible hit: {list} {entry}, check with {authority}",
+      "tr": "olası eşleşme: {list} {entry}; {authority} ile kontrol edin",
+      "ru": "возможное совпадение: {list} {entry}; проверьте в {authority}"
+  },
+  "ct_generic_authority": {
+      "en": "your export-control authority",
+      "tr": "ihracat kontrol makamınız",
+      "ru": "вашем органе экспортного контроля"
+  },
+  "ct_more": {
+      "en": "(+{n} more)",
+      "tr": "(+{n} daha)",
+      "ru": "(ещё {n})"
+  },
+  "ct_no_hit": {
+      "en": "no hit in {lists}",
+      "tr": "eşleşme yok: {lists}",
+      "ru": "совпадений нет в: {lists}"
+  },
+  "ct_imported": {
+      "en": "{name} imported {on}",
+      "tr": "{name} ({on} tarihinde içe aktarıldı)",
+      "ru": "{name}, импортирован {on}"
+  },
+  "ct_not_checked": {
+      "en": "not checked: items absent from the imported lists, other control regimes, end use and end user, sanctions, and lines with no HS code or description",
+      "tr": "kontrol edilmedi: içe aktarılan listelerde olmayan kalemler, diğer kontrol rejimleri, nihai kullanım ve kullanıcı, yaptırımlar, GTİP kodu veya tanımı olmayan satırlar",
+      "ru": "не проверено: позиции вне импортированных списков, другие режимы контроля, конечное использование и конечный пользователь, санкции, строки без кода ТН ВЭД или описания"
+  },
+  "ct_old_note": {
+      "en": "a list is more than 90 days old",
+      "tr": "bir liste 90 günden eski",
+      "ru": "один из списков старше 90 дней"
+  },
+  "ct_no_list_chpl": {
+      "en": "no control list imported",
+      "tr": "içe aktarılmış kontrol listesi yok",
+      "ru": "список контроля не импортирован"
+  },
+  "ct_partly": {
+      "en": "partly screened",
+      "tr": "kısmen tarandı",
+      "ru": "проверено частично"
+  },
+  "ct_unscreened": {
+      "en": "not screened: {lines}",
+      "tr": "taranmadı: {lines}",
+      "ru": "не проверено: {lines}"
+  },
+  "ct_cause_no_hs": {
+      "en": "line {n} has no HS code",
+      "tr": "{n}. satırda GTİP kodu yok",
+      "ru": "в строке {n} нет кода ТН ВЭД"
+  },
+  "ct_cause_bad_hs": {
+      "en": "line {n} has an HS code that is not well formed",
+      "tr": "{n}. satırın GTİP kodu geçerli biçimde değil",
+      "ru": "в строке {n} код ТН ВЭД записан неверно"
+  },
+  "ct_cause_no_description": {
+      "en": "line {n} has no description",
+      "tr": "{n}. satırda tanım yok",
+      "ru": "в строке {n} нет описания"
+  },
+  "vr_title": {
+    "en": "VAT refund data sheet",
+    "tr": "KDV iade veri sayfası",
+    "ru": "Лист данных для возмещения НДС"
+  },
+  "vr_period": {
+    "en": "Period",
+    "tr": "Dönem",
+    "ru": "Период"
+  },
+  "vr_exports_total": {
+    "en": "Export value in the home currency",
+    "tr": "Ana para biriminde ihracat bedeli",
+    "ru": "Стоимость экспорта в основной валюте"
+  },
+  "vr_input_vat": {
+    "en": "input VAT recorded",
+    "tr": "kaydedilen girdi KDV'si",
+    "ru": "учтённый входящий НДС"
+  },
+  "vr_ceiling": {
+    "en": "ceiling by the pack's rule, for your accountant",
+    "tr": "paketin kuralına göre tavan, muhasebeciniz için",
+    "ru": "предел по правилу пакета, для вашего бухгалтера"
+  },
+  "vr_exports": {
+    "en": "Exports in the period",
+    "tr": "Dönemdeki ihracatlar",
+    "ru": "Экспорт за период"
+  },
+  "vr_purchases": {
+    "en": "Purchases linked to these exports",
+    "tr": "Bu ihracatlara bağlı alımlar",
+    "ru": "Закупки, связанные с этим экспортом"
+  },
+  "vr_checklist": {
+    "en": "Checklist of the origin pack",
+    "tr": "Çıkış paketinin kontrol listesi",
+    "ru": "Контрольный список пакета страны происхождения"
+  },
+  "vr_c_shipment": {
+    "en": "Shipment",
+    "tr": "Sevkiyat",
+    "ru": "Отгрузка"
+  },
+  "vr_c_invoice": {
+    "en": "Invoice",
+    "tr": "Fatura",
+    "ru": "Инвойс"
+  },
+  "vr_c_date": {
+    "en": "Date",
+    "tr": "Tarih",
+    "ru": "Дата"
+  },
+  "vr_c_currency": {
+    "en": "Currency",
+    "tr": "Para birimi",
+    "ru": "Валюта"
+  },
+  "vr_c_amount": {
+    "en": "Amount",
+    "tr": "Tutar",
+    "ru": "Сумма"
+  },
+  "vr_c_home_amount": {
+    "en": "In home currency",
+    "tr": "Ana para biriminde",
+    "ru": "В основной валюте"
+  },
+  "vr_c_rate": {
+    "en": "Rate",
+    "tr": "Kur",
+    "ru": "Курс"
+  },
+  "vr_c_closing_day": {
+    "en": "Declaration closed",
+    "tr": "Beyanname kapanışı",
+    "ru": "Закрытие декларации"
+  },
+  "vr_c_id": {
+    "en": "Entry",
+    "tr": "Kayıt",
+    "ru": "Запись"
+  },
+  "vr_c_supplier": {
+    "en": "Supplier",
+    "tr": "Tedarikçi",
+    "ru": "Поставщик"
+  },
+  "vr_c_number": {
+    "en": "Invoice number",
+    "tr": "Fatura no",
+    "ru": "Номер инвойса"
+  },
+  "vr_c_net": {
+    "en": "Net",
+    "tr": "Net",
+    "ru": "Нетто"
+  },
+  "vr_c_vat_rate": {
+    "en": "VAT rate %",
+    "tr": "KDV oranı %",
+    "ru": "Ставка НДС %"
+  },
+  "vr_c_vat": {
+    "en": "VAT",
+    "tr": "KDV",
+    "ru": "НДС"
+  },
+  "vr_c_key": {
+    "en": "Item",
+    "tr": "Kalem",
+    "ru": "Пункт"
+  },
+  "vr_c_item": {
+    "en": "What it is",
+    "tr": "Açıklama",
+    "ru": "Описание"
+  },
+  "vr_c_status": {
+    "en": "Marked",
+    "tr": "İşaret",
+    "ru": "Отметка"
+  },
+  "vr_s_present": {
+    "en": "present",
+    "tr": "mevcut",
+    "ru": "есть"
+  },
+  "vr_s_missing": {
+    "en": "missing",
+    "tr": "eksik",
+    "ru": "отсутствует"
+  },
+  "vr_s_not_applicable": {
+    "en": "not applicable",
+    "tr": "geçerli değil",
+    "ru": "не применимо"
+  },
+  "vr_s_not_marked": {
+    "en": "not marked",
+    "tr": "işaretlenmedi",
+    "ru": "не отмечено"
+  },
+  "vr_not_converted": {
+    "en": "not converted",
+    "tr": "çevrilmedi",
+    "ru": "не пересчитано"
+  },
+  "vr_nothing_recorded": {
+    "en": "nothing recorded in the {cc} pack; check your rules",
+    "tr": "{cc} paketinde kayıt yok; kurallarınızı kontrol edin",
+    "ru": "в пакете {cc} ничего не записано; проверьте свои правила"
+  },
+  "vr_no_pack": {
+    "en": "no {cc} pack installed; nothing recorded; check your rules",
+    "tr": "{cc} paketi kurulu değil; kayıt yok; kurallarınızı kontrol edin",
+    "ru": "пакет {cc} не установлен; ничего не записано; проверьте свои правила"
+  },
+  "vr_generic": {
+    "en": "no pack installed; nothing recorded; check your rules",
+    "tr": "paket kurulu değil; kayıt yok; kurallarınızı kontrol edin",
+    "ru": "пакет не установлен; ничего не записано; проверьте свои правила"
+  },
+  "vr_not_checked": {
+    "en": "Not checked by Caravan:",
+    "tr": "Caravan'ın kontrol etmedikleri:",
+    "ru": "Caravan не проверял:"
+  },
+  "vr_nc_conditions": {
+    "en": "whether the conditions in your tax rules are met",
+    "tr": "vergi kurallarınızdaki koşulların sağlanıp sağlanmadığı",
+    "ru": "выполнены ли условия ваших налоговых правил"
+  },
+  "vr_nc_deadline": {
+    "en": "whether the period or deadline is still open",
+    "tr": "sürenin veya son tarihin hâlâ açık olup olmadığı",
+    "ru": "не истёк ли срок"
+  },
+  "vr_nc_invoices": {
+    "en": "the purchase invoices themselves, their form and the supplier's status",
+    "tr": "alım faturalarının kendisi, biçimi ve tedarikçinin durumu",
+    "ru": "сами закупочные инвойсы, их форма и статус поставщика"
+  },
+  "vr_nc_amounts": {
+    "en": "the amounts against your declarations and books",
+    "tr": "tutarların beyannameleriniz ve defterlerinizle uyumu",
+    "ru": "суммы в сравнении с вашими декларациями и учётом"
+  },
+  "vr_nc_scope": {
+    "en": "which purchases the rules allow to be counted",
+    "tr": "hangi alımların sayılabileceği",
+    "ru": "какие закупки правила разрешают учитывать"
+  },
+  "vr_files_nothing": {
+    "en": "Caravan files nothing and claims nothing: this sheet is data for your accountant.",
+    "tr": "Caravan hiçbir şey vermez ve talep etmez: bu sayfa muhasebeciniz için veridir.",
+    "ru": "Caravan ничего не подаёт и не требует: этот лист — данные для вашего бухгалтера."
+  },
+  "vr_ceiling_basis_name": {
+    "en": "How the ceiling was worked",
+    "tr": "Tavan nasıl hesaplandı",
+    "ru": "Как рассчитан предел"
+  },
+  "vr_ceiling_basis": {
+    "en": "{percent} % of the export value {orig} = {base} converted at {rates}; ceiling {ceiling}",
+    "tr": "İhracat bedelinin %{percent}'i: {orig} = {base}, kur {rates}; tavan {ceiling}",
+    "ru": "{percent} % стоимости экспорта {orig} = {base} по курсу {rates}; предел {ceiling}"
+  },
+  "vr_ceiling_no_base": {
+    "en": "the export value is not converted, so no ceiling is worked",
+    "tr": "ihracat bedeli çevrilmediği için tavan hesaplanmadı",
+    "ru": "стоимость экспорта не пересчитана, поэтому предел не рассчитан"
+  },
+  "cm_title": {
+    "en": "Commitment tracker (counting only)",
+    "tr": "Taahhüt takibi (yalnızca sayım)",
+    "ru": "Учёт обязательства (только подсчёт)"
+  },
+  "cm_id": {
+    "en": "Commitment",
+    "tr": "Taahhüt",
+    "ru": "Обязательство"
+  },
+  "cm_scheme": {
+    "en": "Scheme",
+    "tr": "Rejim / teşvik",
+    "ru": "Режим"
+  },
+  "cm_authorisation": {
+    "en": "Authorisation",
+    "tr": "İzin belgesi",
+    "ru": "Разрешение"
+  },
+  "cm_issued": {
+    "en": "Issued",
+    "tr": "Düzenleme tarihi",
+    "ru": "Выдано"
+  },
+  "cm_deadline": {
+    "en": "Deadline",
+    "tr": "Son tarih",
+    "ru": "Срок"
+  },
+  "cm_days_left": {
+    "en": "Days to the deadline",
+    "tr": "Son tarihe kalan gün",
+    "ru": "Дней до срока"
+  },
+  "cm_progress": {
+    "en": "Counted so far",
+    "tr": "Şimdiye kadar sayılan",
+    "ru": "Учтено на сегодня"
+  },
+  "cm_left": {
+    "en": "Left to count",
+    "tr": "Sayılacak kalan",
+    "ru": "Осталось учесть"
+  },
+  "cm_inputs": {
+    "en": "Inputs recorded",
+    "tr": "Kaydedilen girdiler",
+    "ru": "Учтённые ввозимые материалы"
+  },
+  "cm_t_exports": {
+    "en": "Linked exports",
+    "tr": "Bağlanan ihracatlar",
+    "ru": "Связанный экспорт"
+  },
+  "cm_t_imports": {
+    "en": "Inputs imported",
+    "tr": "İthal edilen girdiler",
+    "ru": "Ввезённые материалы"
+  },
+  "cm_t_quantities": {
+    "en": "Quantities by product",
+    "tr": "Ürün bazında miktarlar",
+    "ru": "Количества по товарам"
+  },
+  "cm_c_invoice": {
+    "en": "Invoice",
+    "tr": "Fatura",
+    "ru": "Инвойс"
+  },
+  "cm_c_shipment": {
+    "en": "Shipment",
+    "tr": "Sevkiyat",
+    "ru": "Отгрузка"
+  },
+  "cm_c_date": {
+    "en": "Date",
+    "tr": "Tarih",
+    "ru": "Дата"
+  },
+  "cm_c_amount": {
+    "en": "Amount",
+    "tr": "Tutar",
+    "ru": "Сумма"
+  },
+  "cm_c_counted": {
+    "en": "Counted",
+    "tr": "Sayılan",
+    "ru": "Учтено"
+  },
+  "cm_c_reference": {
+    "en": "Reference",
+    "tr": "Referans",
+    "ru": "Ссылка"
+  },
+  "cm_c_product": {
+    "en": "Product",
+    "tr": "Ürün",
+    "ru": "Товар"
+  },
+  "cm_c_committed": {
+    "en": "Committed",
+    "tr": "Taahhüt edilen",
+    "ru": "Обязательство"
+  },
+  "cm_c_done": {
+    "en": "Counted",
+    "tr": "Sayılan",
+    "ru": "Учтено"
+  },
+  "cm_c_left": {
+    "en": "Left",
+    "tr": "Kalan",
+    "ru": "Осталось"
+  },
+  "cm_c_percent": {
+    "en": "Percent",
+    "tr": "Yüzde",
+    "ru": "Процент"
+  },
+  "cm_not_converted": {
+    "en": "not converted",
+    "tr": "çevrilmedi",
+    "ru": "не конвертировано"
+  },
+  "cm_progress_text": {
+    "en": "{percent} % of the committed value counted from the exports you linked ({done} of {value})",
+    "tr": "Bağladığınız ihracatlardan taahhüt edilen değerin % {percent} kadarı sayıldı ({value} içinde {done})",
+    "ru": "Из связанного экспорта учтено {percent} % обязательства ({done} из {value})"
+  },
+  "cm_left_text": {
+    "en": "left to count: {left}",
+    "tr": "sayılacak kalan: {left}",
+    "ru": "осталось учесть: {left}"
+  },
+  "cm_days_text": {
+    "en": "{days} days to the deadline {deadline}",
+    "tr": "{deadline} son tarihine {days} gün var",
+    "ru": "до срока {deadline} осталось дней: {days}"
+  },
+  "cm_days_passed": {
+    "en": "the deadline {deadline} passed {days} days ago",
+    "tr": "{deadline} son tarihi {days} gün önce geçti",
+    "ru": "срок {deadline} прошёл {days} дн. назад"
+  },
+  "cm_inputs_allowed": {
+    "en": "inputs recorded: {used} of {allowed} the authorisation allows",
+    "tr": "kaydedilen girdiler: izin belgesinin izin verdiği {allowed} içinde {used}",
+    "ru": "учтено материалов: {used} из разрешённых {allowed}"
+  },
+  "cm_inputs_used": {
+    "en": "inputs recorded: {used}",
+    "tr": "kaydedilen girdiler: {used}",
+    "ru": "учтено материалов: {used}"
+  },
+  "cm_nothing_recorded": {
+    "en": "nothing recorded in the {cc} pack; check your rules",
+    "tr": "{cc} paketinde kayıt yok; kurallarınızı kontrol edin",
+    "ru": "в пакете {cc} ничего не записано; проверьте свои правила"
+  },
+  "cm_nothing_generic": {
+    "en": "no pack installed; nothing recorded; check your rules",
+    "tr": "paket kurulu değil; kayıt yok; kurallarınızı kontrol edin",
+    "ru": "пакет не установлен; ничего не записано; проверьте свои правила"
+  },
+  "cm_no_pack": {
+    "en": "no {cc} pack installed; nothing recorded; check your rules",
+    "tr": "{cc} paketi kurulu değil; kayıt yok; kurallarınızı kontrol edin",
+    "ru": "пакет {cc} не установлен; ничего не записано; проверьте свои правила"
+  },
+  "cm_not_checked": {
+    "en": "Not checked:",
+    "tr": "Kontrol edilmedi:",
+    "ru": "Не проверено:"
+  },
+  "cm_nc_terms": {
+    "en": "the authorisation's own terms and conditions",
+    "tr": "izin belgesinin kendi şartları",
+    "ru": "собственные условия разрешения"
+  },
+  "cm_nc_closing": {
+    "en": "the closing documents and the time allowed to file them",
+    "tr": "kapanış belgeleri ve verilme süresi",
+    "ru": "закрывающие документы и срок их подачи"
+  },
+  "cm_nc_extensions": {
+    "en": "extensions and amendments of the authorisation",
+    "tr": "izin belgesinin uzatma ve değişiklikleri",
+    "ru": "продления и изменения разрешения"
+  },
+  "cm_nc_basis": {
+    "en": "how the authority counts exports and inputs (only the invoices and imports you linked are counted)",
+    "tr": "makamın ihracat ve girdileri nasıl saydığı (yalnızca bağladığınız faturalar ve ithalatlar sayılır)",
+    "ru": "как орган учитывает экспорт и материалы (считаются только связанные вами инвойсы и ввоз)"
+  },
+  "cm_nc_goods": {
+    "en": "that the exported goods and the imported inputs are the ones the authorisation names",
+    "tr": "ihraç edilen ürünler ve ithal girdilerin izin belgesinde adı geçenler olduğu",
+    "ru": "что вывезенные товары и ввезённые материалы названы в разрешении"
+  },
+  "cm_files_nothing": {
+    "en": "Caravan only counts what you linked. It files nothing, and it states no finding on the commitment.",
+    "tr": "Caravan yalnızca bağladığınızı sayar. Hiçbir şey vermez ve taahhüt hakkında hüküm bildirmez.",
+    "ru": "Caravan только считает связанное вами. Он ничего не подаёт и не делает выводов об обязательстве."
+  }
+}

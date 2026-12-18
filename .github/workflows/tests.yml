@@ -1,0 +1,31 @@
+# Engine tests and the release check, on every push and pull request.
+# No secrets: the tests are offline and need no key or token.
+# The clean-data scan (tools/clean_scan.py) runs only locally, before each commit, because its deny-list is
+# private and is never put in the repo or in a GitHub secret.
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        # Ubuntu pinned to 24.04: ubuntu-latest is now 26.04, which has no Python 3.9 builds.
+        os: [windows-latest, ubuntu-24.04]
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Engine tests
+        run: python -m unittest discover -s tests -t . -v
+      - name: Release check
+        run: python tools/check_release.py

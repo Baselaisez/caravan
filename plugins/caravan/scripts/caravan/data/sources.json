@@ -1,0 +1,91 @@
+{
+  "tcmb": {
+    "url": "https://www.tcmb.gov.tr/kurlar/today.xml",
+    "base": "TRY",
+    "ext": "xml",
+    "credit": "Central Bank of the Republic of Türkiye (TCMB)"
+  },
+  "cbu": {
+    "url": "https://cbu.uz/ru/arkhiv-kursov-valyut/json/",
+    "base": "UZS",
+    "ext": "json",
+    "credit": "Central Bank of the Republic of Uzbekistan"
+  },
+  "ecb": {
+    "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+    "base": "EUR",
+    "ext": "xml",
+    "credit": "Euro foreign exchange reference rates, European Central Bank"
+  },
+  "file": {
+    "ext": "csv",
+    "credit": "Rates imported from a file"
+  },
+  "comtrade_preview": {
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode={reporter}&partnerCode={partner}&cmdCode={cmd}&period={period}&flowCode={flow}&partner2Code=0&motCode=0&customsCode=C00",
+    "max_bytes": 5242880,
+    "redirect_hosts": [],
+    "format": "json",
+    "credit": "Source: UN Comtrade"
+  },
+  "comtrade_keyed": {
+    "url": "https://comtradeapi.un.org/data/v1/get/C/A/HS?reporterCode={reporter}&partnerCode={partner}&cmdCode={cmd}&period={period}&flowCode={flow}&partner2Code=0&motCode=0&customsCode=C00",
+    "max_bytes": 52428800,
+    "redirect_hosts": [],
+    "format": "json",
+    "credit": "Source: UN Comtrade",
+    "key_header": "Ocp-Apim-Subscription-Key"
+  },
+  "wits": {
+    "url": "https://wits.worldbank.org/API/V1/SDMX/V21/datasource/TRN/reporter/{reporter}/partner/{partner}/product/{product}/year/{year}/datatype/reported?format=JSON",
+    "max_bytes": 20971520,
+    "redirect_hosts": [],
+    "format": "json",
+    "credit": "World Bank WITS, UNCTAD TRAINS tariff data"
+  },
+  "gleif": {
+    "url": "https://api.gleif.org/api/v1/lei-records?filter[fulltext]={name}&filter[entity.legalAddress.country]={country}&page[size]=10",
+    "max_bytes": 5242880,
+    "redirect_hosts": [],
+    "format": "json",
+    "credit": "Legal Entity Identifier data, GLEIF (CC0 1.0)"
+  },
+  "un": {
+    "url": "https://scsanctions.un.org/resources/xml/en/consolidated.xml",
+    "max_bytes": 104857600,
+    "redirect_hosts": [],
+    "format": "xml",
+    "credit": "United Nations Security Council Consolidated List"
+  },
+  "ofac_sdn": {
+    "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/SDN_XML.ZIP",
+    "max_bytes": 104857600,
+    "redirect_hosts": [],
+    "format": "zip",
+    "credit": "US Treasury OFAC, Specially Designated Nationals (SDN) list"
+  },
+  "ofac_cons": {
+    "url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/CONSOLIDATED.ZIP",
+    "max_bytes": 104857600,
+    "redirect_hosts": [],
+    "format": "zip",
+    "credit": "US Treasury OFAC, Consolidated (non-SDN) sanctions list"
+  },
+  "eu": {
+    "url": "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token={token}",
+    "max_bytes": 104857600,
+    "redirect_hosts": [],
+    "format": "xml",
+    "credit": "European Union consolidated financial sanctions list (FSF)",
+    "secret_params": [
+      "token"
+    ]
+  },
+  "uk": {
+    "url": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.xml",
+    "max_bytes": 104857600,
+    "redirect_hosts": [],
+    "format": "xml",
+    "credit": "UK Sanctions List, FCDO. Contains public sector information licensed under the Open Government Licence v3.0"
+  }
+}

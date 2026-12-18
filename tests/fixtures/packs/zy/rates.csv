@@ -1,0 +1,3 @@
+tax,code,regime,valid_from,valid_to,ad_valorem_percent,min_per_kg,min_currency,proof_of_origin,source,checked_on,note
+duty,6302,standard,2026-01-01,,12,,,,Test source F,2026-11-01,
+duty,6302,ZZ-FTA,2026-01-01,,0,,,origin declaration (test),Test source F,2026-11-01,

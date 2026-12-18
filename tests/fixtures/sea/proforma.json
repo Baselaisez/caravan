@@ -1,0 +1,61 @@
+{
+ "buyer": {
+  "name": "Marea Import Lda",
+  "address_lines": [
+   "Rua das Gaivotas 12",
+   "Porto Verdeluz"
+  ],
+  "country": "PT",
+  "tax_id": null
+ },
+ "currency": "USD",
+ "incoterm": "CIF",
+ "named_place": "Porto Verdeluz",
+ "mode": "sea",
+ "place_is_inland": false,
+ "lines": [
+  {
+   "no": 1,
+   "sku": "CT-90",
+   "description": "Cotton bath towel, 90x150",
+   "hs_code": "630260",
+   "qty": "2000",
+   "unit": "pcs",
+   "unit_price": "4.20",
+   "boxes": 40,
+   "pcs_per_box": 50,
+   "net_kg": "1100",
+   "gross_kg": "1180",
+   "origin": "TR",
+   "package_kind": "cartons"
+  },
+  {
+   "no": 2,
+   "sku": "KT-45",
+   "description": "Kitchen cloth, cotton",
+   "hs_code": "630260",
+   "qty": "3000",
+   "unit": "pcs",
+   "unit_price": "0.90",
+   "boxes": 20,
+   "pcs_per_box": 150,
+   "net_kg": "450",
+   "gross_kg": "500",
+   "origin": "TR",
+   "package_kind": "cartons"
+  }
+ ],
+ "freight": "600.00",
+ "insurance": "40.00",
+ "payment_terms": "100 % against documents",
+ "validity_days": 30,
+ "langs": [
+  "en"
+ ],
+ "issue_date": "2026-12-05",
+ "notes": [],
+ "kind": "proforma",
+ "doc_id": "sea-proforma",
+ "legal_invoice": null,
+ "ref": null
+}

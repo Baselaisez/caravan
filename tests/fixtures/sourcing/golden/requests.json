@@ -1,0 +1,39 @@
+[
+ {
+  "supplier": "sup-a",
+  "lines": [
+   1,
+   2
+  ]
+ },
+ {
+  "supplier": "sup-b",
+  "lines": [
+   1
+  ]
+ },
+ {
+  "supplier": "sup-c",
+  "lines": [
+   1
+  ]
+ },
+ {
+  "supplier": "sup-d",
+  "lines": [
+   2
+  ]
+ },
+ {
+  "supplier": "sup-e",
+  "lines": [
+   3
+  ]
+ },
+ {
+  "supplier": "sup-f",
+  "lines": [
+   3
+  ]
+ }
+]

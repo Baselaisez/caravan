@@ -1,0 +1,14 @@
+{
+  "parties": ["ZZ", "ZY"],
+  "proof": {"en": "Origin declaration on the invoice (test fixture)"},
+  "cumulation": {"en": "Bilateral only (test fixture)"},
+  "tolerance": {"en": "10 % of the ex-works price (test fixture)"},
+  "rules": [
+    {"hs": "6302", "rule": {"any": [{"cth": true}, {"max_nom_percent": "40", "of": "exw"}]}},
+    {"hs": "5205", "rule": {"wholly_obtained": true}},
+    {"hs": "6301", "rule": {"all": [{"ctsh": true}, {"min_rvc_percent": "35", "of": "fob"}]}},
+    {"hs": "9503", "rule": {"manual": true}, "status": "to_confirm"}
+  ],
+  "source": "Test source F",
+  "checked_on": "2026-11-01"
+}

@@ -1,0 +1,34 @@
+{
+  "doc_id": "demo-pilot",
+  "currency": "USD",
+  "origin": "TR",
+  "destination": "UZ",
+  "shipment_date": "2026-12-15",
+  "mode": "road",
+  "allocate_by": "weight",
+  "regime": "standard",
+  "lines": [
+    {
+      "sku": "BL-200220",
+      "description": "Bed linen set, cotton, 200×220",
+      "hs_code": "630221",
+      "dest_code": null,
+      "qty": "100",
+      "unit": "pcs",
+      "exw_unit_price": "11.90",
+      "net_kg": "160",
+      "gross_kg": "170",
+      "boxes": 10
+    }
+  ],
+  "costs": {
+    "export_clearance": "150.00",
+    "main_carriage": "300.00",
+    "insurance": "20.00",
+    "unloading_at_destination": "60.00",
+    "import_clearance": "200.00"
+  },
+  "extra_rates": [],
+  "rates_file": null,
+  "show_in": null
+}

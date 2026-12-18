@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sdnList xmlns="https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/XML">
+  <publshInformation>
+    <Publish_Date>12/09/2026</Publish_Date>
+    <Record_Count>3</Record_Count>
+  </publshInformation>
+  <sdnEntry>
+    <uid>800001</uid>
+    <firstName>Orvelan</firstName>
+    <lastName>Tamberkis</lastName>
+    <sdnType>Individual</sdnType>
+    <programList><program>TESTPROG</program><program>TESTPROG2</program></programList>
+    <akaList>
+      <aka><uid>810001</uid><type>a.k.a.</type><category>strong</category><firstName>Orv</firstName><lastName>Tamber</lastName></aka>
+      <aka><uid>810002</uid><type>a.k.a.</type><category>weak</category><lastName>Орвелан Тамберкис</lastName></aka>
+    </akaList>
+    <nationalityList><nationality><country>Testland</country><mainEntry>true</mainEntry></nationality></nationalityList>
+  </sdnEntry>
+  <sdnEntry>
+    <uid>800002</uid>
+    <lastName>Pellwick Harbour Logistics Ltd</lastName>
+    <sdnType>Entity</sdnType>
+    <programList><program>TESTPROG</program></programList>
+    <addressList><address><country>Exampleland</country></address></addressList>
+  </sdnEntry>
+  <sdnEntry>
+    <uid>800003</uid>
+    <lastName>MV Dornfield Star</lastName>
+    <sdnType>Vessel</sdnType>
+    <programList><program>TESTPROG2</program></programList>
+  </sdnEntry>
+</sdnList>

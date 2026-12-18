@@ -1,0 +1,86 @@
+{
+  "note": "Typical equipment sizes, in mm and kg. Your carrier's figures win: ask for the exact container or trailer.",
+  "checked": "2026-12-17",
+  "source_doc": "docs/research/2026-12-plan-4b-sources.md, section 6",
+  "equipment": [
+    {
+      "id": "20dv",
+      "name": "20' dry",
+      "road": false,
+      "inner_mm": [
+        5896,
+        2350,
+        2390
+      ],
+      "payload_kg": 28200,
+      "payload_status": "sourced",
+      "status": "sourced",
+      "second_source_status": "sourced",
+      "sources": [
+        "https://www.one-line.com/en/standard-page/dry-containers",
+        "https://www.maersk.com/~/media_sc9/maersk/local-information/files/africa/south-africa/important-information/container-type-and-sizes/dry-equipment-specifications-updated.pdf"
+      ],
+      "checked": "2026-12-17",
+      "note": "the smaller of two carriers' figures, so a plan never overstates room; nominal"
+    },
+    {
+      "id": "40dv",
+      "name": "40' dry",
+      "road": false,
+      "inner_mm": [
+        12032,
+        2350,
+        2390
+      ],
+      "payload_kg": 26840,
+      "payload_status": "sourced",
+      "status": "sourced",
+      "second_source_status": "sourced",
+      "sources": [
+        "https://www.one-line.com/en/standard-page/dry-containers",
+        "https://www.maersk.com/~/media_sc9/maersk/local-information/files/africa/south-africa/important-information/container-type-and-sizes/dry-equipment-specifications-updated.pdf"
+      ],
+      "checked": "2026-12-17",
+      "note": "the smaller of two carriers' figures, so a plan never overstates room; nominal"
+    },
+    {
+      "id": "40hc",
+      "name": "40' high cube",
+      "road": false,
+      "inner_mm": [
+        12032,
+        2350,
+        2695
+      ],
+      "payload_kg": 28620,
+      "payload_status": "sourced",
+      "status": "sourced",
+      "second_source_status": "sourced",
+      "sources": [
+        "https://www.one-line.com/en/standard-page/dry-containers",
+        "https://www.maersk.com/~/media_sc9/maersk/local-information/files/africa/south-africa/important-information/container-type-and-sizes/dry-equipment-specifications-updated.pdf"
+      ],
+      "checked": "2026-12-17",
+      "note": "the smaller of two carriers' figures, so a plan never overstates room; nominal"
+    },
+    {
+      "id": "trailer-13.6m",
+      "name": "13.6 m trailer",
+      "road": true,
+      "inner_mm": [
+        13600,
+        2450,
+        2650
+      ],
+      "payload_kg": null,
+      "payload_status": "to_confirm",
+      "status": "to_confirm",
+      "second_source_status": "to_confirm",
+      "sources": [
+        "https://www.poferrymasters.com/transportation-solutions/operating-equipment/euroliners"
+      ],
+      "checked": "2026-12-17",
+      "note": "One carrier page read (13.62 x 2.48 m inside, 2.65 m high at the front); a second source and the payload are [TO CONFIRM]. The 13,600 x 2,450 mm used here sits under what the page shows. A legal payload depends on the country and the axle set."
+    }
+  ]
+}

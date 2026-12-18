@@ -1,0 +1,10 @@
+{
+  "id": "sup-d",
+  "role": "supplier",
+  "name": "Hayali Masa Örtüsü San.",
+  "address_lines": [
+    "Deneme Sk. 1",
+    "Bursa"
+  ],
+  "country": "TR"
+}

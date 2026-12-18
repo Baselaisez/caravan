@@ -1,0 +1,23 @@
+{
+  "country": "ZY",
+  "name": "Zydland (test fixture, fictional)",
+  "roles": ["destination"],
+  "version": "test-1",
+  "currency": "USD",
+  "fx_source": "file",
+  "languages": ["en"],
+  "destination": {
+    "customs_value_basis": "cif",
+    "vat_base": ["customs_value", "duty", "excise"],
+    "min_per_kg_weight": "net"
+  },
+  "agreements": [
+    {"id": "ZZ-FTA", "name": {"en": "ZZ-ZY free trade agreement (test, fictional)"},
+     "source": "Test source F", "checked_on": "2026-11-01"}
+  ],
+  "files": {
+    "rates.csv": {"source": "Test source F", "checked_on": "2026-11-01"},
+    "requirements.csv": {"source": "Test source F", "checked_on": "2026-11-01"},
+    "agreements/ZZ-FTA.json": {"source": "Test source F", "checked_on": "2026-11-01"}
+  }
+}

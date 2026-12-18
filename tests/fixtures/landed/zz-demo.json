@@ -1,0 +1,23 @@
+{
+  "doc_id": "zz-landed",
+  "currency": "USD",
+  "origin": "TR",
+  "destination": "ZZ",
+  "shipment_date": "2026-12-15",
+  "mode": "road",
+  "allocate_by": "weight",
+  "regime": "standard",
+  "lines": [
+    {"sku": "BL-200220", "description": "Bed linen set, cotton, 200×220", "hs_code": "630221", "dest_code": null,
+     "qty": "1200", "unit": "pcs", "exw_unit_price": "11.90", "net_kg": "1920", "gross_kg": "2040", "boxes": 120},
+    {"sku": "TC-160220", "description": "Tablecloth, cotton, 160×220", "hs_code": "630251", "dest_code": null,
+     "qty": "800", "unit": "pcs", "exw_unit_price": "8.70", "net_kg": "720", "gross_kg": "768", "boxes": 40},
+    {"sku": "TS-4", "description": "Towel set, terry, 4 pcs", "hs_code": "630260", "dest_code": null,
+     "qty": "600", "unit": "pcs", "exw_unit_price": "9.05", "net_kg": "840", "gross_kg": "880", "boxes": 50}
+  ],
+  "costs": {"export_clearance": "150.00", "main_carriage": "1050.00", "insurance": "120.00",
+            "unloading_at_destination": "60.00", "import_clearance": "200.00"},
+  "extra_rates": [],
+  "rates_file": null,
+  "show_in": null
+}

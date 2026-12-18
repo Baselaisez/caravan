@@ -1,0 +1,10 @@
+{
+  "id": "sup-b",
+  "role": "supplier",
+  "name": "Deneme Tekstil A.Ş.",
+  "address_lines": [
+    "Deneme Sk. 1",
+    "Bursa"
+  ],
+  "country": "TR"
+}

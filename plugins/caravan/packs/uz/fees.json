@@ -1,0 +1,24 @@
+{
+  "fees": [
+    {
+      "name": "Customs clearance fee (per declaration)",
+      "kind": "banded",
+      "basis": "customs_value",
+      "band_currency": "USD",
+      "unit": "BRV",
+      "bands": [
+        {"from": "0", "to": "10000", "amount": "1"},
+        {"from": "10000", "to": "20000", "amount": "1.5"},
+        {"from": "20000", "to": "40000", "amount": "2.5"},
+        {"from": "40000", "to": "60000", "amount": "4"},
+        {"from": "60000", "to": "100000", "amount": "7"},
+        {"from": "100000", "to": "200000", "amount": "10"},
+        {"from": "200000", "to": "500000", "amount": "15"},
+        {"from": "500000", "to": "1000000", "amount": "20"},
+        {"from": "1000000", "to": null, "amount": "25", "from_included": true}
+      ],
+      "source": "https://lex.uz/ru/docs/7358261",
+      "checked_on": "2026-12-12"
+    }
+  ]
+}

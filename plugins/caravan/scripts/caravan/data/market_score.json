@@ -1,0 +1,19 @@
+{
+  "_note": "Market score rules (design spec 6.2). The engine reads only this file; every parameter used is named here.",
+  "neutral": 50,
+  "points_min": 0,
+  "points_max": 100,
+  "cutoffs": {"strong": 70, "conditional": 50},
+  "factors": {
+    "size": {"label": "size", "weight": "0.25", "rule": "log10(latest import value in USD) / log_divisor * scale",
+             "log_divisor": 9, "scale": 100},
+    "growth": {"label": "growth", "weight": "0.30", "rule": "base + CAGR in percent * per_percent",
+               "base": 50, "per_percent": 2.5},
+    "origin_position": {"label": "origin position", "weight": "0.20",
+                        "rule": "(1 - origin share as a fraction) * scale", "scale": 100},
+    "fragmentation": {"label": "fragmentation", "weight": "0.15", "rule": "base - HHI / hhi_divisor",
+                      "base": 100, "hhi_divisor": 100},
+    "price_fit": {"label": "price fit", "weight": "0.10",
+                  "rule": "base - origin unit-price position as a fraction * scale", "base": 50, "scale": 100}
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "note": "kg per m³ for the chargeable weight: common convention; your forwarder's factor wins",
+  "kg_per_m3": {"air": 167, "road": 333, "sea": 1000}
+}

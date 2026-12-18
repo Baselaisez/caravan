@@ -1,0 +1,35 @@
+{
+  "request": "RFQ-2026-0001",
+  "received": "2026-12-15",
+  "source": "email",
+  "lines": [
+    {
+      "line": 1,
+      "unit_price": "571.20",
+      "currency": "TRY",
+      "vat_included": true,
+      "vat_rate": "20",
+      "rule": "EXW",
+      "price_place": "supplier_works",
+      "moq": null,
+      "lead_days": 14,
+      "valid_until": "2027-01-31",
+      "origin": "TR",
+      "note": null
+    },
+    {
+      "line": 2,
+      "unit_price": "8.40",
+      "currency": "USD",
+      "vat_included": false,
+      "vat_rate": "0",
+      "rule": "EXW",
+      "price_place": "supplier_works",
+      "moq": null,
+      "lead_days": 45,
+      "valid_until": "2027-01-31",
+      "origin": "TR",
+      "note": null
+    }
+  ]
+}

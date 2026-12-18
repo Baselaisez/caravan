@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Caravan — brand preview (draft)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --teal: #0E4744; --sand: #E3A36B; --copper: #A65A26;
+    --paper: #F6F1E7; --ink: #1C2422; --muted: #5B6563; --line: #D9D2C3;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+         font: 15px/1.55 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 40px 28px 80px; }
+  h1 { font: 600 28px/1.2 Georgia, "Times New Roman", serif; color: var(--teal); margin: 0 0 6px; }
+  h2 { font: 600 19px/1.3 Georgia, serif; color: var(--teal); margin: 48px 0 6px; }
+  .note { color: var(--muted); margin: 0 0 18px; max-width: 70ch; }
+  .tag { display: inline-block; font-size: 12px; letter-spacing: .04em; text-transform: uppercase;
+         color: var(--copper); border: 1px solid var(--copper); border-radius: 3px; padding: 1px 6px; }
+  .row { display: flex; gap: 28px; align-items: flex-end; flex-wrap: wrap; }
+  .cap { font-size: 12px; color: var(--muted); text-align: center; margin-top: 6px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 22px; }
+  /* lockup */
+  .lockup { display: flex; align-items: center; gap: 18px; }
+  .word { font: 600 44px/1 Georgia, serif; letter-spacing: .01em; }
+  .sub { font-size: 15px; letter-spacing: .02em; margin-top: 6px; }
+  /* palette */
+  .swatches { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+  .sw { border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+  .sw .chip { height: 84px; }
+  .sw .meta { padding: 10px 12px; font-size: 13px; }
+  .sw b { display: block; font-size: 14px; }
+  /* github mock */
+  .gh { background: #fff; border: 1px solid #d0d7de; border-radius: 6px; overflow: hidden; }
+  .gh-top { background: #f6f8fa; border-bottom: 1px solid #d0d7de; padding: 8px 14px;
+            font: 13px "Segoe UI", sans-serif; color: #57606a; }
+  .gh-body { padding: 24px 32px 28px; color: #1f2328; }
+  .gh-body a { color: #0969da; text-decoration: none; }
+  .lang { font-size: 13px; margin-bottom: 14px; }
+  .banner { background: var(--teal); border-radius: 6px; padding: 30px 34px; display: flex;
+            align-items: center; gap: 22px; }
+  .banner .word { color: var(--paper); font-size: 50px; }
+  .banner .sub { color: var(--sand); font-size: 17px; }
+  .lead { font-size: 18px; margin: 20px 0 10px; font-weight: 600; }
+  .gh-body ul { margin: 0 0 18px; padding-left: 20px; }
+  .gh-body li { margin: 3px 0; }
+  .badges { display: flex; gap: 6px; margin: 0 0 16px; }
+  .badge { font: 11px/1 Verdana, sans-serif; display: inline-flex; border-radius: 3px; overflow: hidden; }
+  .badge span { padding: 4px 6px; color: #fff; }
+  .badge span:first-child { background: #555; }
+  .sample-row { display: flex; gap: 18px; align-items: flex-start; }
+  .thumb { width: 210px; flex: none; border: 1px solid #d0d7de; border-radius: 4px; padding: 12px;
+           font-size: 7px; line-height: 1.4; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .thumb .bar { height: 4px; background: #6B2E4F; margin: 6px 0; }
+  .thumb .ln { height: 5px; background: #e6e6e6; margin: 4px 0; border-radius: 1px; }
+  .thumb .ln.s { width: 60%; } .thumb .ln.m { width: 80%; }
+  .thumb table { width: 100%; border-collapse: collapse; margin-top: 6px; }
+  .thumb td { border-bottom: 1px solid #eee; padding: 2px 0; }
+  /* document header mock */
+  .doc { background: #fff; border: 1px solid var(--line); border-radius: 4px; padding: 30px 36px;
+         font: 13px/1.5 "Segoe UI", Calibri, sans-serif; color: #222; max-width: 760px; }
+  .doc-head { display: flex; justify-content: space-between; align-items: flex-start;
+              border-bottom: 3px solid #6B2E4F; padding-bottom: 14px; }
+  .logo-box { width: 54px; height: 54px; border-radius: 6px; background: #6B2E4F; color: #fff;
+              display: flex; align-items: center; justify-content: center; font: 700 18px Georgia, serif; }
+  .co { display: flex; gap: 14px; }
+  .co b { font-size: 15px; }
+  .doc-title { text-align: right; }
+  .doc-title .t { font-size: 20px; font-weight: 700; color: #6B2E4F; letter-spacing: .03em; }
+  .doc table.items { width: 100%; border-collapse: collapse; margin-top: 18px; }
+  .doc table.items th { text-align: left; font-size: 11px; text-transform: uppercase; color: #666;
+                        border-bottom: 1px solid #ccc; padding: 6px 4px; }
+  .doc table.items td { padding: 6px 4px; border-bottom: 1px solid #eee; }
+  .doc table.items th.num { text-align: right; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .tot { margin-top: 10px; display: flex; justify-content: flex-end; }
+  .tot table td { padding: 3px 8px; }
+  .words { margin-top: 10px; font-style: italic; color: #444; }
+  .fict { color: #8a1c1c; font-size: 12px; margin-top: 14px; }
+  footer { margin-top: 56px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line);
+           padding-top: 14px; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- Draft mark: a caravanserai gate (two-centred pointed arch) standing on a road line. -->
+    <symbol id="gate" viewBox="0 0 64 64">
+      <path d="M21 50 V31 A22 22 0 0 1 32 11.95 A22 22 0 0 1 43 31 V50" fill="none"
+            stroke="currentColor" stroke-width="5" stroke-linejoin="miter"/>
+      <path d="M9 50 H55" stroke="currentColor" stroke-width="5"/>
+    </symbol>
+    <symbol id="tile" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="14" fill="#0E4744"/>
+      <g color="#E3A36B"><use href="#gate"/></g>
+    </symbol>
+  </defs>
+</svg>
+
+<main>
+  <span class="tag">Draft for review · 2026-12-05</span>
+  <h1>Caravan: brand preview</h1>
+  <p class="note">What the spec proposes for Caravan's own look: the mark, the colours, the README's first
+  screen, and what a user's document looks like. The mark is a first sketch. The final one gets the same
+  checks as your personal kit (16 px test, blind readers, clean SVG) before anything is published.</p>
+
+  <h2>1. The mark: a caravanserai gate on a road</h2>
+  <p class="note">No camels, no globe. A gate says "way in to a market"; the road says "route". It stays
+  a simple shape, so it still reads as a tab icon.</p>
+  <div class="row">
+    <div><svg width="160" height="160"><use href="#tile"/></svg><div class="cap">160 px</div></div>
+    <div><svg width="64" height="64"><use href="#tile"/></svg><div class="cap">64 px</div></div>
+    <div><svg width="32" height="32"><use href="#tile"/></svg><div class="cap">32 px</div></div>
+    <div><svg width="16" height="16"><use href="#tile"/></svg><div class="cap">16 px</div></div>
+    <div style="margin-left:24px"><svg width="96" height="96" style="color:#0E4744"><use href="#gate"/></svg>
+      <div class="cap">one colour, on paper</div></div>
+  </div>
+
+  <h2>2. Name and subtitle</h2>
+  <div class="row">
+    <div class="card lockup">
+      <svg width="72" height="72"><use href="#tile"/></svg>
+      <div><div class="word" style="color:#0E4744">Caravan</div>
+           <div class="sub" style="color:#A65A26">the export desk for Claude</div></div>
+    </div>
+    <div class="card lockup" style="background:#0E4744;border-color:#0E4744">
+      <svg width="72" height="72" style="color:#E3A36B"><use href="#gate"/></svg>
+      <div><div class="word" style="color:#F6F1E7">Caravan</div>
+           <div class="sub" style="color:#E3A36B">the export desk for Claude</div></div>
+    </div>
+  </div>
+  <p class="note" style="margin-top:12px">Preview uses Georgia. The final wordmark uses an open-licence
+  serif, turned into outlines so no font is needed to view it.</p>
+
+  <h2>3. Colours</h2>
+  <p class="note">Caravan's own colours, kept apart from your personal navy and gold and from the navy-and-gold
+  corporate style common in trade, so it reads as a product. Contrast numbers are WCAG ratios
+  (4.5 is the floor for text).</p>
+  <div class="swatches">
+    <div class="sw"><div class="chip" style="background:#0E4744"></div>
+      <div class="meta"><b>Teal #0E4744</b>ground, headings<br>9.3 on paper</div></div>
+    <div class="sw"><div class="chip" style="background:#E3A36B"></div>
+      <div class="meta"><b>Sand #E3A36B</b>mark on teal<br>4.9 on teal</div></div>
+    <div class="sw"><div class="chip" style="background:#A65A26"></div>
+      <div class="meta"><b>Copper #A65A26</b>accents<br>4.5 on paper</div></div>
+    <div class="sw"><div class="chip" style="background:#F6F1E7"></div>
+      <div class="meta"><b>Paper #F6F1E7</b>light ground</div></div>
+    <div class="sw"><div class="chip" style="background:#1C2422"></div>
+      <div class="meta"><b>Ink #1C2422</b>text<br>14.1 on paper</div></div>
+  </div>
+
+  <h2>4. The README's first screen on GitHub</h2>
+  <p class="note">Sketch of what someone sees before scrolling. Text is a draft.</p>
+  <div class="gh">
+    <div class="gh-top">Baselaisez / caravan · README.md</div>
+    <div class="gh-body">
+      <div class="lang"><b>English</b> · <a href="#">Türkçe</a></div>
+      <div class="banner">
+        <svg width="84" height="84" style="color:#E3A36B"><use href="#gate"/></svg>
+        <div><div class="word">Caravan</div><div class="sub">the export desk for Claude</div></div>
+      </div>
+      <div class="lead">From market research to the proforma, with numbers that add up.</div>
+      <div class="badges">
+        <span class="badge"><span>license</span><span style="background:#0E4744">MIT</span></span>
+        <span class="badge"><span>version</span><span style="background:#A65A26">0.1.0</span></span>
+      </div>
+      <ul>
+        <li><b>For export desks</b> at small and mid-size manufacturers and traders. Türkiye first; other
+            countries through country packs.</li>
+        <li><b>Runs on your computer.</b> No account, no Caravan server, no paid data. Your prices stay with you.</li>
+        <li><b>Never</b> issues the legal invoice, gives legal advice, or sends anything for you.</li>
+      </ul>
+      <div class="sample-row">
+        <div class="thumb">
+          <b style="font-size:8px">KURMACA EV TEKSTİLİ A.Ş.</b>
+          <div class="bar"></div>
+          <b>PROFORMA INVOICE · PI-2026-0007</b>
+          <div class="ln m"></div><div class="ln s"></div>
+          <table>
+            <tr><td>Bed linen set 200×220</td><td class="num">1,200</td><td class="num">$14,280.00</td></tr>
+            <tr><td>Tablecloth 160×220</td><td class="num">800</td><td class="num">$6,960.00</td></tr>
+            <tr><td>Towel set 4 pcs</td><td class="num">600</td><td class="num">$5,430.00</td></tr>
+            <tr><td><b>Total CIP Tashkent</b></td><td></td><td class="num"><b>$27,840.00</b></td></tr>
+          </table>
+          <div class="ln m"></div>
+        </div>
+        <div style="font-size:14px">
+          <b>See it:</b> a proforma, commercial invoice and packing list made by Caravan for a fictional
+          textile exporter shipping Istanbul → Tashkent. <a href="#">Open the samples</a><br><br>
+          Below this: the eight skills, install for Cowork and Claude Code, where your data lives, data
+          sources and limits, country packs, what Caravan does not do, how it is tested, author.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>5. A user's document: their brand, not Caravan's</h2>
+  <p class="note">The colour and logo come from the user's setup (here a plum the fictional company chose).
+  Caravan's name and yours appear nowhere on it.</p>
+  <div class="doc">
+    <div class="doc-head">
+      <div class="co"><div class="logo-box">KE</div>
+        <div><b>Kurmaca Ev Tekstili A.Ş.</b><br>Organize Sanayi Bölgesi, İstanbul, Türkiye<br>
+             Vergi No: 0000000000 · info@example.invalid</div></div>
+      <div class="doc-title"><div class="t">PROFORMA INVOICE</div>
+        No PI-2026-0007 · 05.12.2026<br>Valid until 04.01.2027</div>
+    </div>
+    <p style="margin:14px 0 0"><b>Buyer:</b> Xayoliy Savdo MChJ, Tashkent, Uzbekistan<br>
+       <b>Terms:</b> CIP Tashkent (Incoterms® 2020) · 30 % advance, 70 % against documents</p>
+    <table class="items">
+      <tr><th>#</th><th>Description</th><th>HS code</th><th class="num">Qty</th><th class="num">Unit price</th><th class="num">Amount</th></tr>
+      <tr><td>1</td><td>Bed linen set, cotton, 200×220</td><td>6302.21</td><td class="num">1,200</td><td class="num">11.90</td><td class="num">14,280.00</td></tr>
+      <tr><td>2</td><td>Tablecloth, cotton, 160×220</td><td>6302.51</td><td class="num">800</td><td class="num">8.70</td><td class="num">6,960.00</td></tr>
+      <tr><td>3</td><td>Towel set, terry, 4 pcs</td><td>6302.60</td><td class="num">600</td><td class="num">9.05</td><td class="num">5,430.00</td></tr>
+    </table>
+    <div class="tot"><table>
+      <tr><td>Goods</td><td class="num">26,670.00</td></tr>
+      <tr><td>Freight to Tashkent</td><td class="num">1,050.00</td></tr>
+      <tr><td>Insurance</td><td class="num">120.00</td></tr>
+      <tr><td><b>Total CIP Tashkent, USD</b></td><td class="num"><b>27,840.00</b></td></tr>
+    </table></div>
+    <div class="words">Say: US dollars twenty-seven thousand eight hundred forty and 00/100.</div>
+    <div class="fict">Fictional company and buyer, for illustration; names still to be checked against the
+    company registries before use.</div>
+  </div>
+
+  <footer>Caravan brand preview · draft · 2026-12-05 · not published. The owner's own mark appears only in the
+  README's author line, at the bottom.</footer>
+</main>
+</body>
+</html>

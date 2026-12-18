@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Designations>
+  <Designation>
+    <UniqueID>TST0001</UniqueID>
+    <DateDesignated>2022-03-01</DateDesignated>
+    <RegimeName>Testland</RegimeName>
+    <IndividualEntityShip>Individual</IndividualEntityShip>
+    <Names>
+      <Name><Name1>Hallbrook</Name1><Name2>Ivor</Name2><Name6>Spandrel</Name6><NameType>Primary Name</NameType></Name>
+      <Name><Name1>Ivo</Name1><Name6>Spandrel</Name6><NameType>Alias</NameType><AliasStrength>Strong</AliasStrength></Name>
+      <Name><Name6>Хэлбрук Спандрел</Name6><NameType>Primary Name Variation</NameType><NameNonLatinScript>Хэлбрук Спандрел</NameNonLatinScript></Name>
+    </Names>
+    <Nationalities><Nationality>Testland</Nationality></Nationalities>
+  </Designation>
+  <Designation>
+    <UniqueID>TST0002</UniqueID>
+    <DateDesignated>2024-01-15</DateDesignated>
+    <RegimeName>Exampleland</RegimeName>
+    <IndividualEntityShip>Entity</IndividualEntityShip>
+    <Names>
+      <Name><Name6>Thornley Quay Shipping</Name6><NameType>Primary Name</NameType></Name>
+    </Names>
+  </Designation>
+</Designations>

@@ -1,0 +1,40 @@
+{
+  "USD": {"exponent": 2, "everyday": {"en": ["dollar", "dollars"], "tr": ["dolar*"], "ru": ["доллар*", "долл", "долл."]},
+    "words": {
+    "en": {"major": ["US dollar", "US dollars"], "minor": ["cent", "cents"]},
+    "tr": {"major": "ABD doları", "minor": "sent"},
+    "ru": {"major": ["доллар США", "доллара США", "долларов США"], "major_gender": "m",
+           "minor": ["цент", "цента", "центов"], "minor_gender": "m"}}},
+  "EUR": {"exponent": 2, "everyday": {"en": ["euro", "euros"], "tr": ["avro*", "euro"], "ru": ["евро"]},
+    "words": {
+    "en": {"major": ["euro", "euros"], "minor": ["cent", "cents"]},
+    "tr": {"major": "avro", "minor": "sent"},
+    "ru": {"major": ["евро", "евро", "евро"], "major_gender": "n",
+           "minor": ["цент", "цента", "центов"], "minor_gender": "m"}}},
+  "TRY": {"exponent": 2, "everyday": {"en": ["lira", "liras", "TL"], "tr": ["TL", "lira*"], "ru": ["лира", "лиры", "лир", "лирах", "лирам"]},
+    "words": {
+    "en": {"major": ["Turkish lira", "Turkish liras"], "minor": ["kurus", "kurus"]},
+    "tr": {"major": "Türk lirası", "minor": "kuruş"},
+    "ru": {"major": ["турецкая лира", "турецкие лиры", "турецких лир"], "major_gender": "f",
+           "minor": ["куруш", "куруша", "курушей"], "minor_gender": "m"}}},
+  "UZS": {"exponent": 2, "everyday": {"en": ["som", "soms", "so'm", "so‘m", "so’m"], "tr": ["som", "somu"], "ru": ["сум", "сума", "сумов", "сумах", "сумам", "сўм"]},
+    "words": {
+    "en": {"major": ["Uzbek som", "Uzbek soms"], "minor": ["tiyin", "tiyin"]},
+    "tr": {"major": "Özbek somu", "minor": "tiyin"},
+    "ru": {"major": ["узбекский сум", "узбекских сума", "узбекских сумов"], "major_gender": "m",
+           "minor": ["тийин", "тийина", "тийинов"], "minor_gender": "m"}}},
+  "RUB": {"exponent": 2, "everyday": {"en": ["ruble", "rubles", "rouble", "roubles"], "tr": ["ruble*"], "ru": ["рубл*", "руб", "руб.", "р."]},
+    "words": {
+    "en": {"major": ["Russian ruble", "Russian rubles"], "minor": ["kopek", "kopeks"]},
+    "tr": {"major": "Rus rublesi", "minor": "kopek"},
+    "ru": {"major": ["рубль", "рубля", "рублей"], "major_gender": "m",
+           "minor": ["копейка", "копейки", "копеек"], "minor_gender": "f"}}},
+  "GBP": {"exponent": 2, "words": {
+    "en": {"major": ["British pound", "British pounds"], "minor": ["penny", "pence"]}}},
+  "CNY": {"exponent": 2, "words": {
+    "en": {"major": ["Chinese yuan", "Chinese yuan"], "minor": ["fen", "fen"]}}},
+  "KZT": {"exponent": 2, "words": {
+    "en": {"major": ["Kazakhstani tenge", "Kazakhstani tenge"], "minor": ["tiyn", "tiyn"]}}},
+  "JPY": {"exponent": 0},
+  "KWD": {"exponent": 3}
+}

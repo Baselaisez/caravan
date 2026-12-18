@@ -1,0 +1,31 @@
+{
+  "header": {"id": "synthetic", "prepared": "2026-12-11T00:00:00Z"},
+  "dataSets": [
+    {
+      "series": {
+        "0:0:0:0": {"attributes": [0, 0], "observations": {"0": [15.0], "1": [15.0]}},
+        "0:0:0:1": {"attributes": [0, 0], "observations": {"0": [5.0], "1": [4.5]}}
+      }
+    }
+  ],
+  "structure": {
+    "dimensions": {
+      "series": [
+        {"id": "REPORTER", "values": [{"id": "860"}]},
+        {"id": "PARTNER", "values": [{"id": "792"}]},
+        {"id": "PRODUCTCODE", "values": [{"id": "630221"}]},
+        {"id": "TARIFFTYPE", "values": [{"id": "MFN"}, {"id": "PREF"}]}
+      ],
+      "observation": [
+        {"id": "TIME_PERIOD", "values": [{"id": "2020"}, {"id": "2021"}]}
+      ]
+    },
+    "attributes": {
+      "series": [
+        {"id": "NOMENCODE", "values": [{"id": "H5"}]},
+        {"id": "TOTALNOOFLINES", "values": [{"id": "12"}]}
+      ],
+      "observation": []
+    }
+  }
+}

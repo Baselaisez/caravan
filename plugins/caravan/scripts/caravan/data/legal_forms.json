@@ -1,0 +1,5 @@
+{
+  "note": "Legal-form words dropped from a name before it is compared, written folded (Latin, lower case, no accented letters).",
+  "words": ["as", "anonim", "sirketi", "ltd", "limited", "sti", "san", "tic", "ve", "llc", "ooo", "mchj", "xk",
+            "ao", "zao", "pao", "oao", "jsc", "gmbh", "sa", "inc", "corp", "co", "company"]
+}

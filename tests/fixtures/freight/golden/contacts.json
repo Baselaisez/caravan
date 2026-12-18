@@ -1,0 +1,6 @@
+[
+  {"id": "fwd-x", "role": "forwarder", "name": "Hayali Nakliyat Ltd.", "address_lines": ["Deneme Sk. 7", "Mersin"],
+   "country": "TR", "contact_person": null, "email": null, "phone": null, "tax_id": null},
+  {"id": "fwd-y", "role": "forwarder", "name": "Sahte Spedisyon A.S.", "address_lines": ["Ornek Cd. 12", "Izmir"],
+   "country": "TR", "contact_person": null, "email": null, "phone": null, "tax_id": null}
+]

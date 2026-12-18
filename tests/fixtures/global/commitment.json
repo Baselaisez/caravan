@@ -1,0 +1,11 @@
+{
+  "id": "IP-1",
+  "scheme": "inward_processing",
+  "authorisation": "AUTH-0001 (fictional)",
+  "issued": "2026-06-01",
+  "deadline": "2027-06-30",
+  "value": "100000.00",
+  "currency": "USD",
+  "quantities": [{"product": "towel", "quantity": "20000", "unit": "pcs"}],
+  "inputs_allowed": {"value": "40000.00", "quantities": [{"product": "yarn", "quantity": "5000", "unit": "kg"}]}
+}

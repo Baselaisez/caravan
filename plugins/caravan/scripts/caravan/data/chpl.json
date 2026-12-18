@@ -1,0 +1,210 @@
+{
+  "title": "Common High Priority List",
+  "version": "2024-02-22",
+  "source": "https://finance.ec.europa.eu/publications/list-common-high-priority-items_en",
+  "reuse": "EU content reused under Commission Decision 2011/833/EU (CC BY 4.0, credit to the European Commission); Caravan keeps HS codes and tiers only and leaves out the item descriptions, which is the note of changes CC BY asks for.",
+  "checked_on": "2026-12-06",
+  "cross_checked": "2026-12-12 against the UK government's HTML copy of the same list (50 codes, tiers match); the EU PDF itself was not read",
+  "items": [
+    {
+      "code": "854231",
+      "tier": "1"
+    },
+    {
+      "code": "854232",
+      "tier": "1"
+    },
+    {
+      "code": "854233",
+      "tier": "1"
+    },
+    {
+      "code": "854239",
+      "tier": "1"
+    },
+    {
+      "code": "851762",
+      "tier": "2"
+    },
+    {
+      "code": "852691",
+      "tier": "2"
+    },
+    {
+      "code": "853221",
+      "tier": "2"
+    },
+    {
+      "code": "853224",
+      "tier": "2"
+    },
+    {
+      "code": "854800",
+      "tier": "2"
+    },
+    {
+      "code": "847150",
+      "tier": "3.A"
+    },
+    {
+      "code": "850440",
+      "tier": "3.A"
+    },
+    {
+      "code": "851769",
+      "tier": "3.A"
+    },
+    {
+      "code": "852589",
+      "tier": "3.A"
+    },
+    {
+      "code": "852910",
+      "tier": "3.A"
+    },
+    {
+      "code": "852990",
+      "tier": "3.A"
+    },
+    {
+      "code": "853669",
+      "tier": "3.A"
+    },
+    {
+      "code": "853690",
+      "tier": "3.A"
+    },
+    {
+      "code": "854110",
+      "tier": "3.A"
+    },
+    {
+      "code": "854121",
+      "tier": "3.A"
+    },
+    {
+      "code": "854129",
+      "tier": "3.A"
+    },
+    {
+      "code": "854130",
+      "tier": "3.A"
+    },
+    {
+      "code": "854149",
+      "tier": "3.A"
+    },
+    {
+      "code": "854151",
+      "tier": "3.A"
+    },
+    {
+      "code": "854159",
+      "tier": "3.A"
+    },
+    {
+      "code": "854160",
+      "tier": "3.A"
+    },
+    {
+      "code": "848210",
+      "tier": "3.B"
+    },
+    {
+      "code": "848220",
+      "tier": "3.B"
+    },
+    {
+      "code": "848230",
+      "tier": "3.B"
+    },
+    {
+      "code": "848250",
+      "tier": "3.B"
+    },
+    {
+      "code": "880730",
+      "tier": "3.B"
+    },
+    {
+      "code": "901310",
+      "tier": "3.B"
+    },
+    {
+      "code": "901380",
+      "tier": "3.B"
+    },
+    {
+      "code": "901420",
+      "tier": "3.B"
+    },
+    {
+      "code": "901480",
+      "tier": "3.B"
+    },
+    {
+      "code": "847180",
+      "tier": "4.A"
+    },
+    {
+      "code": "848610",
+      "tier": "4.A"
+    },
+    {
+      "code": "848620",
+      "tier": "4.A"
+    },
+    {
+      "code": "848640",
+      "tier": "4.A"
+    },
+    {
+      "code": "853400",
+      "tier": "4.A"
+    },
+    {
+      "code": "854320",
+      "tier": "4.A"
+    },
+    {
+      "code": "902750",
+      "tier": "4.A"
+    },
+    {
+      "code": "903020",
+      "tier": "4.A"
+    },
+    {
+      "code": "903032",
+      "tier": "4.A"
+    },
+    {
+      "code": "903039",
+      "tier": "4.A"
+    },
+    {
+      "code": "903082",
+      "tier": "4.A"
+    },
+    {
+      "code": "845710",
+      "tier": "4.B"
+    },
+    {
+      "code": "845811",
+      "tier": "4.B"
+    },
+    {
+      "code": "845891",
+      "tier": "4.B"
+    },
+    {
+      "code": "845961",
+      "tier": "4.B"
+    },
+    {
+      "code": "846693",
+      "tier": "4.B"
+    }
+  ]
+}

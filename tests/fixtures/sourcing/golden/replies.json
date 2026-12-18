@@ -1,0 +1,148 @@
+[
+ {
+  "request": "draft-sup-a",
+  "supplier": "sup-a",
+  "received": "2026-12-15",
+  "source": "email",
+  "lines": [
+   {
+    "line": 1,
+    "unit_price": "571.20",
+    "currency": "TRY",
+    "vat_included": true,
+    "vat_rate": "20",
+    "rule": "EXW",
+    "price_place": "supplier_works",
+    "moq": null,
+    "lead_days": 14,
+    "valid_until": "2027-01-31",
+    "origin": "TR",
+    "note": null
+   },
+   {
+    "line": 2,
+    "unit_price": "8.40",
+    "currency": "USD",
+    "vat_included": false,
+    "vat_rate": "0",
+    "rule": "EXW",
+    "price_place": "supplier_works",
+    "moq": null,
+    "lead_days": 45,
+    "valid_until": "2027-01-31",
+    "origin": "TR",
+    "note": null
+   }
+  ]
+ },
+ {
+  "request": "draft-sup-b",
+  "supplier": "sup-b",
+  "received": "2026-12-15",
+  "source": "email",
+  "lines": [
+   {
+    "line": 1,
+    "unit_price": "11.80",
+    "currency": "USD",
+    "vat_included": false,
+    "vat_rate": "0",
+    "rule": "DAP",
+    "price_place": "Kurmaca warehouse",
+    "moq": null,
+    "lead_days": 10,
+    "valid_until": "2027-01-31",
+    "origin": "TR",
+    "note": null
+   }
+  ]
+ },
+ {
+  "request": "draft-sup-c",
+  "supplier": "sup-c",
+  "received": "2026-12-15",
+  "source": "email",
+  "lines": [
+   {
+    "line": 1,
+    "unit_price": "11.50",
+    "currency": "USD",
+    "vat_included": false,
+    "vat_rate": "0",
+    "rule": "EXW",
+    "price_place": "supplier_works",
+    "moq": "1500",
+    "lead_days": 10,
+    "valid_until": "2027-01-31",
+    "origin": "TR",
+    "note": null
+   }
+  ]
+ },
+ {
+  "request": "draft-sup-d",
+  "supplier": "sup-d",
+  "received": "2026-12-15",
+  "source": "email",
+  "lines": [
+   {
+    "line": 2,
+    "unit_price": "8.70",
+    "currency": "USD",
+    "vat_included": false,
+    "vat_rate": "20",
+    "rule": "EXW",
+    "price_place": "supplier_works",
+    "moq": null,
+    "lead_days": 20,
+    "valid_until": "2027-01-31",
+    "origin": "TR",
+    "note": null
+   }
+  ]
+ },
+ {
+  "request": "draft-sup-e",
+  "supplier": "sup-e",
+  "received": "2026-12-15",
+  "source": "email",
+  "lines": [
+   {
+    "line": 3,
+    "unit_price": "8.00",
+    "currency": "EUR",
+    "vat_included": false,
+    "vat_rate": "0",
+    "rule": "EXW",
+    "price_place": "supplier_works",
+    "moq": null,
+    "lead_days": 10,
+    "valid_until": "2027-01-31",
+    "origin": "TR",
+    "note": null
+   }
+  ]
+ },
+ {
+  "request": "draft-sup-f",
+  "supplier": "sup-f",
+  "received": "2026-12-15",
+  "source": "email",
+  "lines": [
+   {
+    "line": 3,
+    "unit_price": "300.00",
+    "currency": "TRY",
+    "vat_included": null,
+    "vat_rate": null,
+    "rule": "EXW",
+    "price_place": "supplier_works",
+    "moq": null,
+    "lead_days": 10,
+    "valid_until": "2027-01-31",
+    "origin": "TR",
+    "note": null
+   }
+  ]
+ }
+]

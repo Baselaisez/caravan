@@ -1,0 +1,1 @@
+Maliyet hesapla: 500 havlu takımı Taşkent'e gidiyor, birim EXW fiyatı 8.20 USD, kamyonla. Forwarder navlunu 1.350 USD dedi, sigorta 40 USD, ihracat gümrükleme 120 USD, ithalat gümrükleme 180 USD, boşaltma yok. Kapıya maliyet ne olur, KDV ayrı göster.

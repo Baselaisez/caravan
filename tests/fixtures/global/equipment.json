@@ -1,0 +1,57 @@
+{
+  "note": "FICTIONAL test equipment: sizes as the G8 case uses them, invented payloads.",
+  "checked": "2026-12-17",
+  "equipment": [
+    {
+      "id": "20dv",
+      "name": "20' dry",
+      "road": false,
+      "inner_mm": [
+        5896,
+        2350,
+        2390
+      ],
+      "payload_kg": 28200,
+      "payload_status": "sourced",
+      "status": "sourced",
+      "sources": [
+        "fixture"
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "40dv",
+      "name": "40' dry",
+      "road": false,
+      "inner_mm": [
+        12032,
+        2350,
+        2390
+      ],
+      "payload_kg": 26840,
+      "payload_status": "sourced",
+      "status": "sourced",
+      "sources": [
+        "fixture"
+      ],
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "trailer-13.6m",
+      "name": "13.6 m trailer",
+      "road": true,
+      "inner_mm": [
+        13600,
+        2450,
+        2650
+      ],
+      "payload_kg": null,
+      "payload_status": "to_confirm",
+      "status": "to_confirm",
+      "sources": [
+        "fixture"
+      ],
+      "checked": "2026-12-17"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "fwd-x",
+  "role": "forwarder",
+  "name": "Hayali Nakliyat Ltd.",
+  "address_lines": [
+    "Deneme Sk. 7",
+    "Mersin"
+  ],
+  "country": "TR"
+}

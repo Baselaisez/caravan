@@ -1,0 +1,19 @@
+{
+  "ucp14_c": {"cite": "UCP 600 Art. 14(c)", "words": "Documents go to the bank inside the presentation period the credit sets, counted from shipment, and never after the credit expires."},
+  "ucp14_d": {"cite": "UCP 600 Art. 14(d)", "words": "The details in one document need not be word for word the same as in another, but they must not contradict each other or the credit."},
+  "ucp18_a": {"cite": "UCP 600 Art. 18(a)", "words": "The commercial invoice comes from the beneficiary, names the applicant, and is in the credit's currency."},
+  "ucp18_b": {"cite": "UCP 600 Art. 18(b)", "words": "An invoice for more than the credit allows is a point for the bank to weigh; Caravan only flags the excess."},
+  "ucp18_c": {"cite": "UCP 600 Art. 18(c)", "words": "The goods on the invoice are described as the credit describes them."},
+  "ucp19": {"cite": "UCP 600 Art. 19", "words": "A transport document that covers at least two modes of carriage is read under this article."},
+  "ucp20": {"cite": "UCP 600 Art. 20", "words": "A bill of lading for carriage by sea is read under this article."},
+  "ucp21": {"cite": "UCP 600 Art. 21", "words": "A sea waybill, a non-negotiable sea document, is read under this article."},
+  "ucp22": {"cite": "UCP 600 Art. 22", "words": "A bill of lading issued under a charter party is read under this article."},
+  "ucp23": {"cite": "UCP 600 Art. 23", "words": "An air transport document is read under this article."},
+  "ucp24": {"cite": "UCP 600 Art. 24", "words": "A road, rail or inland waterway document, such as a CMR note, is read under this article."},
+  "ucp28": {"cite": "UCP 600 Art. 28", "words": "Insurance must reach the credit's percentage of the goods value, in the credit's currency, with cover starting no later than shipment."},
+  "ucp29": {"cite": "UCP 600 Art. 29", "words": "When the last day falls on a day the bank is closed, the date may move; Caravan counts the stated date and does not check for closing days."},
+  "ucp30_a": {"cite": "UCP 600 Art. 30(a)", "words": "If the credit says about for its amount, a quantity or a price, a margin of ten percent either way is allowed."},
+  "ucp31": {"cite": "UCP 600 Art. 31", "words": "Several shipments are fine unless the credit forbids them; one set of transport papers for one journey is not a split."},
+  "lc_latest_shipment": {"cite": "the credit's own latest shipment date (tag 44C)", "words": "The transport document's shipment date is on or before the latest date the credit names."},
+  "isbp_821": {"cite": "ICC Publication 821 (2023 edition), paragraph number [TO CONFIRM]", "words": "ISBP 821 is the banks' practice guide to the examination of documents; Caravan does not check its paragraphs and cites one only when a finding needs it."}
+}

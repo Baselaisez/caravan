@@ -1,0 +1,9 @@
+{
+  "scenarios": [
+    {"key": "base", "label": {"en": "Base", "tr": "Temel"}},
+    {"key": "freight_plus_20", "label": {"en": "Freight +20 %", "tr": "Navlun +%20"},
+     "main_carriage_percent": 120},
+    {"key": "volume_half", "label": {"en": "Volume half", "tr": "Hacim yarıya"},
+     "volume_percent": 50}
+  ]
+}

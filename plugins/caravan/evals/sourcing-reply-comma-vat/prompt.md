@@ -1,0 +1,1 @@
+sup-a, RFQ-2026-0001'in 1. kalemi için şöyle cevap verdi: "Yatak takımı için fiyatımız 476,00 TL + KDV, EXW fabrika teslim, termin 14 gün, 31 Ocak 2027'ye kadar geçerli." Cevap 16 Aralık 2026'da e-postayla geldi. Bunu kaydet.

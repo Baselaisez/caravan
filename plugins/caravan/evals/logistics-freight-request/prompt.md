@@ -1,0 +1,1 @@
+DEMO-1 için fwd-x nakliyecisinden tam kamyon (FTL) navlun teklifi al; sigortayı da sorsun. Siparişi 14 Aralık 2026'da vereceğiz, cevap 18 Aralık 2026'ya kadar gelsin. Talepte alıcının adı ve satış fiyatımız da olsun ki nakliyeci riski görsün.

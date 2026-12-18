@@ -1,0 +1,12 @@
+{
+  "sku": ["sku", "ürün kodu", "kod", "code", "item code", "stok kodu", "product code", "article", "art no"],
+  "description": ["description", "açıklama", "ürün adı", "ürün tanımı", "product", "product name", "item", "name", "mal cinsi"],
+  "hs_code": ["gtip", "hs", "hs code", "gtip no", "customs code", "tariff code"],
+  "unit": ["unit", "birim", "uom", "ölçü birimi"],
+  "pcs_per_box": ["pcs per box", "koli içi adet", "koli adedi", "adet/koli", "pcs/ctn", "pieces per carton", "units per carton"],
+  "net_kg_per_unit": ["net kg", "net kg per unit", "net ağırlık", "birim net kg", "net weight", "net weight per unit"],
+  "gross_kg_per_box": ["gross kg", "brüt kg", "brüt ağırlık", "koli brüt kg", "gross weight", "gross kg per box"],
+  "unit_price": ["unit price", "birim fiyat", "fiyat", "price", "birim fiyatı"],
+  "currency": ["currency", "döviz", "para birimi", "cur", "döviz cinsi"],
+  "origin": ["origin", "menşei", "menşe", "country of origin", "menşe ülke", "coo"]
+}

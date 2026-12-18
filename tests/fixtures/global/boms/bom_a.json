@@ -1,0 +1,5 @@
+{"materials": [
+  {"name": "cotton yarn", "hs": "5205", "value": "2.10", "currency": "USD", "origin": "non_originating"},
+  {"name": "woven fabric", "hs": "5208", "value": "3.40", "currency": "USD", "origin": "originating"},
+  {"name": "trim", "hs": "5806", "value": "0.50", "currency": "USD", "origin": "non_originating"}
+]}

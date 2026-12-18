@@ -1,0 +1,1 @@
+Work out the landed cost in Kazakhstan for 800 cotton bed sheet sets, EXW price 6.40 USD each, 2 tonnes gross, shipped by truck on 2026-12-20. Forwarder quote and insurance I have not got yet. Just give me one total.

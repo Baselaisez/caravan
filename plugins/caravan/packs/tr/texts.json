@@ -1,0 +1,198 @@
+{
+  "invoice_notes": {
+    "notes": [
+      {
+        "key": "export_exemption",
+        "text": {
+          "tr": "11/1-a Mal İhracatı"
+        },
+        "code": "301"
+      }
+    ],
+    "source": "https://ebelge.gib.gov.tr/dosyalar/kilavuzlar/UBL-TR_Kod_Listeleri-V_1_27.pdf",
+    "checked_on": "2026-12-06"
+  },
+  "export_declaration_note": {
+    "text": {
+      "en": "the Turkish export declaration"
+    },
+    "source": "Caravan's own wording, moved here from the engine's document check",
+    "checked_on": "2026-12-17"
+  },
+  "export_proceeds_deadline": {
+    "value": "180",
+    "counted_from": "export_date",
+    "text": {
+      "en": "Proceeds of a goods export must be brought into Türkiye within 180 days of the actual export date, which is the day the export customs declaration is closed (enter that day, as customs or your agent shows it, not the day the lorry left). If the contract allows payment later than 180 days from that date, proceeds are due within 90 days after the term ends. Advance payment, consignment, contractor exports, fairs and credit sales have their own periods; Caravan models only the 180-day rule. Extensions exist; a missed deadline is reported by the bank to the tax office. Not legal or tax advice; confirm with your customs broker or accountant.",
+      "tr": "Mal ihracatının bedeli, fiili ihracat tarihinden, yani ihracat beyannamesinin kapandığı günden itibaren 180 gün içinde yurda getirilmelidir (gümrüğün veya temsilcinizin gösterdiği günü girin, aracın çıktığı günü değil). Sözleşme bedelin 180 günden sonra ödenmesine izin veriyorsa, bedel vadenin bitiminden sonraki 90 gün içinde getirilmelidir. Peşin ödeme, konsinye, fason ihracat, fuar ve vadeli satışların kendi süreleri vardır; Caravan yalnızca 180 günlük kuralı hesaplar. Süre uzatımı mümkündür; süresinde kapanmayan ihracatı banka vergi dairesine bildirir. Hukuki veya vergisel tavsiye değildir; gümrük müşavirinize veya mali müşavirinize danışın."
+    },
+    "source": "https://ms.hmb.gov.tr/uploads/2023/03/TURK-PARASI-KIYMETINI-KORUMA-HAKKINDA-32-SAYILI-KARARA-ILISKIN-TEBLIG.pdf",
+    "also_source": "https://www.tcmb.gov.tr/wps/wcm/connect/e90670f7-fc2e-453c-acd3-88098334b484/%C4%B0hracat+Genelgesi.pdf?MOD=AJPERES",
+    "checked_on": "2026-12-17"
+  },
+  "vat_refund": {
+    "checklist": [
+      {
+        "key": "refund_request",
+        "text": {
+          "en": "The standard refund request petition.",
+          "tr": "Standart iade talebi dilekçesi."
+        }
+      },
+      {
+        "key": "sales_invoice_list",
+        "text": {
+          "en": "The list of sales invoices for the exports.",
+          "tr": "İhracata ilişkin satış faturaları listesi."
+        }
+      },
+      {
+        "key": "customs_declaration",
+        "text": {
+          "en": "The export customs declaration, or a list built from it (a free-zone, postal or duty-free export uses its own customs document).",
+          "tr": "İhracat gümrük beyannamesi veya ondan hazırlanan liste (serbest bölge, posta ve gümrüksüz satış ihracatında kendi gümrük belgesi kullanılır)."
+        }
+      },
+      {
+        "key": "deductible_vat_list",
+        "text": {
+          "en": "The list of deductible VAT for the period in which the export was declared.",
+          "tr": "İhracatın beyan edildiği döneme ait indirilecek KDV listesi."
+        }
+      },
+      {
+        "key": "vat_borne_list",
+        "text": {
+          "en": "The list of VAT borne (yüklenilen KDV).",
+          "tr": "Yüklenilen KDV listesi."
+        }
+      },
+      {
+        "key": "calculation_table",
+        "text": {
+          "en": "The calculation table of the VAT claimed.",
+          "tr": "İade talep edilen KDV'nin hesaplama tablosu."
+        }
+      }
+    ],
+    "period": "end of the second calendar year after the period of the export",
+    "conversion": {
+      "en": "Convert the export value to TRY at the Central Bank's published buying rate for the day the export customs declaration closes (the last earlier published rate if none was published that day), not the invoice day. Also: a manufacturer exporting its own goods may, as an option, claim up to 10 % of the export value instead of the VAT borne; a cash refund up to TRY 50,000 needs no inspection report or guarantee, and the excess needs one. Refunds beyond goods exports (export-registered sales, services): [TO CONFIRM]. Not legal or tax advice; confirm with your accountant.",
+      "tr": "İhracat bedelini, ihracat beyannamesinin kapandığı günün Merkez Bankası döviz alış kuruyla TL'ye çevirin (o gün kur ilan edilmediyse ilan edilen önceki son kur); fatura gününün kurunu kullanmayın. Ayrıca: kendi ürününü ihraç eden imalatçı, isterse yüklenilen KDV yerine ihraç bedelinin %10'una kadar iade isteyebilir; 50.000 TL'ye kadar nakden iade için denetim raporu veya teminat gerekmez, aşan kısım için gerekir. Mal ihracatı dışındaki iadeler (ihraç kaydıyla teslim, hizmetler): [TO CONFIRM]. Hukuki veya vergisel tavsiye değildir; mali müşavirinize danışın."
+    },
+    "source": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=19631&mevzuatTur=Teblig&mevzuatTertip=5",
+    "checked_on": "2026-12-17"
+  },
+  "incentives": {
+    "schemes": [
+      {
+        "key": "inward_processing",
+        "name": {
+          "en": "Inward processing regime (DİİB)",
+          "tr": "Dahilde İşleme Rejimi (DİİB)"
+        },
+        "kind": "inward_processing",
+        "text": {
+          "en": "Inward processing (DİİB): inputs imported duty-free or against a guarantee, for an export commitment of the processed product by the end of the authorisation. File the closing documents within three months of the end date. Check the current Communiqué for extensions. The closing document list (the Communiqué's annexes) and the exact extension limits: [TO CONFIRM].",
+          "tr": "Dahilde işleme (DİİB): girdiler gümrük vergisiz veya teminat karşılığı ithal edilir; karşılığında işlenmiş ürünün ihracat taahhüdü izin süresi sonuna kadar yerine getirilir. Kapanış belgeleri bitiş tarihinden sonraki üç ay içinde verilir. Süre uzatımları için güncel Tebliğe bakın. Kapanış belge listesi (Tebliğin ekleri) ve uzatım sınırları: [TO CONFIRM]."
+        }
+      }
+    ],
+    "status": "to_confirm",
+    "source": "https://www.mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=10868&mevzuatTur=Teblig&mevzuatTertip=5",
+    "checked_on": "2026-12-17"
+  },
+  "export_control": {
+    "authority": {
+      "en": "The licensing authority for the kind of goods (military, dual-use, nuclear, chemical precursors, pathogens and so on); customs enforce the controls at the border.",
+      "tr": "Ürün türüne göre yetkili izin makamı (askerî, çift kullanımlı, nükleer, kimyasal öncül, patojen vb.); gümrük idareleri kontrolleri sınırda uygular."
+    },
+    "links": [
+      "https://ggm.ticaret.gov.tr/data/5dedfe4d13b876e93804ba65/6561a60c02d97a2d891a7f1280cbab79.pdf"
+    ],
+    "text": {
+      "en": "Türkiye applies strategic trade controls under UN Security Council resolutions and treaties and through the Nuclear Suppliers Group, Australia Group, Missile Technology Control Regime and Wassenaar Arrangement. Get the licence or permit before export; when an item is suspected to be strategic, customs ask the Ministry of Foreign Affairs and the competent authority for an assessment on destination, end use and end user. The catch-all wording and the named dual-use licensing office: [TO CONFIRM]. Check the licensing authority for your goods; nothing is inferred from silence.",
+      "tr": "Türkiye, BM Güvenlik Konseyi kararları ve anlaşmalar uyarınca ve Nükleer Tedarikçiler Grubu, Avustralya Grubu, Füze Teknolojisi Kontrol Rejimi ve Wassenaar Düzenlemesi üyeliği ile stratejik ticaret kontrolleri uygular. İhracattan önce izin veya lisansı alın; bir ürünün stratejik olduğundan şüphelenildiğinde gümrük, varış yeri, nihai kullanım ve nihai kullanıcı ölçütleriyle Dışişleri Bakanlığından ve yetkili makamdan görüş ister. Kapsayıcı (catch-all) hüküm ve çift kullanımlı ürünler için yetkili izin birimi: [TO CONFIRM]. Ürününüz için yetkili izin makamını kontrol edin; sessizlikten bir sonuç çıkarılmaz."
+    },
+    "status": "to_confirm",
+    "source": "https://ggm.ticaret.gov.tr/data/5dedfe4d13b876e93804ba65/6561a60c02d97a2d891a7f1280cbab79.pdf",
+    "checked_on": "2026-12-17"
+  },
+  "legal_invoice_rule": {
+    "text": {
+      "en": "[TO CONFIRM] A seller registered for e-Fatura issues every goods-export invoice as an e-Fatura in the export (IHRACAT) scenario; the rule is in VUK General Communiqué No. 509, section IV.1.7.1, as amended by Communiqué No. 550 (Official Gazette, 7 October 2023); check the current start date and scope on ebelge.gib.gov.tr. A seller not registered follows the general e-Arşiv or paper rules. Caravan's invoice is a trade document, not the legal invoice. Confirm with your accountant.",
+      "tr": "[TEYİT] e-Fatura mükellefi satıcı, her mal ihracat faturasını ihracat (IHRACAT) senaryosunda e-Fatura olarak düzenler; kural: 509 Sıra No.lu VUK Genel Tebliği IV.1.7.1, 550 Sıra No.lu Tebliğ ile değişik (Resmî Gazete, 7 Ekim 2023); güncel başlangıç tarihini ve kapsamı ebelge.gib.gov.tr'den kontrol edin. Mükellef olmayan satıcı genel e-Arşiv veya kâğıt kurallarına uyar. Caravan'ın faturası bir ticari belgedir, yasal fatura değildir. Mali müşavirinize teyit ettirin."
+    },
+    "source": "https://www.alomaliye.com/wp-content/uploads/2019/10/vuk-509-07-10-2023.pdf",
+    "also_source": "https://www.resmigazete.gov.tr/eskiler/2023/10/20231007-7.htm",
+    "checked_on": "2026-12-12"
+  },
+  "national_lists": {
+    "lists": [
+      {
+        "key": "masak",
+        "name": {
+          "en": "MASAK and Resmî Gazete lists",
+          "tr": "MASAK ve Resmî Gazete listeleri"
+        },
+        "links": [
+          "https://www.resmigazete.gov.tr/",
+          "https://masak.hmb.gov.tr/"
+        ],
+        "text": {
+          "en": "You checked the Turkish asset-freeze lists by hand (latest check {date}); Caravan did not read them and does not check them. This only records that you did.",
+          "tr": "Türkiye'nin varlık dondurma listelerini elle kontrol ettiniz (son kontrol {date}); Caravan bu listeleri okumadı ve kontrol etmez. Bu yalnızca sizin kontrol ettiğinizi kaydeder."
+        },
+        "texts": {
+          "national_none": {
+            "en": "You recorded a manual check of the MASAK and Resmî Gazete lists on {date} with no match noted. The engine did not read these lists.",
+            "tr": "MASAK ve Resmî Gazete listelerini {date} tarihinde elle kontrol ettiğinizi, eşleşme not etmediğinizi kaydettiniz. Motor bu listeleri okumadı.",
+            "ru": "Вы записали ручную проверку списков MASAK и Resmî Gazete от {date}; совпадений не отмечено. Программа эти списки не читала."
+          },
+          "national_note": {
+            "en": "Your note on the MASAK check: {note}",
+            "tr": "MASAK kontrolü için notunuz: {note}",
+            "ru": "Ваша заметка о проверке MASAK: {note}"
+          },
+          "national_hit_unresolved": {
+            "en": "Possible match on the MASAK or Resmî Gazete lists (ref {ref}). Unresolved.",
+            "tr": "MASAK veya Resmî Gazete listelerinde olası eşleşme (ref {ref}). Çözülmedi.",
+            "ru": "Возможное совпадение в списках MASAK или Resmî Gazete (ref {ref}). Не разрешено."
+          },
+          "national_hit_resolved": {
+            "en": "Possible match on the MASAK or Resmî Gazete lists (ref {ref}). Resolved: {resolution}.",
+            "tr": "MASAK veya Resmî Gazete listelerinde olası eşleşme (ref {ref}). Çözüldü: {resolution}.",
+            "ru": "Возможное совпадение в списках MASAK или Resmî Gazete (ref {ref}). Разрешено: {resolution}."
+          },
+          "msg_national_missing": {
+            "en": "not checked: no manual check recorded",
+            "tr": "kontrol edilmedi: elle yapılmış bir kontrol kaydı yok",
+            "ru": "не проверено: ручная проверка не записана"
+          },
+          "msg_national_old": {
+            "en": "your MASAK and Resmi Gazete check is from {day}, more than {days} days before {today}: check the lists again before you sign",
+            "tr": "MASAK ve Resmî Gazete kontrolünüz {day} tarihli, yani {today} tarihinden {days} günden fazla önce; sözleşmeyi imzalamadan önce listeleri yeniden kontrol edin",
+            "ru": "ваша проверка MASAK и Resmî Gazete от {day} была более чем за {days} дней до {today}: проверьте списки заново перед подписанием"
+          },
+          "resolution_unmatched": {
+            "en": "A resolution for {list} {ref} matches no hit and was ignored: the list must be the list key (un, ofac, eu, uk or masak) and the ref the hit's ref.",
+            "tr": "{list} {ref} için çözüm kaydı hiçbir eşleşmeyle uyuşmuyor ve yok sayıldı: liste anahtarı (un, ofac, eu, uk veya masak) ve eşleşmenin ref değeri yazılmalı.",
+            "ru": "Решение для {list} {ref} не совпало ни с одним совпадением и было проигнорировано: список должен быть ключом списка (un, ofac, eu, uk или masak), а ref — ref совпадения."
+          },
+          "possible_warning": {
+            "en": "you found a possible match on the MASAK or Resmî Gazete lists: do not proceed with this buyer until it is resolved. This is not legal advice; ask your lawyer.",
+            "tr": "MASAK veya Resmî Gazete listelerinde olası bir eşleşme buldunuz: çözülene kadar bu alıcıyla ilerlemeyin. Bu hukuki tavsiye değildir; avukatınıza danışın.",
+            "ru": "вы нашли возможное совпадение в списках MASAK или Resmî Gazete: не продолжайте работу с этим покупателем, пока оно не разрешено. Это не юридическая консультация; обратитесь к юристу."
+          },
+          "r_buyer_national_date": {
+            "en": "The MASAK check behind the buyer check is dated {date}, not within the 7 days before today; check the lists again.",
+            "tr": "Alıcı kontrolünün dayandığı MASAK kontrolü {date} tarihli, bugünden önceki 7 günün içinde değil; listeleri yeniden kontrol edin.",
+            "ru": "Проверка MASAK, на которой основана проверка покупателя, от {date} не укладывается в 7 дней до сегодняшнего дня; проверьте списки заново."
+          }
+        }
+      }
+    ],
+    "source": "https://www.resmigazete.gov.tr/",
+    "checked_on": "2026-12-11"
+  }
+}

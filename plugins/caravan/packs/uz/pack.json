@@ -1,0 +1,35 @@
+{
+  "country": "UZ",
+  "name": "Uzbekistan",
+  "roles": ["destination"],
+  "version": "2026-12-17",
+  "currency": "UZS",
+  "fx_source": "cbu",
+  "languages": ["ru", "en"],
+  "cisg": {
+    "value": true,
+    "source": "https://uncitral.un.org/en/texts/salegoods/conventions/sale_of_goods/cisg/status",
+    "checked_on": "2026-12-17"
+  },
+  "destination": {
+    "customs_value_basis": "cif",
+    "vat_base": ["customs_value", "duty", "excise"],
+    "min_per_kg_weight": null,
+    "base_rate_origins": ["TR"]
+  },
+  "base_amounts": {
+    "BRV": {
+      "amount": "440000",
+      "currency": "UZS",
+      "valid_from": "2026-09-01",
+      "source": "https://lex.uz/docs/8283656",
+      "checked_on": "2026-12-12"
+    }
+  },
+  "files": {
+    "rates.csv": {"source": "https://lex.uz/ru/docs/3802366", "checked_on": "2026-12-12"},
+    "fees.json": {"source": "https://lex.uz/ru/docs/7358261", "checked_on": "2026-12-12"},
+    "requirements.csv": {"source": "https://lex.uz/docs/2953348", "checked_on": "2026-12-17"},
+    "rules/import.md": {"source": "https://lex.uz/ru/docs/3802366", "checked_on": "2026-12-13"}
+  }
+}

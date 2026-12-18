@@ -1,0 +1,29 @@
+{
+  "note": "Invented box sizes in mm (length, width, height) for the demo deal's three lines.",
+  "lines": [
+    {
+      "no": 1,
+      "box_mm": [
+        600,
+        400,
+        400
+      ]
+    },
+    {
+      "no": 2,
+      "box_mm": [
+        600,
+        400,
+        300
+      ]
+    },
+    {
+      "no": 3,
+      "box_mm": [
+        500,
+        400,
+        400
+      ]
+    }
+  ]
+}
